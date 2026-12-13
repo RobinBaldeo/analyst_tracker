@@ -1,0 +1,722 @@
+[
+ {
+  "symbol": "NFLX",
+  "date": "2027-01-19",
+  "epsActual": null,
+  "epsEstimated": 0.68,
+  "revenueActual": null,
+  "revenueEstimated": 13444200000,
+  "lastUpdated": "2026-12-01"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2026-10-20",
+  "epsActual": 0.87,
+  "epsEstimated": 0.82,
+  "revenueActual": 12874180000,
+  "revenueEstimated": 12869330000,
+  "lastUpdated": "2026-12-07"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2026-07-16",
+  "epsActual": 0.8,
+  "epsEstimated": 0.786,
+  "revenueActual": 12560000000,
+  "revenueEstimated": 12581160000,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2026-04-16",
+  "epsActual": 1.23,
+  "epsEstimated": 0.763,
+  "revenueActual": 12250000000,
+  "revenueEstimated": 12177460000,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2026-01-20",
+  "epsActual": 0.56,
+  "epsEstimated": 0.552,
+  "revenueActual": 12051000000,
+  "revenueEstimated": 11969860000,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2025-10-21",
+  "epsActual": 0.59,
+  "epsEstimated": 0.696,
+  "revenueActual": 11510310000,
+  "revenueEstimated": 11508430000,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2025-07-17",
+  "epsActual": 0.72,
+  "epsEstimated": 0.71,
+  "revenueActual": 11079170000,
+  "revenueEstimated": 11057370000,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2025-04-17",
+  "epsActual": 0.66,
+  "epsEstimated": 0.57,
+  "revenueActual": 10543000000,
+  "revenueEstimated": 10506870000,
+  "lastUpdated": "2026-08-17"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2025-01-21",
+  "epsActual": 0.43,
+  "epsEstimated": 0.42,
+  "revenueActual": 10246510000,
+  "revenueEstimated": 10108140000,
+  "lastUpdated": "2026-08-17"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2024-10-17",
+  "epsActual": 0.54,
+  "epsEstimated": 0.51,
+  "revenueActual": 9824703000,
+  "revenueEstimated": 9770546000,
+  "lastUpdated": "2026-08-17"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2024-07-18",
+  "epsActual": 0.49,
+  "epsEstimated": 0.47,
+  "revenueActual": 9559310000,
+  "revenueEstimated": 9527232000,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2024-04-18",
+  "epsActual": 0.53,
+  "epsEstimated": 0.45,
+  "revenueActual": 9370440000,
+  "revenueEstimated": 9276844000,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2024-01-23",
+  "epsActual": 0.21,
+  "epsEstimated": 0.22,
+  "revenueActual": 8832825000,
+  "revenueEstimated": 8723275000,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2023-10-18",
+  "epsActual": 0.373,
+  "epsEstimated": 0.349,
+  "revenueActual": 8541668000,
+  "revenueEstimated": 8537971000,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2023-07-19",
+  "epsActual": 0.33,
+  "epsEstimated": 0.28,
+  "revenueActual": 8187301000,
+  "revenueEstimated": 8287157000,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2023-04-18",
+  "epsActual": 0.288,
+  "epsEstimated": 0.286,
+  "revenueActual": 8161503000,
+  "revenueEstimated": 8176664000,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2023-01-19",
+  "epsActual": 0.012,
+  "epsEstimated": 0.045,
+  "revenueActual": 7852053000,
+  "revenueEstimated": 7861576000,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2022-10-18",
+  "epsActual": 0.31,
+  "epsEstimated": 0.21,
+  "revenueActual": 7925589000,
+  "revenueEstimated": 7838111000,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2022-07-19",
+  "epsActual": 0.32,
+  "epsEstimated": 0.29,
+  "revenueActual": 7970141000,
+  "revenueEstimated": 8026264000,
+  "lastUpdated": "2026-08-18"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2022-04-19",
+  "epsActual": 0.35,
+  "epsEstimated": 0.29,
+  "revenueActual": 7867767000,
+  "revenueEstimated": 7929119000,
+  "lastUpdated": "2026-08-18"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2022-01-20",
+  "epsActual": 0.13,
+  "epsEstimated": 0.08,
+  "revenueActual": 7709318000,
+  "revenueEstimated": 7708973000,
+  "lastUpdated": "2026-08-17"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2021-10-19",
+  "epsActual": 0.32,
+  "epsEstimated": 0.26,
+  "revenueActual": 7483467000,
+  "revenueEstimated": 7480600000,
+  "lastUpdated": "2026-08-17"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2021-07-20",
+  "epsActual": 0.3,
+  "epsEstimated": 0.32,
+  "revenueActual": 7341777000,
+  "revenueEstimated": 7318438000,
+  "lastUpdated": "2026-08-17"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2021-04-20",
+  "epsActual": 0.38,
+  "epsEstimated": 0.3,
+  "revenueActual": 7163282000,
+  "revenueEstimated": 7139131000,
+  "lastUpdated": "2026-08-17"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2021-01-19",
+  "epsActual": 0.12,
+  "epsEstimated": 0.14,
+  "revenueActual": 6644442000,
+  "revenueEstimated": 6622151000,
+  "lastUpdated": "2026-08-17"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2020-10-20",
+  "epsActual": 0.17,
+  "epsEstimated": 0.21,
+  "revenueActual": 6435637000,
+  "revenueEstimated": 6387987000,
+  "lastUpdated": "2026-08-17"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2020-07-16",
+  "epsActual": 0.16,
+  "epsEstimated": 0.18,
+  "revenueActual": 6148286000,
+  "revenueEstimated": 6079669000,
+  "lastUpdated": "2026-08-17"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2020-04-21",
+  "epsActual": 0.16,
+  "epsEstimated": 0.16,
+  "revenueActual": 5767691000,
+  "revenueEstimated": 5750866000,
+  "lastUpdated": "2026-08-17"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2020-01-21",
+  "epsActual": 0.13,
+  "epsEstimated": 0.053,
+  "revenueActual": 5467434000,
+  "revenueEstimated": 5450934000,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2019-10-16",
+  "epsActual": 0.147,
+  "epsEstimated": 0.104,
+  "revenueActual": 5244905000,
+  "revenueEstimated": 5247643000,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2019-07-17",
+  "epsActual": 0.06,
+  "epsEstimated": 0.06,
+  "revenueActual": 4923116000,
+  "revenueEstimated": 4926797000,
+  "lastUpdated": "2026-08-17"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2019-04-16",
+  "epsActual": 0.076,
+  "epsEstimated": 0.057,
+  "revenueActual": 4520992000,
+  "revenueEstimated": 4503990000,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2019-01-17",
+  "epsActual": 0.03,
+  "epsEstimated": 0.024,
+  "revenueActual": 4186841000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2018-10-16",
+  "epsActual": 0.09,
+  "epsEstimated": 0.07,
+  "revenueActual": 3999374000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2018-07-16",
+  "epsActual": 0.09,
+  "epsEstimated": 0.08,
+  "revenueActual": 3907270000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2018-04-16",
+  "epsActual": 0.06,
+  "epsEstimated": 0.06,
+  "revenueActual": 3700856000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2018-01-22",
+  "epsActual": 0.04,
+  "epsEstimated": 0.04,
+  "revenueActual": 3285755000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2017-10-16",
+  "epsActual": 0.029,
+  "epsEstimated": 0.032,
+  "revenueActual": 2984859000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2017-07-17",
+  "epsActual": 0.015,
+  "epsEstimated": 0.015,
+  "revenueActual": 2785464000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2017-04-17",
+  "epsActual": 0.04,
+  "epsEstimated": 0.04,
+  "revenueActual": 2636635000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2017-01-18",
+  "epsActual": 0.015,
+  "epsEstimated": 0.013,
+  "revenueActual": 2477541000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2016-10-17",
+  "epsActual": 0.012,
+  "epsEstimated": 0.006,
+  "revenueActual": 2290188000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2016-07-18",
+  "epsActual": 0.009,
+  "epsEstimated": 0.002,
+  "revenueActual": 2105204000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2016-04-18",
+  "epsActual": 0.006,
+  "epsEstimated": 0.003,
+  "revenueActual": 1957736000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2016-01-19",
+  "epsActual": 0.01,
+  "epsEstimated": 0.002,
+  "revenueActual": 1823333000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2015-10-14",
+  "epsActual": 0.007,
+  "epsEstimated": 0.008,
+  "revenueActual": 1738355000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2015-07-15",
+  "epsActual": 0.006,
+  "epsEstimated": 0.004,
+  "revenueActual": 1644694000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2015-04-15",
+  "epsActual": 0.005,
+  "epsEstimated": 0.01,
+  "revenueActual": 1573129000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2015-01-20",
+  "epsActual": 0.019,
+  "epsEstimated": 0.006,
+  "revenueActual": 1484728000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2014-10-15",
+  "epsActual": 0.014,
+  "epsEstimated": 0.013,
+  "revenueActual": 1409432000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2014-07-21",
+  "epsActual": 0.016,
+  "epsEstimated": 0.017,
+  "revenueActual": 1340407000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2014-04-21",
+  "epsActual": 0.012,
+  "epsEstimated": 0.012,
+  "revenueActual": 1270089000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2014-01-22",
+  "epsActual": 0.01129,
+  "epsEstimated": 0.009,
+  "revenueActual": 1175230000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2013-10-21",
+  "epsActual": 0.00743,
+  "epsEstimated": 0.007,
+  "revenueActual": 1105999000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2013-07-22",
+  "epsActual": 0.007,
+  "epsEstimated": 0.006,
+  "revenueActual": 1069372000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2013-04-22",
+  "epsActual": 0.00071,
+  "epsEstimated": 0.003,
+  "revenueActual": 1023961000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2013-01-23",
+  "epsActual": 0.00186,
+  "epsEstimated": -0.002,
+  "revenueActual": 945239000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2012-10-23",
+  "epsActual": 0.00186,
+  "epsEstimated": 0.001,
+  "revenueActual": 905089000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2012-07-24",
+  "epsActual": 0.00157,
+  "epsEstimated": 0.001,
+  "revenueActual": 889163000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2012-04-23",
+  "epsActual": -0.00114,
+  "epsEstimated": -0.004,
+  "revenueActual": 869791000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2012-01-25",
+  "epsActual": 0.01043,
+  "epsEstimated": 0.008,
+  "revenueActual": 875575000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2011-10-27",
+  "epsActual": 0.01657,
+  "epsEstimated": 0.013,
+  "revenueActual": 821839000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2011-07-27",
+  "epsActual": 0.018,
+  "epsEstimated": 0.016,
+  "revenueActual": 788610000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2011-04-27",
+  "epsActual": 0.01586,
+  "epsEstimated": 0.015,
+  "revenueActual": 718553000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2011-01-26",
+  "epsActual": 0.01243,
+  "epsEstimated": 0.01,
+  "revenueActual": 595922000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2010-10-20",
+  "epsActual": 0.01,
+  "epsEstimated": 0.01,
+  "revenueActual": 553219000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2010-07-21",
+  "epsActual": 0.01143,
+  "epsEstimated": 0.01,
+  "revenueActual": 519819000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2010-04-21",
+  "epsActual": 0.00843,
+  "epsEstimated": 0.008,
+  "revenueActual": 493665000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2010-01-27",
+  "epsActual": 0.008,
+  "epsEstimated": 0.006,
+  "revenueActual": 444542000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2009-10-24",
+  "epsActual": 0.00743,
+  "epsEstimated": 0.006,
+  "revenueActual": 423120000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2009-07-23",
+  "epsActual": 0.00771,
+  "epsEstimated": 0.007,
+  "revenueActual": 408509000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2009-04-23",
+  "epsActual": 0.00529,
+  "epsEstimated": 0.004,
+  "revenueActual": 394098000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2009-01-26",
+  "epsActual": 0.00543,
+  "epsEstimated": 0.005,
+  "revenueActual": 359595000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2008-10-20",
+  "epsActual": 0.00471,
+  "epsEstimated": 0.004,
+  "revenueActual": 341269000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2008-07-25",
+  "epsActual": 0.006,
+  "epsEstimated": 0.006,
+  "revenueActual": 337614000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2008-04-21",
+  "epsActual": 0.003,
+  "epsEstimated": 0.003,
+  "revenueActual": 326183000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2008-01-23",
+  "epsActual": 0.00343,
+  "epsEstimated": 0.002,
+  "revenueActual": 302355000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2007-10-22",
+  "epsActual": 0.00329,
+  "epsEstimated": 0.002,
+  "revenueActual": 293972000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2007-07-23",
+  "epsActual": 0.00529,
+  "epsEstimated": 0.003,
+  "revenueActual": 303693000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2007-04-18",
+  "epsActual": 0.002,
+  "epsEstimated": 0.002,
+  "revenueActual": 305320000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-23"
+ }
+]

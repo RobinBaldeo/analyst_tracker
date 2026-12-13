@@ -1,0 +1,44 @@
+[
+ {
+  "symbol": "CTAS",
+  "date": "2024-09-12",
+  "numerator": 4,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "CTAS",
+  "date": "2000-03-08",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "CTAS",
+  "date": "1997-11-19",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "CTAS",
+  "date": "1992-04-03",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "CTAS",
+  "date": "1991-04-03",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "CTAS",
+  "date": "1987-04-03",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ }
+]

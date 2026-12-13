@@ -1,0 +1,30 @@
+# Cleaning settings (SPEC_data_cleaning.md). Paths are relative to the project root.
+
+start_date: "2022-01-01"        # §5.7 calls before this are dropped as before_start
+target_band: [0.5, 2.0]          # §5.5 adj_target / price_at_call must fall inside
+dedup_window_days: 3             # §5.6 calendar days
+dedup_target_tolerance: 0.005    # §5.6 ±0.5% on the adjusted target
+yahoo_match_days: 3              # a Yahoo call is dropped as in_fmp if FMP has a clean call from the same firm within this many days
+keep_sameday_roundups: true      # keep same-day roundup rows (api_only, tier B); recap roundups stay dropped
+price_tolerance: 0.10            # §5.3 priceWhenPosted vs our close
+adj_mismatch_tolerance: 0.01     # §6 our adj_target vs FMP adjPriceTarget
+target_match_tolerance: 0.005    # §4.3 title target vs API target (relative)
+
+# §5.4 t_type values dropped as not_12m: long-term or scenario numbers only.
+# Other t_types: roundup -> dropped as "roundup"; single_firm_commentary -> tier B with
+# is_reiteration = 1 if FMP's firm matches and the price check passes; not_a_call ->
+# treated like api_only (tier B only if the price check passes).
+not_12m_types: [long_term, scenario]
+
+prices_from: "2018-01-01"        # start of the daily price history pulled from FMP
+
+llm:
+  enabled: true
+  model: claude-haiku-5-5
+  effort: low
+  input_cost_per_mtok: 0.10      # USD, for the cost line in the report
+  output_cost_per_mtok: 0.50
+
+review_sample:
+  seed: 20261207
+  per_group: 10                  # §10 rows per tier A / tier B / dropped, per ticker

@@ -1,0 +1,37 @@
+[
+ {
+  "symbol": "CVX",
+  "date": "2004-09-13",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "CVX",
+  "date": "1994-06-13",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "CVX",
+  "date": "1981-03-11",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "CVX",
+  "date": "1973-12-11",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "CVX",
+  "date": "1962-12-17",
+  "numerator": 21,
+  "denominator": 20,
+  "splitType": "stock-split"
+ }
+]

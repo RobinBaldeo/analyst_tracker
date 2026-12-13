@@ -1,0 +1,44 @@
+[
+ {
+  "symbol": "WFC",
+  "date": "2006-08-14",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "WFC",
+  "date": "1997-10-14",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "WFC",
+  "date": "1993-06-29",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "WFC",
+  "date": "1989-07-24",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "WFC",
+  "date": "1988-07-01",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "WFC",
+  "date": "1977-06-20",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ }
+]

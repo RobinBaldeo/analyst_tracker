@@ -1,0 +1,16 @@
+[
+ {
+  "symbol": "GOOGL",
+  "date": "2022-07-18",
+  "numerator": 20,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "GOOGL",
+  "date": "2014-04-03",
+  "numerator": 999,
+  "denominator": 500,
+  "splitType": "stock-split"
+ }
+]

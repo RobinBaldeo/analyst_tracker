@@ -1,0 +1,16 @@
+[
+ {
+  "symbol": "TSLA",
+  "date": "2022-08-25",
+  "numerator": 3,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2020-08-31",
+  "numerator": 5,
+  "denominator": 1,
+  "splitType": "stock-split"
+ }
+]

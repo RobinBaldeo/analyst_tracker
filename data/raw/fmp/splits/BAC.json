@@ -1,0 +1,23 @@
+[
+ {
+  "symbol": "BAC",
+  "date": "2004-08-30",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "BAC",
+  "date": "1997-02-28",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "BAC",
+  "date": "1986-11-21",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ }
+]

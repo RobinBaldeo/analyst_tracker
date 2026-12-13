@@ -1,0 +1,686 @@
+[
+ {
+  "symbol": "TSLA",
+  "date": "2027-01-27",
+  "epsActual": null,
+  "epsEstimated": 0.465,
+  "revenueActual": null,
+  "revenueEstimated": 28619080000,
+  "lastUpdated": "2026-12-05"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2026-10-21",
+  "epsActual": 0.48,
+  "epsEstimated": 0.4488,
+  "revenueActual": 28046000000,
+  "revenueEstimated": 28056790000,
+  "lastUpdated": "2026-12-05"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2026-07-22",
+  "epsActual": 0.33,
+  "epsEstimated": 0.533,
+  "revenueActual": 28236000000,
+  "revenueEstimated": 26423380000,
+  "lastUpdated": "2026-10-22"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2026-04-22",
+  "epsActual": 0.41,
+  "epsEstimated": 0.3539,
+  "revenueActual": 22387000000,
+  "revenueEstimated": 22100780000,
+  "lastUpdated": "2026-07-22"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2026-01-28",
+  "epsActual": 0.5,
+  "epsEstimated": 0.4548,
+  "revenueActual": 24901000000,
+  "revenueEstimated": 24776440000,
+  "lastUpdated": "2026-04-28"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2025-10-22",
+  "epsActual": 0.5,
+  "epsEstimated": 0.558,
+  "revenueActual": 28095000000,
+  "revenueEstimated": 26540367719,
+  "lastUpdated": "2026-01-22"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2025-07-23",
+  "epsActual": 0.4,
+  "epsEstimated": 0.3972,
+  "revenueActual": 22496000000,
+  "revenueEstimated": 22279678348,
+  "lastUpdated": "2025-10-23"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2025-04-22",
+  "epsActual": 0.27,
+  "epsEstimated": 0.4136,
+  "revenueActual": 19335000000,
+  "revenueEstimated": 21269497845,
+  "lastUpdated": "2025-07-22"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2025-01-29",
+  "epsActual": 0.73,
+  "epsEstimated": 0.774,
+  "revenueActual": 25707000000,
+  "revenueEstimated": 27258924570,
+  "lastUpdated": "2025-04-29"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2024-10-23",
+  "epsActual": 0.72,
+  "epsEstimated": 0.58,
+  "revenueActual": 25182000000,
+  "revenueEstimated": 25468371161,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2024-07-23",
+  "epsActual": 0.52,
+  "epsEstimated": 0.62,
+  "revenueActual": 25500000000,
+  "revenueEstimated": 24539747788,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2024-04-23",
+  "epsActual": 0.45,
+  "epsEstimated": 0.51,
+  "revenueActual": 21301000000,
+  "revenueEstimated": 22220029354,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2024-01-24",
+  "epsActual": 0.71,
+  "epsEstimated": 0.75,
+  "revenueActual": 25167000000,
+  "revenueEstimated": 25547500000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2023-10-18",
+  "epsActual": 0.66,
+  "epsEstimated": 0.72,
+  "revenueActual": 23350000000,
+  "revenueEstimated": 24096100000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2023-07-19",
+  "epsActual": 0.91,
+  "epsEstimated": 0.82,
+  "revenueActual": 24927000000,
+  "revenueEstimated": 24477100000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2023-04-19",
+  "epsActual": 0.85,
+  "epsEstimated": 0.85,
+  "revenueActual": 23329000000,
+  "revenueEstimated": 23290300000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2023-01-25",
+  "epsActual": 1.19,
+  "epsEstimated": 1.13,
+  "revenueActual": 24318000000,
+  "revenueEstimated": 24669077753,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2022-10-19",
+  "epsActual": 1.05,
+  "epsEstimated": 0.99,
+  "revenueActual": 21454000000,
+  "revenueEstimated": 21982042234,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2022-07-20",
+  "epsActual": 0.76,
+  "epsEstimated": 0.6,
+  "revenueActual": 16934000000,
+  "revenueEstimated": 16539370385,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2022-04-20",
+  "epsActual": 1.07,
+  "epsEstimated": 0.75,
+  "revenueActual": 18756000000,
+  "revenueEstimated": 17868578587,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2022-01-26",
+  "epsActual": 0.85,
+  "epsEstimated": 0.79,
+  "revenueActual": 17719000000,
+  "revenueEstimated": 15747600000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2021-10-20",
+  "epsActual": 0.62,
+  "epsEstimated": 0.53,
+  "revenueActual": 13757000000,
+  "revenueEstimated": 13148600000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2021-07-26",
+  "epsActual": 0.48,
+  "epsEstimated": 0.33,
+  "revenueActual": 11958000000,
+  "revenueEstimated": 8644038631,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2021-04-26",
+  "epsActual": 0.31,
+  "epsEstimated": 0.26,
+  "revenueActual": 10389000000,
+  "revenueEstimated": 9976330000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2021-01-27",
+  "epsActual": 0.27,
+  "epsEstimated": 0.3,
+  "revenueActual": 10744000000,
+  "revenueEstimated": 10196800000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2020-10-21",
+  "epsActual": 0.25,
+  "epsEstimated": 0.18,
+  "revenueActual": 8771000000,
+  "revenueEstimated": 6809065789,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2020-07-22",
+  "epsActual": 0.15,
+  "epsEstimated": 0.01084,
+  "revenueActual": 6036000000,
+  "revenueEstimated": 411545454,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2020-04-29",
+  "epsActual": 0.08,
+  "epsEstimated": 0.01437,
+  "revenueActual": 5985000000,
+  "revenueEstimated": 1301086956,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2020-01-29",
+  "epsActual": 0.14,
+  "epsEstimated": 0.11,
+  "revenueActual": 7384000000,
+  "revenueEstimated": 6303414634,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2019-10-23",
+  "epsActual": 0.12,
+  "epsEstimated": 0.01867,
+  "revenueActual": 6303000000,
+  "revenueEstimated": 1362810810,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2019-07-24",
+  "epsActual": -0.07,
+  "epsEstimated": -0.02228,
+  "revenueActual": 6349676000,
+  "revenueEstimated": 2020351454,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2019-04-24",
+  "epsActual": -0.19,
+  "epsEstimated": -0.08,
+  "revenueActual": 4541464000,
+  "revenueEstimated": 1096215448,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2019-01-30",
+  "epsActual": 0.13,
+  "epsEstimated": 0.14,
+  "revenueActual": 7225873000,
+  "revenueEstimated": 8152297435,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2018-10-24",
+  "epsActual": 0.19,
+  "epsEstimated": 0.03014,
+  "revenueActual": 6824000000,
+  "revenueEstimated": 470648275,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2018-08-01",
+  "epsActual": -0.2,
+  "epsEstimated": -0.19,
+  "revenueActual": 4002231000,
+  "revenueEstimated": 3819092810,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2018-05-02",
+  "epsActual": -0.22,
+  "epsEstimated": -0.22,
+  "revenueActual": 3408751000,
+  "revenueEstimated": 3642837014,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2018-02-07",
+  "epsActual": -0.2,
+  "epsEstimated": -0.21,
+  "revenueActual": 3288249000,
+  "revenueEstimated": 3342282236,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2017-11-01",
+  "epsActual": -0.19,
+  "epsEstimated": -0.16,
+  "revenueActual": 2984675000,
+  "revenueEstimated": 2248746575,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2017-08-02",
+  "epsActual": -0.09,
+  "epsEstimated": -0.13,
+  "revenueActual": 2789557000,
+  "revenueEstimated": 3817347368,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2017-05-03",
+  "epsActual": -0.09,
+  "epsEstimated": -0.08934,
+  "revenueActual": 2696270000,
+  "revenueEstimated": 2389194805,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2017-02-22",
+  "epsActual": -0.05,
+  "epsEstimated": -0.03741,
+  "revenueActual": 2284631000,
+  "revenueEstimated": 1423736231,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2016-10-26",
+  "epsActual": 0.05,
+  "epsEstimated": 0.01355,
+  "revenueActual": 2298436000,
+  "revenueEstimated": 1748078873,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2016-08-03",
+  "epsActual": -0.07,
+  "epsEstimated": -0.03962,
+  "revenueActual": 1270017000,
+  "revenueEstimated": 402298136,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2016-05-04",
+  "epsActual": -0.04,
+  "epsEstimated": -0.03407,
+  "revenueActual": 1147048000,
+  "revenueEstimated": 458800000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2016-02-10",
+  "epsActual": -0.06,
+  "epsEstimated": -0.00544,
+  "revenueActual": 1214380000,
+  "revenueEstimated": 139586206,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2015-11-03",
+  "epsActual": -0.04,
+  "epsEstimated": -0.03934,
+  "revenueActual": 936789000,
+  "revenueEstimated": 791434482,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2015-08-05",
+  "epsActual": -0.03,
+  "epsEstimated": -0.00167,
+  "revenueActual": 954976000,
+  "revenueEstimated": 1193750000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2015-05-06",
+  "epsActual": -0.02,
+  "epsEstimated": -0.01566,
+  "revenueActual": 939880000,
+  "revenueEstimated": 1305416666,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2015-02-11",
+  "epsActual": -0.01,
+  "epsEstimated": -0.00416,
+  "revenueActual": 956661000,
+  "revenueEstimated": 2281361538,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2014-11-05",
+  "epsActual": -0.03987,
+  "epsEstimated": -0.02009,
+  "revenueActual": 851804000,
+  "revenueEstimated": 425900000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2014-07-31",
+  "epsActual": 0.01,
+  "epsEstimated": 0.00238,
+  "revenueActual": 769349000,
+  "revenueEstimated": 279745454,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2014-05-07",
+  "epsActual": 0.01,
+  "epsEstimated": 0.00416,
+  "revenueActual": 620542000,
+  "revenueEstimated": 517083333,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2014-02-19",
+  "epsActual": 0.02,
+  "epsEstimated": 0.01254,
+  "revenueActual": 615219000,
+  "revenueEstimated": 391490909,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2013-11-05",
+  "epsActual": 0.01,
+  "epsEstimated": 0.0091,
+  "revenueActual": 431346000,
+  "revenueEstimated": 395358333,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2013-08-07",
+  "epsActual": -0.0172,
+  "epsEstimated": -0.00541,
+  "revenueActual": 405139000,
+  "revenueEstimated": 344334999,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2013-05-08",
+  "epsActual": 0.01,
+  "epsEstimated": 0.00369,
+  "revenueActual": 561792000,
+  "revenueEstimated": 187266666,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2013-02-20",
+  "epsActual": -0.04,
+  "epsEstimated": -0.03243,
+  "revenueActual": 306332000,
+  "revenueEstimated": 249752307,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2012-11-05",
+  "epsActual": -0.06,
+  "epsEstimated": -0.06,
+  "revenueActual": 50104000,
+  "revenueEstimated": 49010869,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2012-07-25",
+  "epsActual": -0.06,
+  "epsEstimated": -0.30667,
+  "revenueActual": 26653000,
+  "revenueEstimated": 27600000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2012-05-09",
+  "epsActual": -0.05,
+  "epsEstimated": -0.23,
+  "revenueActual": 30167000,
+  "revenueEstimated": 27418421,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2012-02-15",
+  "epsActual": -0.05,
+  "epsEstimated": -0.04533,
+  "revenueActual": 39375000,
+  "revenueEstimated": 35973913,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2011-11-02",
+  "epsActual": -0.04,
+  "epsEstimated": -0.0376,
+  "revenueActual": 57666000,
+  "revenueEstimated": 61896363,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2011-08-03",
+  "epsActual": -0.04,
+  "epsEstimated": -0.03816,
+  "revenueActual": 58171000,
+  "revenueEstimated": 56003773,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2011-05-04",
+  "epsActual": -0.03,
+  "epsEstimated": -0.02619,
+  "revenueActual": 49030000,
+  "revenueEstimated": 56795454,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2011-02-15",
+  "epsActual": -0.03,
+  "epsEstimated": -0.0284,
+  "revenueActual": 36286000,
+  "revenueEstimated": 38617021,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2010-11-12",
+  "epsActual": -0.02524,
+  "epsEstimated": null,
+  "revenueActual": 31241000,
+  "revenueEstimated": null,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2010-11-09",
+  "epsActual": -0.02,
+  "epsEstimated": -0.01748,
+  "revenueActual": 28405000,
+  "revenueEstimated": 36259459,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2010-03-31",
+  "epsActual": -0.02114,
+  "epsEstimated": null,
+  "revenueActual": 20812000,
+  "revenueEstimated": null,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2009-12-31",
+  "epsActual": null,
+  "epsEstimated": null,
+  "revenueActual": 18585000,
+  "revenueEstimated": null,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2009-09-30",
+  "epsActual": -0.0022,
+  "epsEstimated": null,
+  "revenueActual": 45527000,
+  "revenueEstimated": null,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2009-06-30",
+  "epsActual": -0.00518,
+  "epsEstimated": null,
+  "revenueActual": 26945000,
+  "revenueEstimated": null,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2009-03-31",
+  "epsActual": -0.00763,
+  "epsEstimated": null,
+  "revenueActual": 20886000,
+  "revenueEstimated": null,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2008-12-31",
+  "epsActual": null,
+  "epsEstimated": null,
+  "revenueActual": 14162000,
+  "revenueEstimated": null,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2008-03-31",
+  "epsActual": -0.01012,
+  "epsEstimated": null,
+  "revenueActual": 3685500,
+  "revenueEstimated": null,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2008-01-31",
+  "epsActual": -0.01012,
+  "epsEstimated": null,
+  "revenueActual": 3685500,
+  "revenueEstimated": null,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2007-03-31",
+  "epsActual": -0.00955,
+  "epsEstimated": null,
+  "revenueActual": 18250,
+  "revenueEstimated": null,
+  "lastUpdated": "2025-04-25"
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "symbol": "COST",
+  "date": "2000-01-14",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "COST",
+  "date": "1993-10-22",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "COST",
+  "date": "1992-03-09",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "COST",
+  "date": "1991-05-16",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "COST",
+  "date": "1986-02-04",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "COST",
+  "date": "1984-06-13",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ }
+]

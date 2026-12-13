@@ -1,0 +1,722 @@
+[
+ {
+  "symbol": "AMZN",
+  "date": "2027-02-04",
+  "epsActual": null,
+  "epsEstimated": 2.47,
+  "revenueActual": null,
+  "revenueEstimated": 245186100000,
+  "lastUpdated": "2026-12-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2026-10-29",
+  "epsActual": 1.89,
+  "epsEstimated": 1.97,
+  "revenueActual": 201944000000,
+  "revenueEstimated": 202222400000,
+  "lastUpdated": "2026-12-07"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2026-07-30",
+  "epsActual": 5.75,
+  "epsEstimated": 1.82,
+  "revenueActual": 200606000000,
+  "revenueEstimated": 197034800000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2026-04-29",
+  "epsActual": 2.78,
+  "epsEstimated": 1.63,
+  "revenueActual": 181519000000,
+  "revenueEstimated": 177281400000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2026-02-05",
+  "epsActual": 1.95,
+  "epsEstimated": 1.97,
+  "revenueActual": 213386000000,
+  "revenueEstimated": 211454800000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2025-10-30",
+  "epsActual": 1.95,
+  "epsEstimated": 1.57,
+  "revenueActual": 180169000000,
+  "revenueEstimated": 177913200000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2025-07-31",
+  "epsActual": 1.68,
+  "epsEstimated": 1.31,
+  "revenueActual": 167702000000,
+  "revenueEstimated": 161776400000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2025-05-01",
+  "epsActual": 1.59,
+  "epsEstimated": 1.37,
+  "revenueActual": 155667000000,
+  "revenueEstimated": 155148000000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2025-02-06",
+  "epsActual": 1.86,
+  "epsEstimated": 1.48,
+  "revenueActual": 187792000000,
+  "revenueEstimated": 187337400000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2024-10-31",
+  "epsActual": 1.43,
+  "epsEstimated": 1.14,
+  "revenueActual": 158877000000,
+  "revenueEstimated": 157275200000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2024-08-01",
+  "epsActual": 1.26,
+  "epsEstimated": 1.03,
+  "revenueActual": 147977000000,
+  "revenueEstimated": 148665300000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2024-04-30",
+  "epsActual": 0.98,
+  "epsEstimated": 0.83,
+  "revenueActual": 143313000000,
+  "revenueEstimated": 142654100000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2024-02-01",
+  "epsActual": 1,
+  "epsEstimated": 0.8,
+  "revenueActual": 169961000000,
+  "revenueEstimated": 165925900000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2023-10-26",
+  "epsActual": 0.94,
+  "epsEstimated": 0.58,
+  "revenueActual": 143083000000,
+  "revenueEstimated": 141503100000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2023-08-03",
+  "epsActual": 0.65,
+  "epsEstimated": 0.35,
+  "revenueActual": 134383000000,
+  "revenueEstimated": 131494000000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2023-04-27",
+  "epsActual": 0.31,
+  "epsEstimated": 0.21,
+  "revenueActual": 127358000000,
+  "revenueEstimated": 124602500000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2023-02-02",
+  "epsActual": 0.25,
+  "epsEstimated": 0.18,
+  "revenueActual": 149204000000,
+  "revenueEstimated": 145712900000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2022-10-27",
+  "epsActual": 0.28,
+  "epsEstimated": 0.22,
+  "revenueActual": 127101000000,
+  "revenueEstimated": 127307500000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2022-07-28",
+  "epsActual": -0.2,
+  "epsEstimated": 0.15,
+  "revenueActual": 121234000000,
+  "revenueEstimated": 118999500000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2022-04-28",
+  "epsActual": -0.378,
+  "epsEstimated": 0.44,
+  "revenueActual": 116444000000,
+  "revenueEstimated": 116450300000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2022-02-03",
+  "epsActual": 1.39,
+  "epsEstimated": 0.19,
+  "revenueActual": 137412000000,
+  "revenueEstimated": 137681900000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2021-10-28",
+  "epsActual": 0.31,
+  "epsEstimated": 0.45,
+  "revenueActual": 110812000000,
+  "revenueEstimated": 137634000000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2021-07-29",
+  "epsActual": 0.76,
+  "epsEstimated": 0.62,
+  "revenueActual": 113080000000,
+  "revenueEstimated": 111678000000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2021-04-29",
+  "epsActual": 0.79,
+  "epsEstimated": 0.48,
+  "revenueActual": 108518000000,
+  "revenueEstimated": 92624210000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2021-02-02",
+  "epsActual": 0.7,
+  "epsEstimated": 0.36,
+  "revenueActual": 125555000000,
+  "revenueEstimated": 120761600000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2020-10-29",
+  "epsActual": 0.62,
+  "epsEstimated": 0.37,
+  "revenueActual": 96145000000,
+  "revenueEstimated": 78677360000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2020-07-30",
+  "epsActual": 0.52,
+  "epsEstimated": 0.07,
+  "revenueActual": 88912000000,
+  "revenueEstimated": 12603060000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2020-04-30",
+  "epsActual": 0.25,
+  "epsEstimated": 0.31,
+  "revenueActual": 75452000000,
+  "revenueEstimated": 73740560000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2020-01-30",
+  "epsActual": 0.32,
+  "epsEstimated": 0.2,
+  "revenueActual": 87436000000,
+  "revenueEstimated": 54461680000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2019-10-24",
+  "epsActual": 0.21,
+  "epsEstimated": 0.23,
+  "revenueActual": 69981000000,
+  "revenueEstimated": 76433150000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2019-07-25",
+  "epsActual": 0.26,
+  "epsEstimated": 0.28,
+  "revenueActual": 63404000000,
+  "revenueEstimated": 67655230000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2019-04-25",
+  "epsActual": 0.35,
+  "epsEstimated": 0.24,
+  "revenueActual": 59700000000,
+  "revenueEstimated": 59695980000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2019-01-31",
+  "epsActual": 0.3,
+  "epsEstimated": 0.28,
+  "revenueActual": 72383000000,
+  "revenueEstimated": 68068780000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2018-10-25",
+  "epsActual": 0.29,
+  "epsEstimated": 0.16,
+  "revenueActual": 56576000000,
+  "revenueEstimated": 53178510000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2018-07-26",
+  "epsActual": 0.25,
+  "epsEstimated": 0.13,
+  "revenueActual": 52886000000,
+  "revenueEstimated": 44574460000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2018-04-26",
+  "epsActual": 0.16,
+  "epsEstimated": 0.06,
+  "revenueActual": 51042000000,
+  "revenueEstimated": 19667560000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2018-02-01",
+  "epsActual": 0.11,
+  "epsEstimated": 0.09,
+  "revenueActual": 60453000000,
+  "revenueEstimated": 51497000000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2017-10-26",
+  "epsActual": 0.03,
+  "epsEstimated": 0.0015,
+  "revenueActual": 43744000000,
+  "revenueEstimated": 2523692000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2017-07-27",
+  "epsActual": 0.02,
+  "epsEstimated": 0.07,
+  "revenueActual": 37955000000,
+  "revenueEstimated": 134740300000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2017-04-27",
+  "epsActual": 0.07,
+  "epsEstimated": 0.05,
+  "revenueActual": 35714000000,
+  "revenueEstimated": 26302880000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2017-02-02",
+  "epsActual": 0.08,
+  "epsEstimated": 0.07,
+  "revenueActual": 43741000000,
+  "revenueEstimated": 38344380000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2016-10-27",
+  "epsActual": 0.03,
+  "epsEstimated": 0.04,
+  "revenueActual": 32714000000,
+  "revenueEstimated": 49071000000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2016-07-28",
+  "epsActual": 0.09,
+  "epsEstimated": 0.06,
+  "revenueActual": 30404000000,
+  "revenueEstimated": 18959800000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2016-04-28",
+  "epsActual": 0.05,
+  "epsEstimated": 0.03,
+  "revenueActual": 29128000000,
+  "revenueEstimated": 25169980000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2016-01-28",
+  "epsActual": 0.05,
+  "epsEstimated": 0.08,
+  "revenueActual": 35747000000,
+  "revenueEstimated": 55765320000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2015-10-22",
+  "epsActual": 0.01,
+  "epsEstimated": -0.007,
+  "revenueActual": 25358000000,
+  "revenueEstimated": 20883060000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2015-07-23",
+  "epsActual": 0.01,
+  "epsEstimated": -0.01,
+  "revenueActual": 23185000000,
+  "revenueEstimated": 17083680000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2015-04-23",
+  "epsActual": -0.01,
+  "epsEstimated": -0.01,
+  "revenueActual": 22717000000,
+  "revenueEstimated": 22717000000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2015-01-29",
+  "epsActual": 0.02,
+  "epsEstimated": 0.01,
+  "revenueActual": 29329000000,
+  "revenueEstimated": 11079840000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2014-10-23",
+  "epsActual": -0.05,
+  "epsEstimated": -0.04,
+  "revenueActual": 20579000000,
+  "revenueEstimated": 15813340000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2014-07-24",
+  "epsActual": -0.01,
+  "epsEstimated": -0.01,
+  "revenueActual": 19340000000,
+  "revenueEstimated": 14359950000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2014-04-24",
+  "epsActual": 0.01,
+  "epsEstimated": 0.01,
+  "revenueActual": 19741000000,
+  "revenueEstimated": 19741000000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2014-01-30",
+  "epsActual": 0.03,
+  "epsEstimated": 0.03,
+  "revenueActual": 25587000000,
+  "revenueEstimated": 33112590000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2013-10-24",
+  "epsActual": -0.0045,
+  "epsEstimated": -0.0045,
+  "revenueActual": 17092000000,
+  "revenueEstimated": 17092000000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2013-07-25",
+  "epsActual": -0.001,
+  "epsEstimated": 0.0025,
+  "revenueActual": 15704000000,
+  "revenueEstimated": 39260000000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2013-04-25",
+  "epsActual": 0.01,
+  "epsEstimated": 0.004,
+  "revenueActual": 16070000000,
+  "revenueEstimated": 14914970000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2013-01-29",
+  "epsActual": 0.01,
+  "epsEstimated": 0.01,
+  "revenueActual": 21268000000,
+  "revenueEstimated": 28357330000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2012-10-25",
+  "epsActual": -0.01,
+  "epsEstimated": -0.004,
+  "revenueActual": 13806000000,
+  "revenueEstimated": 4802087000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2012-07-26",
+  "epsActual": 0.001,
+  "epsEstimated": 0.001,
+  "revenueActual": 12834000000,
+  "revenueEstimated": 1604250000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2012-04-26",
+  "epsActual": 0.0145,
+  "epsEstimated": 0.0035,
+  "revenueActual": 13185000000,
+  "revenueEstimated": 3296250000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2012-01-31",
+  "epsActual": 0.02,
+  "epsEstimated": 0.0085,
+  "revenueActual": 17431000000,
+  "revenueEstimated": 15226490000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2011-10-25",
+  "epsActual": 0.007,
+  "epsEstimated": 0.012,
+  "revenueActual": 10876000000,
+  "revenueEstimated": 18644570000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2011-07-26",
+  "epsActual": 0.02,
+  "epsEstimated": 0.02,
+  "revenueActual": 9913000000,
+  "revenueEstimated": 8462317000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2011-04-26",
+  "epsActual": 0.02,
+  "epsEstimated": 0.03,
+  "revenueActual": 9857000000,
+  "revenueEstimated": 13665390000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2011-01-27",
+  "epsActual": 0.05,
+  "epsEstimated": 0.04,
+  "revenueActual": 12947000000,
+  "revenueEstimated": 12520180000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2010-10-21",
+  "epsActual": 0.03,
+  "epsEstimated": 0.02,
+  "revenueActual": 7560000000,
+  "revenueEstimated": 7115294000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2010-07-22",
+  "epsActual": 0.02,
+  "epsEstimated": 0.03,
+  "revenueActual": 6566000000,
+  "revenueEstimated": 7879200000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2010-04-22",
+  "epsActual": 0.03,
+  "epsEstimated": 0.03,
+  "revenueActual": 7131000000,
+  "revenueEstimated": 6590773000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2010-01-28",
+  "epsActual": 0.04,
+  "epsEstimated": 0.04,
+  "revenueActual": 9520000000,
+  "revenueEstimated": 8064000000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2009-10-22",
+  "epsActual": 0.02,
+  "epsEstimated": 0.02,
+  "revenueActual": 5449000000,
+  "revenueEstimated": 3995933000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2009-07-23",
+  "epsActual": 0.02,
+  "epsEstimated": 0.02,
+  "revenueActual": 4651000000,
+  "revenueEstimated": 4505656000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2009-04-23",
+  "epsActual": 0.02,
+  "epsEstimated": 0.02,
+  "revenueActual": 4889000000,
+  "revenueEstimated": 3696561000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2009-01-29",
+  "epsActual": 0.03,
+  "epsEstimated": 0.02,
+  "revenueActual": 6703000000,
+  "revenueEstimated": 5027250000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2008-10-22",
+  "epsActual": 0.014,
+  "epsEstimated": 0.0125,
+  "revenueActual": 4264000000,
+  "revenueEstimated": 3948148000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2008-07-23",
+  "epsActual": 0.02,
+  "epsEstimated": 0.013,
+  "revenueActual": 4063000000,
+  "revenueEstimated": 2855081000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2008-04-23",
+  "epsActual": 0.02,
+  "epsEstimated": 0.02,
+  "revenueActual": 4135000000,
+  "revenueEstimated": 3891765000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2008-01-30",
+  "epsActual": 0.02,
+  "epsEstimated": 0.02,
+  "revenueActual": 5672000000,
+  "revenueEstimated": 5672000000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2007-10-23",
+  "epsActual": 0.0095,
+  "epsEstimated": 0.009,
+  "revenueActual": 3262000000,
+  "revenueEstimated": 3090316000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2007-07-24",
+  "epsActual": 0.0095,
+  "epsEstimated": 0.008,
+  "revenueActual": 2886000000,
+  "revenueEstimated": 2430316000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2007-04-24",
+  "epsActual": 0.0135,
+  "epsEstimated": 0.0075,
+  "revenueActual": 3015000000,
+  "revenueEstimated": 2984850000,
+  "lastUpdated": "2026-11-03"
+ }
+]

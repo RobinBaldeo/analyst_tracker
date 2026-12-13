@@ -1,0 +1,722 @@
+[
+ {
+  "symbol": "AMGN",
+  "date": "2027-02-02",
+  "epsActual": null,
+  "epsEstimated": 5.6,
+  "revenueActual": null,
+  "revenueEstimated": 10464730000,
+  "lastUpdated": "2026-11-21"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2026-11-03",
+  "epsActual": 6.45,
+  "epsEstimated": 5.79,
+  "revenueActual": 10365000000,
+  "revenueEstimated": 10067850000,
+  "lastUpdated": "2026-12-05"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2026-08-04",
+  "epsActual": 6.29,
+  "epsEstimated": 5.62,
+  "revenueActual": 10054000000,
+  "revenueEstimated": 9426191000,
+  "lastUpdated": "2026-11-04"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2026-04-30",
+  "epsActual": 5.15,
+  "epsEstimated": 4.77,
+  "revenueActual": 8618000000,
+  "revenueEstimated": 8575078000,
+  "lastUpdated": "2026-07-31"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2026-02-03",
+  "epsActual": 5.29,
+  "epsEstimated": 4.73,
+  "revenueActual": 9866000000,
+  "revenueEstimated": 9474021000,
+  "lastUpdated": "2026-05-03"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2025-11-04",
+  "epsActual": 5.64,
+  "epsEstimated": 5.02,
+  "revenueActual": 9557000000,
+  "revenueEstimated": 8966454611,
+  "lastUpdated": "2026-02-04"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2025-08-05",
+  "epsActual": 6.02,
+  "epsEstimated": 5.28,
+  "revenueActual": 9167000000,
+  "revenueEstimated": 8935515047,
+  "lastUpdated": "2025-11-05"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2025-05-01",
+  "epsActual": 4.9,
+  "epsEstimated": 4.27,
+  "revenueActual": 8149000000,
+  "revenueEstimated": 8057527283,
+  "lastUpdated": "2025-08-01"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2025-02-04",
+  "epsActual": 5.31,
+  "epsEstimated": 5.04,
+  "revenueActual": 9086000000,
+  "revenueEstimated": 8881241859,
+  "lastUpdated": "2025-05-04"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2024-10-30",
+  "epsActual": 5.58,
+  "epsEstimated": 5.11,
+  "revenueActual": 8503000000,
+  "revenueEstimated": 8498309400,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2024-08-06",
+  "epsActual": 4.97,
+  "epsEstimated": 4.98,
+  "revenueActual": 8388000000,
+  "revenueEstimated": 8351854541,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2024-05-02",
+  "epsActual": 3.96,
+  "epsEstimated": 3.88,
+  "revenueActual": 7447000000,
+  "revenueEstimated": 7451599955,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2024-02-06",
+  "epsActual": 4.71,
+  "epsEstimated": 4.59,
+  "revenueActual": 8196000000,
+  "revenueEstimated": 8125898351,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2023-10-31",
+  "epsActual": 4.96,
+  "epsEstimated": 4.65,
+  "revenueActual": 6903000000,
+  "revenueEstimated": 6616190000,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2023-08-03",
+  "epsActual": 5,
+  "epsEstimated": 4.44,
+  "revenueActual": 6986000000,
+  "revenueEstimated": 6676170000,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2023-04-27",
+  "epsActual": 3.98,
+  "epsEstimated": 3.85,
+  "revenueActual": 6105000000,
+  "revenueEstimated": 6648340000,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2023-01-31",
+  "epsActual": 4.09,
+  "epsEstimated": 4.04,
+  "revenueActual": 6839000000,
+  "revenueEstimated": 6743826650,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2022-11-03",
+  "epsActual": 4.7,
+  "epsEstimated": 4.44,
+  "revenueActual": 6652000000,
+  "revenueEstimated": 6563726552,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2022-08-04",
+  "epsActual": 4.65,
+  "epsEstimated": 4.4,
+  "revenueActual": 6594000000,
+  "revenueEstimated": 6531441753,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2022-04-27",
+  "epsActual": 4.25,
+  "epsEstimated": 4.22,
+  "revenueActual": 6238000000,
+  "revenueEstimated": 6069329134,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2022-02-07",
+  "epsActual": 4.36,
+  "epsEstimated": 4.14,
+  "revenueActual": 6846000000,
+  "revenueEstimated": 6869301000,
+  "lastUpdated": "2026-06-08"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2021-11-02",
+  "epsActual": 4.67,
+  "epsEstimated": 4.22,
+  "revenueActual": 6706000000,
+  "revenueEstimated": 6711100000,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2021-08-03",
+  "epsActual": 4.38,
+  "epsEstimated": 4.13,
+  "revenueActual": 6526000000,
+  "revenueEstimated": 6450120000,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2021-04-27",
+  "epsActual": 3.7,
+  "epsEstimated": 4.05,
+  "revenueActual": 5901000000,
+  "revenueEstimated": 6285400000,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2021-02-02",
+  "epsActual": 3.81,
+  "epsEstimated": 3.36,
+  "revenueActual": 6634000000,
+  "revenueEstimated": 5812088495,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2020-10-28",
+  "epsActual": 4.37,
+  "epsEstimated": 3.81,
+  "revenueActual": 6423000000,
+  "revenueEstimated": 5599915331,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2020-07-28",
+  "epsActual": 4.25,
+  "epsEstimated": 3.81,
+  "revenueActual": 6206000000,
+  "revenueEstimated": 5592701000,
+  "lastUpdated": "2026-06-08"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2020-04-30",
+  "epsActual": 4.17,
+  "epsEstimated": 3.7,
+  "revenueActual": 6161000000,
+  "revenueEstimated": 5555242206,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2020-01-30",
+  "epsActual": 3.64,
+  "epsEstimated": 3.47,
+  "revenueActual": 6197000000,
+  "revenueEstimated": 5907579670,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2019-10-29",
+  "epsActual": 3.66,
+  "epsEstimated": 3.53,
+  "revenueActual": 5737000000,
+  "revenueEstimated": 5533226775,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2019-07-30",
+  "epsActual": 3.97,
+  "epsEstimated": 3.59,
+  "revenueActual": 5871000000,
+  "revenueEstimated": 5309040302,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2019-04-30",
+  "epsActual": 3.56,
+  "epsEstimated": 3.48,
+  "revenueActual": 5557000000,
+  "revenueEstimated": 5432123595,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2019-01-29",
+  "epsActual": 3.42,
+  "epsEstimated": 3.27,
+  "revenueActual": 6230000000,
+  "revenueEstimated": 5956754385,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2018-10-30",
+  "epsActual": 3.69,
+  "epsEstimated": 3.45,
+  "revenueActual": 5904000000,
+  "revenueEstimated": 5520000000,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2018-07-26",
+  "epsActual": 3.83,
+  "epsEstimated": 3.54,
+  "revenueActual": 6059000000,
+  "revenueEstimated": 5600224543,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2018-04-24",
+  "epsActual": 3.47,
+  "epsEstimated": 3.23,
+  "revenueActual": 5554000000,
+  "revenueEstimated": 5185867435,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2018-02-01",
+  "epsActual": 2.89,
+  "epsEstimated": 3.04,
+  "revenueActual": 5802000000,
+  "revenueEstimated": 6083065743,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2017-10-25",
+  "epsActual": 3.27,
+  "epsEstimated": 3.11,
+  "revenueActual": 5773000000,
+  "revenueEstimated": 5490529051,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2017-07-25",
+  "epsActual": 3.27,
+  "epsEstimated": 3.11,
+  "revenueActual": 5810000000,
+  "revenueEstimated": 5525718654,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2017-04-26",
+  "epsActual": 3.15,
+  "epsEstimated": 3,
+  "revenueActual": 5464000000,
+  "revenueEstimated": 5203809523,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2017-02-02",
+  "epsActual": 2.89,
+  "epsEstimated": 2.79,
+  "revenueActual": 5965000000,
+  "revenueEstimated": 5758598615,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2016-10-27",
+  "epsActual": 3.02,
+  "epsEstimated": 2.79,
+  "revenueActual": 5811000000,
+  "revenueEstimated": 5368440397,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2016-07-27",
+  "epsActual": 2.84,
+  "epsEstimated": 2.74,
+  "revenueActual": 5688000000,
+  "revenueEstimated": 5487718309,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2016-04-28",
+  "epsActual": 2.9,
+  "epsEstimated": 2.6,
+  "revenueActual": 5527000000,
+  "revenueEstimated": 4955241379,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2016-01-28",
+  "epsActual": 2.61,
+  "epsEstimated": 2.29,
+  "revenueActual": 5536000000,
+  "revenueEstimated": 4857256704,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2015-10-28",
+  "epsActual": 2.72,
+  "epsEstimated": 2.38,
+  "revenueActual": 5723000000,
+  "revenueEstimated": 5007624999,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2015-07-30",
+  "epsActual": 2.57,
+  "epsEstimated": 2.43,
+  "revenueActual": 5370000000,
+  "revenueEstimated": 5077470817,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2015-04-21",
+  "epsActual": 2.48,
+  "epsEstimated": 2.1,
+  "revenueActual": 5033000000,
+  "revenueEstimated": 4261814516,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2015-01-27",
+  "epsActual": 2.16,
+  "epsEstimated": 2.05,
+  "revenueActual": 5331000000,
+  "revenueEstimated": 5059513888,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2014-10-27",
+  "epsActual": 2.3,
+  "epsEstimated": 2.11,
+  "revenueActual": 5031000000,
+  "revenueEstimated": 4615395652,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2014-07-29",
+  "epsActual": 2.37,
+  "epsEstimated": 2.07,
+  "revenueActual": 5180000000,
+  "revenueEstimated": 4524303797,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2014-04-22",
+  "epsActual": 1.87,
+  "epsEstimated": 1.89,
+  "revenueActual": 4521000000,
+  "revenueEstimated": 4690235294,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2014-01-28",
+  "epsActual": 1.82,
+  "epsEstimated": 1.67,
+  "revenueActual": 5011000000,
+  "revenueEstimated": 4625538461,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2013-10-22",
+  "epsActual": 1.94,
+  "epsEstimated": 1.77,
+  "revenueActual": 4748000000,
+  "revenueEstimated": 4331938144,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2013-07-30",
+  "epsActual": 1.89,
+  "epsEstimated": 1.74,
+  "revenueActual": 4679000000,
+  "revenueEstimated": 4307650793,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2013-04-23",
+  "epsActual": 1.96,
+  "epsEstimated": 1.84,
+  "revenueActual": 4238000000,
+  "revenueEstimated": 3978530612,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2013-01-23",
+  "epsActual": 1.4,
+  "epsEstimated": 1.44,
+  "revenueActual": 4421000000,
+  "revenueEstimated": 4357842857,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2012-10-23",
+  "epsActual": 1.67,
+  "epsEstimated": 1.47,
+  "revenueActual": 4319000000,
+  "revenueEstimated": 3801754491,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2012-07-26",
+  "epsActual": 1.83,
+  "epsEstimated": 1.54,
+  "revenueActual": 4477000000,
+  "revenueEstimated": 3767530054,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2012-04-24",
+  "epsActual": 1.61,
+  "epsEstimated": 1.45,
+  "revenueActual": 4048000000,
+  "revenueEstimated": 3645714285,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2012-01-26",
+  "epsActual": 1.21,
+  "epsEstimated": 1.22,
+  "revenueActual": 3973000000,
+  "revenueEstimated": 4005834710,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2011-10-24",
+  "epsActual": 1.4,
+  "epsEstimated": 1.29,
+  "revenueActual": 3944000000,
+  "revenueEstimated": 3634114285,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2011-07-29",
+  "epsActual": 1.37,
+  "epsEstimated": 1.28,
+  "revenueActual": 3959000000,
+  "revenueEstimated": 3698919708,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2011-04-20",
+  "epsActual": 1.34,
+  "epsEstimated": 1.29,
+  "revenueActual": 3706000000,
+  "revenueEstimated": 3567716417,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2011-01-24",
+  "epsActual": 1.17,
+  "epsEstimated": 1.11,
+  "revenueActual": 3841000000,
+  "revenueEstimated": 3644025641,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2010-10-25",
+  "epsActual": 1.36,
+  "epsEstimated": 1.27,
+  "revenueActual": 3816000000,
+  "revenueEstimated": 3563470588,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2010-07-29",
+  "epsActual": 1.38,
+  "epsEstimated": 1.3,
+  "revenueActual": 3804000000,
+  "revenueEstimated": 3583478260,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2010-04-21",
+  "epsActual": 1.3,
+  "epsEstimated": 1.23,
+  "revenueActual": 3592000000,
+  "revenueEstimated": 3398584615,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2010-01-25",
+  "epsActual": 1.05,
+  "epsEstimated": 1.12,
+  "revenueActual": 3809000000,
+  "revenueEstimated": 4047062500,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2009-10-21",
+  "epsActual": 1.49,
+  "epsEstimated": 1.27,
+  "revenueActual": 3812000000,
+  "revenueEstimated": 3249154362,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2009-07-27",
+  "epsActual": 1.29,
+  "epsEstimated": 1.16,
+  "revenueActual": 3713000000,
+  "revenueEstimated": 3338821705,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2009-04-23",
+  "epsActual": 1.08,
+  "epsEstimated": 1.15,
+  "revenueActual": 3308000000,
+  "revenueEstimated": 3522407407,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2009-01-26",
+  "epsActual": 1.06,
+  "epsEstimated": 1.07,
+  "revenueActual": 3751000000,
+  "revenueEstimated": 3786386792,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2008-10-22",
+  "epsActual": 1.23,
+  "epsEstimated": 1.08,
+  "revenueActual": 3875000000,
+  "revenueEstimated": 3402439024,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2008-07-28",
+  "epsActual": 1.14,
+  "epsEstimated": 1.02,
+  "revenueActual": 3764000000,
+  "revenueEstimated": 3367789473,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2008-04-24",
+  "epsActual": 1.12,
+  "epsEstimated": 1.04,
+  "revenueActual": 3613000000,
+  "revenueEstimated": 3354928571,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2008-01-24",
+  "epsActual": 1,
+  "epsEstimated": 0.97,
+  "revenueActual": 3745000000,
+  "revenueEstimated": 3632650000,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2007-10-24",
+  "epsActual": 1.08,
+  "epsEstimated": 1.03,
+  "revenueActual": 3611000000,
+  "revenueEstimated": 3443824074,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2007-07-26",
+  "epsActual": 1.12,
+  "epsEstimated": 1.06,
+  "revenueActual": 3728000000,
+  "revenueEstimated": 3528285714,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2007-04-23",
+  "epsActual": 1.08,
+  "epsEstimated": 1.08,
+  "revenueActual": 3687000000,
+  "revenueEstimated": 3687000000,
+  "lastUpdated": "2025-04-24"
+ }
+]

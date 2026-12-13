@@ -1,0 +1,44 @@
+[
+ {
+  "symbol": "NVDA",
+  "date": "2024-06-10",
+  "numerator": 10,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "NVDA",
+  "date": "2021-07-20",
+  "numerator": 4,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "NVDA",
+  "date": "2007-09-11",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "NVDA",
+  "date": "2006-04-07",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "NVDA",
+  "date": "2001-09-12",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "NVDA",
+  "date": "2000-06-27",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ }
+]

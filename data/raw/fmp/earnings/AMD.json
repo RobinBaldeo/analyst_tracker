@@ -1,0 +1,722 @@
+[
+ {
+  "symbol": "AMD",
+  "date": "2027-02-02",
+  "epsActual": null,
+  "epsEstimated": 2.9,
+  "revenueActual": null,
+  "revenueEstimated": 17083740000,
+  "lastUpdated": "2026-11-20"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2026-11-03",
+  "epsActual": 2.09,
+  "epsEstimated": 1.95,
+  "revenueActual": 13377000000,
+  "revenueEstimated": 13099620000,
+  "lastUpdated": "2026-12-05"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2026-08-04",
+  "epsActual": 1.66,
+  "epsEstimated": 1.62,
+  "revenueActual": 11536000000,
+  "revenueEstimated": 11309650000,
+  "lastUpdated": "2026-11-04"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2026-05-05",
+  "epsActual": 1.37,
+  "epsEstimated": 1.29,
+  "revenueActual": 10253000000,
+  "revenueEstimated": 9900008000,
+  "lastUpdated": "2026-08-05"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2026-02-03",
+  "epsActual": 1.53,
+  "epsEstimated": 1.32,
+  "revenueActual": 10270000000,
+  "revenueEstimated": 9668357000,
+  "lastUpdated": "2026-05-03"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2025-11-04",
+  "epsActual": 1.2,
+  "epsEstimated": 1.17,
+  "revenueActual": 9246000000,
+  "revenueEstimated": 8756463065,
+  "lastUpdated": "2026-02-04"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2025-08-05",
+  "epsActual": 0.48,
+  "epsEstimated": 0.4787,
+  "revenueActual": 7685000000,
+  "revenueEstimated": 7414245177,
+  "lastUpdated": "2025-11-05"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2025-05-06",
+  "epsActual": 0.96,
+  "epsEstimated": 0.944,
+  "revenueActual": 7438000000,
+  "revenueEstimated": 7124413064,
+  "lastUpdated": "2025-08-06"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2025-02-04",
+  "epsActual": 1.09,
+  "epsEstimated": 1.08,
+  "revenueActual": 7658000000,
+  "revenueEstimated": 7532859637,
+  "lastUpdated": "2025-05-04"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2024-10-29",
+  "epsActual": 0.92,
+  "epsEstimated": 0.922,
+  "revenueActual": 6819000000,
+  "revenueEstimated": 6714743758,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2024-07-30",
+  "epsActual": 0.69,
+  "epsEstimated": 0.678,
+  "revenueActual": 5835000000,
+  "revenueEstimated": 5728584992,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2024-04-30",
+  "epsActual": 0.62,
+  "epsEstimated": 0.616,
+  "revenueActual": 5473000000,
+  "revenueEstimated": 5476961340,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2024-01-30",
+  "epsActual": 0.77,
+  "epsEstimated": 0.77,
+  "revenueActual": 6168000000,
+  "revenueEstimated": 5643760000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2023-10-31",
+  "epsActual": 0.7,
+  "epsEstimated": 0.68,
+  "revenueActual": 5800000000,
+  "revenueEstimated": 5369880000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2023-08-01",
+  "epsActual": 0.58,
+  "epsEstimated": 0.57,
+  "revenueActual": 5359000000,
+  "revenueEstimated": 5310690000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2023-05-02",
+  "epsActual": 0.6,
+  "epsEstimated": 0.56,
+  "revenueActual": 5353000000,
+  "revenueEstimated": 5299960000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2023-01-31",
+  "epsActual": 0.69,
+  "epsEstimated": 0.66,
+  "revenueActual": 5599000000,
+  "revenueEstimated": 5511663759,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2022-11-01",
+  "epsActual": 0.67,
+  "epsEstimated": 0.67,
+  "revenueActual": 5565000000,
+  "revenueEstimated": 5650883725,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2022-08-02",
+  "epsActual": 1.05,
+  "epsEstimated": 1.03,
+  "revenueActual": 6550000000,
+  "revenueEstimated": 6529838164,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2022-05-03",
+  "epsActual": 1.13,
+  "epsEstimated": 0.91,
+  "revenueActual": 5887000000,
+  "revenueEstimated": 5006769973,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2022-02-01",
+  "epsActual": 0.92,
+  "epsEstimated": 0.76,
+  "revenueActual": 4826000000,
+  "revenueEstimated": 4522709249,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2021-10-26",
+  "epsActual": 0.73,
+  "epsEstimated": 0.67,
+  "revenueActual": 4313000000,
+  "revenueEstimated": 4107640000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2021-07-27",
+  "epsActual": 0.63,
+  "epsEstimated": 0.54,
+  "revenueActual": 3850000000,
+  "revenueEstimated": 4112030000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2021-04-27",
+  "epsActual": 0.52,
+  "epsEstimated": 0.44,
+  "revenueActual": 3445000000,
+  "revenueEstimated": 3204420000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2021-01-26",
+  "epsActual": 0.52,
+  "epsEstimated": 0.47,
+  "revenueActual": 3244000000,
+  "revenueEstimated": 3016740000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2020-10-27",
+  "epsActual": 0.41,
+  "epsEstimated": 0.36,
+  "revenueActual": 2801000000,
+  "revenueEstimated": 2459414634,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2020-07-28",
+  "epsActual": 0.18,
+  "epsEstimated": 0.16,
+  "revenueActual": 1932000000,
+  "revenueEstimated": 1717333333,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2020-04-28",
+  "epsActual": 0.18,
+  "epsEstimated": 0.18,
+  "revenueActual": 1786000000,
+  "revenueEstimated": 1786000000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2020-01-28",
+  "epsActual": 0.32,
+  "epsEstimated": 0.3,
+  "revenueActual": 2127000000,
+  "revenueEstimated": 2060531250,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2019-10-29",
+  "epsActual": 0.18,
+  "epsEstimated": 0.18,
+  "revenueActual": 1801000000,
+  "revenueEstimated": 1801000000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2019-07-30",
+  "epsActual": 0.08,
+  "epsEstimated": 0.08,
+  "revenueActual": 1531000000,
+  "revenueEstimated": 1531000000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2019-04-30",
+  "epsActual": 0.06,
+  "epsEstimated": 0.05,
+  "revenueActual": 1272000000,
+  "revenueEstimated": 1060000000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2019-01-29",
+  "epsActual": 0.08,
+  "epsEstimated": 0.09,
+  "revenueActual": 1419000000,
+  "revenueEstimated": 1419000000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2018-10-24",
+  "epsActual": 0.13,
+  "epsEstimated": 0.12,
+  "revenueActual": 1653000000,
+  "revenueEstimated": 1525846153,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2018-07-25",
+  "epsActual": 0.14,
+  "epsEstimated": 0.13,
+  "revenueActual": 1756000000,
+  "revenueEstimated": 1630571428,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2018-04-25",
+  "epsActual": 0.11,
+  "epsEstimated": 0.09,
+  "revenueActual": 1647000000,
+  "revenueEstimated": 1347545454,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2018-01-30",
+  "epsActual": 0.08,
+  "epsEstimated": 0.05,
+  "revenueActual": 1340000000,
+  "revenueEstimated": 837500000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2017-10-24",
+  "epsActual": 0.1,
+  "epsEstimated": 0.08,
+  "revenueActual": 1584000000,
+  "revenueEstimated": 1267200000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2017-07-25",
+  "epsActual": 0.02,
+  "epsEstimated": null,
+  "revenueActual": 1151000000,
+  "revenueEstimated": null,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2017-05-01",
+  "epsActual": -0.04,
+  "epsEstimated": -0.05,
+  "revenueActual": 1178000000,
+  "revenueEstimated": 1178000000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2017-01-31",
+  "epsActual": -0.01,
+  "epsEstimated": -0.00737,
+  "revenueActual": 1106000000,
+  "revenueEstimated": 2212000000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2016-10-20",
+  "epsActual": 0.03,
+  "epsEstimated": null,
+  "revenueActual": 1307000000,
+  "revenueEstimated": null,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2016-07-21",
+  "epsActual": -0.05,
+  "epsEstimated": -0.09,
+  "revenueActual": 1027000000,
+  "revenueEstimated": 1643200000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2016-04-21",
+  "epsActual": -0.12,
+  "epsEstimated": -0.13,
+  "revenueActual": 832000000,
+  "revenueEstimated": 901333333,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2016-01-19",
+  "epsActual": -0.1,
+  "epsEstimated": -0.1,
+  "revenueActual": 958000000,
+  "revenueEstimated": 958000000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2015-10-15",
+  "epsActual": -0.17,
+  "epsEstimated": -0.11,
+  "revenueActual": 1061000000,
+  "revenueEstimated": 748941176,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2015-07-16",
+  "epsActual": -0.17,
+  "epsEstimated": -0.16,
+  "revenueActual": 942000000,
+  "revenueEstimated": 942000000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2015-04-16",
+  "epsActual": -0.09,
+  "epsEstimated": -0.06,
+  "revenueActual": 1030000000,
+  "revenueEstimated": 764775000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2015-01-20",
+  "epsActual": -0.46907,
+  "epsEstimated": -0.23454,
+  "revenueActual": 1239000000,
+  "revenueEstimated": 54536195700,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2014-10-16",
+  "epsActual": 0.03,
+  "epsEstimated": 0.0424,
+  "revenueActual": 1429000000,
+  "revenueEstimated": 1905333333,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2014-07-17",
+  "epsActual": 0.02,
+  "epsEstimated": 0.02525,
+  "revenueActual": 1441000000,
+  "revenueEstimated": 2161500000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2014-04-17",
+  "epsActual": 0.02,
+  "epsEstimated": null,
+  "revenueActual": 1397000000,
+  "revenueEstimated": null,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2014-01-21",
+  "epsActual": 0.06,
+  "epsEstimated": 0.06,
+  "revenueActual": 1589000000,
+  "revenueEstimated": 1324166666,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2013-10-17",
+  "epsActual": 0.04,
+  "epsEstimated": 0.02144,
+  "revenueActual": 1461000000,
+  "revenueEstimated": 730500000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2013-07-18",
+  "epsActual": -0.09,
+  "epsEstimated": -0.12,
+  "revenueActual": 1161000000,
+  "revenueEstimated": 1548000000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2013-04-18",
+  "epsActual": -0.13,
+  "epsEstimated": -0.17,
+  "revenueActual": 1088000000,
+  "revenueEstimated": 1506461538,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2013-01-22",
+  "epsActual": -0.14,
+  "epsEstimated": -0.2,
+  "revenueActual": 1155000000,
+  "revenueEstimated": 1649999999,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2012-10-18",
+  "epsActual": -0.2,
+  "epsEstimated": -0.15,
+  "revenueActual": 1269000000,
+  "revenueEstimated": 951750000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2012-07-19",
+  "epsActual": 0.06,
+  "epsEstimated": 0.07,
+  "revenueActual": 1413000000,
+  "revenueEstimated": 1648500000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2012-04-19",
+  "epsActual": 0.12,
+  "epsEstimated": 0.09,
+  "revenueActual": 1585000000,
+  "revenueEstimated": 1188750000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2012-01-24",
+  "epsActual": 0.19,
+  "epsEstimated": 0.16,
+  "revenueActual": 6568000000,
+  "revenueEstimated": 1424000000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2011-10-27",
+  "epsActual": 0.15,
+  "epsEstimated": 0.1,
+  "revenueActual": 1690000000,
+  "revenueEstimated": 1126666666,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2011-07-21",
+  "epsActual": 0.09,
+  "epsEstimated": 0.08,
+  "revenueActual": 1574000000,
+  "revenueEstimated": 1399111111,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2011-04-21",
+  "epsActual": 0.08,
+  "epsEstimated": 0.05,
+  "revenueActual": 1613000000,
+  "revenueEstimated": 1008125000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2011-01-20",
+  "epsActual": 0.14,
+  "epsEstimated": 0.11,
+  "revenueActual": 6494000000,
+  "revenueEstimated": 1295642857,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2010-10-14",
+  "epsActual": 0.15,
+  "epsEstimated": 0.06,
+  "revenueActual": 1618000000,
+  "revenueEstimated": 647200000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2010-07-15",
+  "epsActual": 0.11,
+  "epsEstimated": 0.06,
+  "revenueActual": 1653000000,
+  "revenueEstimated": 1534190625,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2010-04-15",
+  "epsActual": 0.09,
+  "epsEstimated": 0.0225,
+  "revenueActual": 1574000000,
+  "revenueEstimated": 699555555,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2010-01-21",
+  "epsActual": 1.52,
+  "epsEstimated": -0.18,
+  "revenueActual": 5403000000,
+  "revenueEstimated": 194921052,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2009-10-15",
+  "epsActual": -0.18,
+  "epsEstimated": -0.42,
+  "revenueActual": 1396000000,
+  "revenueEstimated": 3257333333,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2009-07-21",
+  "epsActual": -0.49,
+  "epsEstimated": -0.47,
+  "revenueActual": 1184000000,
+  "revenueEstimated": 1135673469,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2009-04-21",
+  "epsActual": -0.66,
+  "epsEstimated": -0.66,
+  "revenueActual": 1177000000,
+  "revenueEstimated": 1177000000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2009-01-22",
+  "epsActual": -0.69,
+  "epsEstimated": -0.54,
+  "revenueActual": 5808000000,
+  "revenueEstimated": 909391304,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2008-10-16",
+  "epsActual": 0.13,
+  "epsEstimated": -0.4,
+  "revenueActual": 1776000000,
+  "revenueEstimated": 5529230769,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2008-07-17",
+  "epsActual": -0.6,
+  "epsEstimated": -0.52,
+  "revenueActual": 1349000000,
+  "revenueEstimated": 1180400000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2008-04-17",
+  "epsActual": -0.51,
+  "epsEstimated": -0.51,
+  "revenueActual": 1505000000,
+  "revenueEstimated": 1487000000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2008-01-17",
+  "epsActual": -0.17,
+  "epsEstimated": -0.36,
+  "revenueActual": 6013000000,
+  "revenueEstimated": 3678352941,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2007-10-18",
+  "epsActual": -0.49,
+  "epsEstimated": -0.62,
+  "revenueActual": 1632000000,
+  "revenueEstimated": 2128244897,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2007-07-19",
+  "epsActual": -0.95,
+  "epsEstimated": -0.85,
+  "revenueActual": 1378000000,
+  "revenueEstimated": 1171210526,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2007-04-19",
+  "epsActual": -0.9,
+  "epsEstimated": -0.48,
+  "revenueActual": 1233000000,
+  "revenueEstimated": 858283588,
+  "lastUpdated": "2025-04-25"
+ }
+]

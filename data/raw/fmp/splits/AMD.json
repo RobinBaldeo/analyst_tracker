@@ -1,0 +1,44 @@
+[
+ {
+  "symbol": "AMD",
+  "date": "2000-08-22",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "AMD",
+  "date": "1983-08-23",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "AMD",
+  "date": "1982-10-28",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "AMD",
+  "date": "1980-10-24",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "AMD",
+  "date": "1979-09-18",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "AMD",
+  "date": "1978-09-19",
+  "numerator": 1499,
+  "denominator": 1000,
+  "splitType": "stock-split"
+ }
+]

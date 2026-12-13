@@ -1,0 +1,710 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+.bx{font-family:var(--font-anthropic-sans);color:var(--color-fg);display:flex;flex-direction:column;gap:var(--cds-gap-xl)}
+.bx h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0;line-height:1.2}
+.bx h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 var(--cds-gap-xs)}
+.bx h2.stock{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title)}
+.bx h3{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:0 0 var(--cds-gap-xs)}
+.bx .sub{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin:var(--cds-gap-xs) 0 0}
+.bx .lede{font-size:var(--cds-font-size-body);max-width:78ch;margin:var(--cds-gap-sm) 0 0;line-height:1.55}
+.bx .pickrow{display:flex;flex-wrap:wrap;align-items:center;gap:var(--cds-gap-sm);margin-top:var(--cds-gap-md)}
+.bx .pickrow label{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.bx .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:var(--cds-gap-md)}
+.bx .card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.bx .tile .k{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.bx .tile .v{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums;margin-top:var(--cds-gap-xs)}
+.bx .tile .n{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:var(--cds-gap-xs)}
+.bx .note{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:var(--cds-gap-sm) 0 0;max-width:88ch;line-height:1.5}
+.bx .chart{position:relative;min-height:380px}
+.bx .chart.small{min-height:240px}
+.bx .chart.street{min-height:300px}
+.bx svg{display:block;width:100%;overflow:visible}
+.bx svg text{fill:var(--cds-text-secondary);font-size:var(--cds-font-size-caption)}
+.bx .axis path,.bx .axis line{stroke:var(--cds-chart-axis)}
+.bx .grid line{stroke:var(--cds-chart-grid)}
+.bx .grid path{display:none}
+.bx .legend{display:flex;flex-wrap:wrap;gap:var(--cds-gap-xs) var(--cds-gap-md);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-bottom:var(--cds-gap-sm)}
+.bx .sw{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.bx .tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:var(--cds-pad-sm) var(--cds-pad-md);font-size:var(--cds-font-size-caption);line-height:1.45;max-width:270px;z-index:3}
+.bx .tip b{font-weight:var(--cds-font-weight-medium)}
+.bx .tip .m{color:var(--cds-text-secondary)}
+.bx .tw{overflow-x:auto}
+.bx table{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums}
+.bx th,.bx td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--color-border-line);vertical-align:top}
+.bx th{color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium);white-space:nowrap}
+.bx .num{text-align:right;white-space:nowrap}
+.bx td.firm{white-space:nowrap;font-weight:var(--cds-font-weight-medium)}
+.bx .call{white-space:nowrap;line-height:1.4}
+.bx .call .l2{color:var(--color-fg-muted)}
+.bx .call .ok{color:var(--color-ok)}
+.bx .glance tbody tr{cursor:pointer}
+.bx .glance tbody tr:hover td{background:var(--color-bg)}
+.bx .glance tbody tr.cur td{background:var(--color-bg);font-weight:var(--cds-font-weight-medium)}
+.bx .pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:var(--cds-gap-md)}
+.bx details summary{cursor:pointer;font-weight:var(--cds-font-weight-medium)}
+.bx details p,.bx details li{font-size:var(--cds-font-size-caption);line-height:1.55;max-width:88ch}
+.bx .err{color:var(--color-bad);font-size:var(--cds-font-size-caption)}
+.bx .draft{color:var(--color-warn);font-weight:var(--cds-font-weight-medium)}
+.bx .dots{white-space:nowrap;line-height:1}
+.bx .dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:3px;vertical-align:-1px;box-sizing:border-box}
+.bx .dot.met,.bx .sw.met{background:var(--color-ok)}
+.bx .dot.missed,.bx .sw.missed{background:var(--color-bad)}
+.bx .dot.open,.bx .sw.open{background:transparent;border:2px solid var(--cds-chart-muted)}
+.bx .res.met{color:var(--color-ok)}
+.bx .res.missed{color:var(--color-bad)}
+.bx .res.open{color:var(--color-fg-muted)}
+.bx .call a{color:inherit}
+.bx #track h3{margin-top:var(--cds-gap-lg)}
+.bx .revbar{display:flex;gap:1px;height:12px;min-width:120px;border-radius:3px;overflow:hidden;margin-top:2px}
+.bx .revbar span{flex:0 0 0}
+.bx .up,.bx .sw.up{background:var(--color-ok)}
+.bx .down,.bx .sw.down{background:var(--color-bad)}
+.bx .same,.bx .sw.same{background:var(--cds-chart-muted)}
+.bx .new,.bx .sw.new{background:var(--color-border-line)}
+</style>
+
+<div class="bx" data-read lang="en">
+
+<header id="top">
+  <h1>Analyst ranking reports</h1>
+  <p class="sub">Which research firms' 12-month price targets came closest to the actual price · as of <span data-draw="v" data-source="summary" data-field="as_of" data-row="0" data-fmt="date" class="dash-skeleton">—</span> · <span class="draft">Draft: firm names come from a firm map that hasn't been reviewed yet.</span></p>
+</header>
+
+<section class="card" id="glance">
+  <h2>All stocks at a glance</h2>
+  <p class="note">Pick a row (or use the menu below) to open that stock's report.</p>
+  <div class="tw">
+    <table class="glance" data-source="summary" data-row-key="symbol">
+      <thead><tr><th data-field="symbol">Stock</th><th data-field="company">Company</th><th data-field="last_close" class="num">Last close</th><th data-field="street_median_target" class="num">Median target</th><th data-field="street_median_upside_pct" class="num">vs close</th><th data-field="street_firms" class="num">Firms with a target</th><th data-field="firms_ranked" class="num">Firms ranked</th><th data-field="top_firm">Top-ranked firm</th></tr></thead>
+      <tbody data-draw="glance"></tbody>
+    </table>
+  </div>
+  <p class="note">Median target = median of each firm's latest target from the past 12 months. Firms ranked includes firms ranked on only 1 or 2 scorable calls.</p>
+</section>
+
+<section id="report">
+  <div class="pickrow"><label for="bx-pick">Report for</label><select id="bx-pick" class="dash-select" data-draw="picker" aria-label="Stock" data-source="summary"></select></div>
+  <h2 class="stock" id="stock-title"><span data-draw="v" data-sym data-source="summary" data-field="company" data-where="symbol=" class="dash-skeleton">—</span> (<span data-draw="v" data-sym data-source="summary" data-field="symbol" data-where="symbol=">—</span>)</h2>
+  <p class="lede" id="takeaway"><b data-draw="v" data-sym data-source="summary" data-field="top_firm" data-where="symbol=" class="dash-skeleton">—</b> ranks first: its last <span data-draw="v" data-sym data-source="summary" data-field="top_firm_calls_used" data-where="symbol=" data-fmt="int">—</span> scored targets came within an average of <b data-draw="v" data-sym data-source="summary" data-field="top_firm_avg_gap_pct" data-where="symbol=" data-fmt="pct1">—</b> of the price (0% means every one was reached), and the newest of them is from <b data-draw="v" data-sym data-source="summary" data-field="top_firm_last_scored_call" data-where="symbol=" data-fmt="date">—</b>. Today the <span data-draw="v" data-sym data-source="summary" data-field="street_firms" data-where="symbol=" data-fmt="int">—</span> firms with a target from the past year have a median target of <b data-draw="v" data-sym data-source="summary" data-field="street_median_target" data-where="symbol=" data-fmt="usd0">—</b>, <b data-draw="v" data-sym data-source="summary" data-field="street_median_upside_pct" data-where="symbol=" data-fmt="spct0">—</b> against the last close.</p>
+</section>
+
+<section class="tiles" id="tiles" data-fetchpriority="high">
+  <div class="card tile" id="tile-close"><div class="k">Last close</div><div class="v" data-draw="v" data-sym data-source="summary" data-field="last_close" data-where="symbol=" data-fmt="usd2">—</div><div class="n">on <span data-draw="v" data-sym data-source="summary" data-field="last_close_date" data-where="symbol=" data-fmt="date">—</span></div></div>
+  <div class="card tile" id="tile-street"><div class="k">Street median target</div><div class="v" data-draw="v" data-sym data-source="summary" data-field="street_median_target" data-where="symbol=" data-fmt="usd0">—</div><div class="n">range <span data-draw="v" data-sym data-source="summary" data-field="street_low_target" data-where="symbol=" data-fmt="usd0">—</span>–<span data-draw="v" data-sym data-source="summary" data-field="street_high_target" data-where="symbol=" data-fmt="usd0">—</span> · latest target per firm, past 12 months</div></div>
+  <div class="card tile" id="tile-upside"><div class="k">Implied upside (median)</div><div class="v" data-draw="v" data-sym data-source="summary" data-field="street_median_upside_pct" data-where="symbol=" data-fmt="spct0">—</div><div class="n">median target vs last close</div></div>
+  <div class="card tile" id="tile-firms"><div class="k">Firms ranked</div><div class="v" data-draw="v" data-sym data-source="summary" data-field="firms_ranked" data-where="symbol=" data-fmt="int">—</div><div class="n"><span data-draw="v" data-sym data-source="summary" data-field="firms_ranked_partial" data-where="symbol=" data-fmt="int">—</span> of them on 1–2 calls · <span data-draw="v" data-sym data-source="summary" data-field="firms_not_ranked" data-where="symbol=" data-fmt="int">—</span> more have no scorable call yet</div></div>
+  <div class="card tile" id="tile-calls"><div class="k">Calls scored</div><div class="v" data-draw="v" data-sym data-source="summary" data-field="calls_used" data-where="symbol=" data-fmt="int">—</div><div class="n">used in the ranking, of <span data-draw="v" data-sym data-source="summary" data-field="calls_total" data-where="symbol=" data-fmt="int">—</span> cleaned calls</div></div>
+</section>
+
+<section class="card" id="price-chart">
+  <h2>The top 5 firms' scored targets against the price</h2>
+  <p class="note">Dot = the call and its target. Line = the 12 months the target was scored over. × = the closest the price came (where it first reached the target, for a hit). Point at a mark for details.</p>
+  <div class="chart" data-draw="pricechart" data-source="prices calls"></div>
+</section>
+
+<section class="card" id="track">
+  <h2>Track record: did each firm's targets come true?</h2>
+  <p class="lede">Of the <span data-draw="v" data-sym data-source="summary" data-field="track_targets" data-where="symbol=" data-fmt="int" class="dash-skeleton">—</span> price targets counted on this stock, <b data-draw="v" data-sym data-source="summary" data-field="track_met" data-where="symbol=" data-fmt="int">—</b> were met, <b data-draw="v" data-sym data-source="summary" data-field="track_missed" data-where="symbol=" data-fmt="int">—</b> never were, and <span data-draw="v" data-sym data-source="summary" data-field="track_open" data-where="symbol=" data-fmt="int">—</span> are still open. That is <b data-draw="v" data-sym data-source="summary" data-field="track_met_rate_pct" data-where="symbol=" data-fmt="pct0">—</b> met among the targets whose outcome is known. Of the met targets whose next <span data-draw="v" data-sym data-source="summary" data-field="hold_days" data-where="symbol=" data-fmt="int">—</span> days have passed, <b data-draw="v" data-sym data-source="summary" data-field="track_held" data-where="symbol=" data-fmt="int">—</b> of <span data-draw="v" data-sym data-source="summary" data-field="track_held_decided" data-where="symbol=" data-fmt="int">—</span> (<b data-draw="v" data-sym data-source="summary" data-field="track_held_rate_pct" data-where="symbol=" data-fmt="pct0">—</b>) held: the average close over the <span data-draw="v" data-sym data-source="summary" data-field="hold_days" data-where="symbol=" data-fmt="int">—</span> days after the price first reached the target stayed at or beyond it.</p>
+  <p class="note">A target is met when a daily close reaches it within 12 months (252 trading days) of the call: at or above it for a target above the price, at or below it for one below. Every target counts here, not only the last 3, except reiterations of an unchanged target. A target set within 30 days of the firm's previous counted one is listed but not counted, so a string of updates during one move counts once. After a target is met, the closes over the following 30 calendar days show whether the move stuck: their average against the target, and the share of those days still at or beyond it (above a bullish target, below a bearish one). Pick a firm to see each of its calls.</p>
+  <h3 id="revisions">Raising or lowering targets lately</h3>
+  <p class="note">Each firm that set a target in the period, its newest target there against its last one before the period began: raised or lowered by more than 0.5%, unchanged, or new coverage (no earlier target from that firm). Each firm counts once, and the percentages are of those firms. Periods end on the as-of date.</p>
+  <div class="legend"><span><i class="sw up"></i>raised</span><span><i class="sw same"></i>unchanged</span><span><i class="sw new"></i>new coverage</span><span><i class="sw down"></i>lowered</span></div>
+  <div class="tw">
+    <table data-source="revisions" data-row-key="symbol,window_days">
+      <thead><tr><th data-field="window_days">Period</th><th data-field="firms" class="num">Firms with a target</th><th data-field="raised" class="num">Raised</th><th data-field="lowered" class="num">Lowered</th><th data-field="unchanged" class="num">Unchanged</th><th data-field="new_coverage" class="num">New coverage</th><th data-field="median_change_pct" class="num">Median change</th><th>Split</th></tr></thead>
+      <tbody data-draw="revbody"></tbody>
+    </table>
+  </div>
+  <p class="note">Median change = the middle of the raised, lowered and unchanged firms' changes, new coverage aside.</p>
+  <h3 id="track-firms">Each firm's record</h3>
+  <div class="legend"><span><i class="sw met"></i>met</span><span><i class="sw missed"></i>never met</span><span><i class="sw open"></i>still open (under 12 months old)</span></div>
+  <div class="tw">
+    <table class="glance" data-source="track" data-row-key="symbol,firm">
+      <thead><tr><th data-field="firm">Firm</th><th data-field="analyst_latest">Analyst</th><th data-field="targets" class="num">Targets</th><th data-field="met" class="num">Met</th><th data-field="missed" class="num">Never met</th><th data-field="open" class="num">Open</th><th data-field="met_rate_pct" class="num">Met rate</th><th data-field="held" class="num">Held 30 days</th><th>Record, oldest to newest</th></tr></thead>
+      <tbody data-draw="trackbody"></tbody>
+    </table>
+  </div>
+  <p class="note">Met rate = met ÷ (met + never met); open targets don't count yet. Held 30 days = met targets whose average close over the next 30 days stayed at or beyond the target, of those whose 30 days have passed, with that average against the target. Analyst is the name on the firm's most recent call where FMP gives one; earlier names are listed under it.</p>
+  <h3 id="track-firm">Every target from <span data-draw="trackfirm" data-source="track" data-field="firm">—</span>, newest first</h3>
+  <div class="tw">
+    <table data-source="calls" data-row-key="call_id">
+      <thead><tr><th data-field="call_date">Date</th><th data-field="analyst">Analyst</th><th data-field="action">Action</th><th data-field="target" class="num">Target</th><th data-field="price_at_call" class="num">Price then</th><th data-field="outcome">Result</th><th data-field="news_url">Source</th></tr></thead>
+      <tbody data-draw="trackcalls"></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="card" id="ranking">
+  <h2>Ranking by closeness</h2>
+  <p class="note">Each firm is scored on up to 3 calls at least 12 months apart, working back from its newest scored call, so no two calls are judged on the same months of prices. Each call shows its month, target and boldness (target vs the price at the call), then whether the price reached the target within 12 months or how far off it stayed at its closest. A firm with only 1 or 2 scorable calls is ranked on those (Hits shows how many were used), so its place rests on less evidence. Latest prediction is the firm's most recent target, scored or not, against the last close. Ranked by the average closest gap, lower is better; ties go to more hits, then to the bolder firm. Under a reached call, "then" gives the average close over the next 30 days against the target and the share of those days still at or beyond it; Hits counts how many reached calls held (average stayed at or beyond the target).</p>
+  <div class="tw">
+    <table data-source="ranking" data-row-key="symbol,firm">
+      <thead><tr><th data-field="rank" class="num">Rank</th><th data-field="firm">Firm</th><th>Call 1 (oldest)</th><th>Call 2</th><th>Call 3 (newest)</th><th>Latest prediction</th><th data-field="avg_closest_gap_pct" class="num">Avg closest gap</th><th class="num">Hits</th><th data-field="avg_boldness_pct" class="num">Avg boldness</th><th data-field="avg_gap_12m_pct" class="num">Avg 12-month gap</th></tr></thead>
+      <tbody data-draw="rankbody"></tbody>
+    </table>
+  </div>
+  <p class="note">12-month gap = price after 252 trading days vs the target; negative means the target was too high.</p>
+  <details id="not-ranked">
+    <summary>Firms not ranked yet (no call old enough to score)</summary>
+    <div class="tw">
+      <table data-source="ranking" data-row-key="symbol,firm">
+        <thead><tr><th data-field="firm">Firm</th><th data-field="n_matured_calls" class="num">Matured calls</th><th>Latest prediction</th></tr></thead>
+        <tbody data-draw="unrankbody"></tbody>
+      </table>
+    </div>
+  </details>
+</section>
+
+<section class="card" id="street">
+  <h2>What each firm says now</h2>
+  <p class="note">Each firm's latest target from the past 12 months, against the last close and the median. Ranked firms are colored and show their rank.</p>
+  <div class="legend"><span><i class="sw sw-ranked"></i>ranked firm</span><span><i class="sw sw-unranked"></i>not ranked</span></div>
+  <div class="chart street" data-draw="street" data-source="latest summary"></div>
+  <details id="latest-table">
+    <summary>Latest targets as a table</summary>
+    <div class="tw">
+      <table data-source="latest" data-row-key="symbol,firm">
+        <thead><tr><th data-field="firm">Firm</th><th data-field="firm_rank" class="num">Rank</th><th data-field="call_date">Date</th><th data-field="action">Action</th><th data-field="rating">Rating</th><th data-field="target" class="num">Target</th><th data-field="upside_pct" class="num">vs last close</th></tr></thead>
+        <tbody data-draw="latestbody"></tbody>
+      </table>
+    </div>
+  </details>
+</section>
+
+<section class="card" id="caveats">
+  <h2>How much to read into these rankings</h2>
+  <p class="lede">Closeness rewards timid targets and lucky timing. Across all <span data-draw="v" data-source="context" data-field="stocks" data-row="0" data-fmt="int">—</span> stocks in the run, targets set within 5% of the price were reached <b data-draw="v" data-source="context" data-field="hit_rate_pct" data-where="kind=boldness&amp;group=under 5%25" data-fmt="pct0">—</b> of the time, against <b data-draw="v" data-source="context" data-field="hit_rate_pct" data-where="kind=boldness&amp;group=30%25+" data-fmt="pct0">—</b> for targets 30% or more away. Calls made in 2022 were reached <b data-draw="v" data-source="context" data-field="hit_rate_pct" data-where="kind=year&amp;group=2022" data-fmt="pct0">—</b> of the time, against <b data-draw="v" data-source="context" data-field="hit_rate_pct" data-where="kind=year&amp;group=2024" data-fmt="pct0">—</b> for 2024, so a firm whose last calls fell in a good year ranks higher. Each firm's calls come from different periods, 3 calls are few, and a firm ranked on a single call can sit near the top on one lucky target. Treat the order as a description of the past, not a forecast of who will be right next.</p>
+  <div class="pair">
+    <div id="ctx-boldness"><h3>Targets reached within 12 months, by distance from the price</h3><div class="chart small" data-draw="ctxbars" data-kind="boldness" data-source="context"></div></div>
+    <div id="ctx-year"><h3>Targets reached within 12 months, by year of the call</h3><div class="chart small" data-draw="ctxbars" data-kind="year" data-source="context"></div></div>
+  </div>
+</section>
+
+<details id="method">
+  <summary>Definitions and data</summary>
+  <ul>
+    <li><b>Calls:</b> analysts' price-target actions from FMP's price-target news, 2022 onward, cleaned (headline checked against the API fields, wrong company and recap roundups removed, same-day roundup rows kept when FMP's price matches ours, reiterations excluded from scoring). Calls FMP doesn't have are added from Yahoo Finance's analyst actions (a Yahoo call is skipped when FMP has a call from the same firm within 3 days); Yahoo calls are dated by the day Yahoo recorded them, scored against the close before that day, and have no analyst name or article link. Firm names are grouped by a firm map that has not been reviewed yet.</li>
+    <li><b>After a hit:</b> the closes on the trading days in the 30 calendar days after the first close at or beyond the target. Their average is compared with the target, and the share of them still at or beyond it is given. A target "held" if that average stayed at or beyond it; this is decided only once the 30 days have passed.</li>
+    <li><b>Raising or lowering:</b> for the 30, 90 and 180 days up to the as-of date, each firm with a target in that period (tier A and B calls, reiterations included) is compared on its newest target there against its last target before the period. More than 0.5% higher is raised, more than 0.5% lower is lowered, anything else unchanged; a firm with no earlier target is new coverage.</li>
+    <li><b>Spacing:</b> per firm and stock, a call counts only if it is at least 30 calendar days after the last counted one, so a burst of updates doesn't count three times.</li>
+    <li><b>Matured:</b> a call is scored only once all 252 trading days (about 12 months) after it have prices by the as-of date.</li>
+    <li><b>Closest gap:</b> the smallest distance between the daily close and the target over those 252 days; 0% if the price reached the target (at or above it for a bullish target, at or below for a bearish one).</li>
+    <li><b>Boldness:</b> target ÷ price at the call − 1. The price at the call is the last close before the call was published.</li>
+    <li><b>Ranking:</b> each firm's newest matured call on the stock, then the newest made at least 12 months (365 days) before the last one taken, up to 3, averaged; their 12-month windows don't overlap. Firms with only 1 or 2 such calls are ranked on those; firms with none are listed with their latest prediction but not ranked.</li>
+    <li><b>Latest prediction:</b> the firm's most recent price target on the stock up to the as-of date, whether or not it has been scored yet (reiterations included), compared with the last close.</li>
+    <li><b>Track record:</b> every target a firm set on the stock, reiterations of an unchanged target aside. One set within 30 days of the firm's previous counted target is listed but not counted (the same spacing as the ranking). Met = a daily close reached the target within 252 trading days of the call, even if that window is still running; never met = the window ended without that; open = not reached yet and the window is still running. Analyst names come from FMP and are missing on some calls and on every Yahoo call.</li>
+    <li><b>Prices and targets</b> are split-adjusted daily closes from FMP (Yahoo fills any day FMP is missing). Printing or exporting gives the report for the stock that is selected.</li>
+  </ul>
+</details>
+
+</div>
+
+<script>
+(() => {
+  const P = d3.utcParse('%Y-%m-%d');
+  const F = {
+    usd2: v => '$' + d3.format(',.2f')(v),
+    usd0: v => '$' + d3.format(',.0f')(v),
+    pct1: v => d3.format('.1f')(v) + '%',
+    pct0: v => d3.format('.0f')(v) + '%',
+    spct0: v => d3.format('+.0f')(v) + '%',
+    int: v => d3.format(',')(v),
+    date: v => d3.utcFormat('%b %-d, %Y')(P(v)),
+    mon: v => d3.utcFormat('%b %Y')(P(v)),
+    spct1: v => d3.format('+.1f')(v) + '%',
+    text: v => String(v)
+  };
+  const BX = window.BX = { P, F, sym: null };
+  BX.DRAWS = ['v', 'picker', 'glance', 'pricechart', 'revbody', 'trackbody', 'trackfirm', 'trackcalls', 'rankbody', 'unrankbody', 'latestbody', 'street'];
+  BX.current = () => {
+    const d = dash.data('summary');
+    const syms = d.status === 'ok' ? d.data.map(r => r.symbol) : [];
+    if (!syms.length) return null;
+    if (!syms.includes(BX.sym)) {
+      const h = decodeURIComponent((location.hash || '').replace(/^#/, '')).toUpperCase();
+      BX.sym = syms.includes(h) ? h : syms[0];
+    }
+    return BX.sym;
+  };
+  BX.select = s => {
+    if (!s || s === BX.sym) return;
+    BX.sym = s;
+    BX.firm = null;
+    try { dash.setLink(s); } catch (e) { /* link is optional */ }
+    BX.DRAWS.forEach(n => dash.draw(n));
+  };
+  BX.key = (sym, firm) => encodeURIComponent(sym) + ',' + encodeURIComponent(firm);
+  function rowFor(el, rows) {
+    if (el.dataset.row != null) return rows[+el.dataset.row];
+    const w = (el.dataset.where || '').split('&').map(p => p.split('=').map(decodeURIComponent));
+    return rows.find(r => w.every(([k, v]) => String(r[k]) === v));
+  }
+  dash.draw('v', el => {
+    const d = dash.data(el.dataset.source);
+    if (d.status === 'loading') { el.textContent = '—'; return; }
+    el.classList.remove('dash-skeleton');
+    if (d.status !== 'ok') { el.textContent = '—'; return; }
+    if (el.hasAttribute('data-sym')) el.dataset.where = 'symbol=' + encodeURIComponent(BX.current() || '');
+    const r = rowFor(el, d.data);
+    const v = r ? r[el.dataset.field] : null;
+    el.textContent = v == null || v === '' ? '—' : (F[el.dataset.fmt] || F.text)(v);
+  });
+  document.querySelectorAll('.bx .sw-ranked').forEach(e => { e.style.background = dash.colors[0]; });
+  document.querySelectorAll('.bx .sw-unranked').forEach(e => { e.style.background = 'var(--cds-chart-muted)'; });
+})();
+</script>
+
+<script>
+(() => {
+  const { F } = window.BX;
+  window.BX.state = (el, ids, what) => {
+    const ds = ids.map(id => dash.data(id));
+    if (ds.some(d => d.status === 'loading')) { el.classList.add('dash-skeleton'); el.replaceChildren(); return null; }
+    el.classList.remove('dash-skeleton');
+    if (ds.some(d => d.status !== 'ok')) {
+      const p = document.createElement('p');
+      p.className = 'err';
+      p.textContent = ds.some(d => d.status === 'error') ? 'The ' + what + ' could not load its data.' : '—';
+      el.replaceChildren(p);
+      return null;
+    }
+    return ds.map(d => d.data);
+  };
+  window.BX.tip = (el) => {
+    const t = document.createElement('div');
+    t.className = 'tip';
+    t.hidden = true;
+    el.appendChild(t);
+    return {
+      show(lines, x, y) {
+        t.replaceChildren(...lines.map(([txt, cls]) => { const d = document.createElement('div'); if (cls === 'h') { const b = document.createElement('b'); b.textContent = txt; d.appendChild(b); } else { if (cls) d.className = cls; d.textContent = txt; } return d; }));
+        t.hidden = false;
+        const W = el.clientWidth, tw = t.offsetWidth, th = t.offsetHeight;
+        t.style.left = Math.max(0, Math.min(x + 14, W - tw - 2)) + 'px';
+        t.style.top = Math.max(0, y - th - 10) + 'px';
+      },
+      hide() { t.hidden = true; }
+    };
+  };
+  window.BX.latestCell = (td, r) => {
+    td.className = 'call';
+    if (r.latest_date == null) return td;
+    const l1 = document.createElement('div');
+    l1.textContent = F.usd0(r.latest_target) + (r.latest_vs_close_pct != null ? ' (' + F.spct0(r.latest_vs_close_pct) + ' vs close)' : '');
+    const l2 = document.createElement('div'); l2.className = 'l2';
+    l2.textContent = F.date(r.latest_date) + (r.latest_action ? ' · ' + r.latest_action : '') + (r.latest_rating ? ' · ' + r.latest_rating : '');
+    td.append(l1, l2);
+    return td;
+  };
+  window.BX.measure = (svg, texts) => {
+    let m = 0;
+    texts.forEach(s => { const t = svg.append('text').text(s); m = Math.max(m, t.node().getComputedTextLength()); t.remove(); });
+    return m;
+  };
+  window.BX.callLines = (r) => {
+    const out = [[r.firm + (r.firm_rank != null ? '  (#' + r.firm_rank + ')' : ''), 'h'],
+      ['Call ' + F.date(r.call_date) + ': target ' + F.usd0(r.target) + ', price ' + F.usd2(r.price_at_call) + ' (' + F.spct0(r.boldness_pct) + ')']];
+    if (+r.hit === 1) out.push(['Reached on ' + F.date(r.closest_date) + ' (trading day ' + r.days_to_closest + ')']);
+    else out.push(['Not reached; closest ' + F.pct1(r.closest_gap_pct) + ' away on ' + F.date(r.closest_date)]);
+    const ht = window.BX.holdText(r);
+    if (ht) out.push(['Then ' + ht]);
+    out.push(['Price after 12 months vs target: ' + F.spct0(r.gap_12m_pct), 'm']);
+    return out;
+  };
+  window.BX.holdText = (r) => {
+    if (r.hold_avg_vs_target_pct == null) return null;
+    const bull = +r.target >= +r.price_at_call;
+    return 'next ' + (r.hold_days_n != null ? r.hold_days_n + ' trading days' : '30 days') + ': average ' +
+      F.spct0(r.hold_avg_vs_target_pct) + ' vs target, ' + F.pct0(r.hold_share_beyond_pct) + ' of days ' +
+      (bull ? 'at or above' : 'at or below') + ' it' + (+r.hold_complete === 1 ? '' : ' (so far)');
+  };
+  window.BX.emptyRow = (tb, cols, text, cls) => {
+    const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = cols; td.className = cls || 'note'; td.textContent = text;
+  };
+})();
+</script>
+
+<script>
+(() => {
+  const { P, F } = window.BX;
+  const BX = window.BX;
+
+  dash.draw('picker', sel => {
+    const d = dash.data('summary');
+    if (d.status !== 'ok') { sel.replaceChildren(); return; }
+    const s = BX.current();
+    sel.replaceChildren(...d.data.map(r => new Option(r.symbol + ' — ' + r.company, r.symbol)));
+    sel.value = s;
+    sel.onchange = () => BX.select(sel.value);
+  });
+
+  dash.draw('glance', tb => {
+    const d = dash.data('summary');
+    tb.replaceChildren();
+    if (d.status !== 'ok') { if (d.status === 'error') BX.emptyRow(tb, 8, 'The summary could not load.', 'err'); return; }
+    const s = BX.current();
+    d.data.forEach(r => {
+      const tr = tb.insertRow();
+      tr.dataset.key = encodeURIComponent(r.symbol);
+      if (r.symbol === s) tr.className = 'cur';
+      tr.tabIndex = 0;
+      tr.onclick = () => BX.select(r.symbol);
+      tr.onkeydown = ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); BX.select(r.symbol); } };
+      const cell = (txt, cls) => { const td = tr.insertCell(); td.textContent = txt; if (cls) td.className = cls; };
+      cell(r.symbol, 'firm');
+      cell(r.company);
+      cell(F.usd2(r.last_close), 'num');
+      cell(r.street_median_target == null ? '—' : F.usd0(r.street_median_target), 'num');
+      cell(r.street_median_upside_pct == null ? '—' : F.spct0(r.street_median_upside_pct), 'num');
+      cell(String(r.street_firms), 'num');
+      cell(String(r.firms_ranked), 'num');
+      cell(r.top_firm || '—');
+    });
+  });
+
+  dash.draw('pricechart', el => {
+    const got = BX.state(el, ['prices', 'calls', 'summary'], 'price chart');
+    if (!got) return;
+    const s = BX.current();
+    const prices = got[0].filter(r => r.symbol === s).map(r => ({ d: P(r.date), c: +r.close }));
+    const used = got[1].filter(r => r.symbol === s && +r.used_in_ranking === 1 && r.firm_rank != null && +r.firm_rank <= 5)
+      .sort((a, b) => a.firm_rank - b.firm_rank || d3.ascending(a.call_date, b.call_date));
+    const firms = [...new Set(used.map(r => r.firm))];
+    const color = f => dash.colors[firms.indexOf(f) % dash.colors.length];
+    el.replaceChildren();
+    if (!prices.length) { const p = document.createElement('p'); p.className = 'note'; p.textContent = 'No prices for this stock.'; el.appendChild(p); return; }
+    const leg = document.createElement('div');
+    leg.className = 'legend';
+    leg.appendChild(Object.assign(document.createElement('span'), { textContent: '— ' + s + ' close' }));
+    firms.forEach(f => {
+      const sp = document.createElement('span');
+      const i = document.createElement('i'); i.className = 'sw'; i.style.background = color(f);
+      sp.append(i, '#' + used.find(r => r.firm === f).firm_rank + ' ' + f);
+      leg.appendChild(sp);
+    });
+    el.appendChild(leg);
+    const W = el.clientWidth, H = 330;
+    const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img')
+      .attr('aria-label', s + ' daily close with the top five firms\' scored price targets, each drawn across its 12-month window, and the closest point the price reached.');
+    const ys = [...prices.map(p => p.c), ...used.map(r => +r.target)];
+    const y = d3.scaleLinear().domain([d3.min(ys) * 0.92, d3.max(ys) * 1.04]).nice();
+    const ml = BX.measure(svg, y.ticks(6).map(v => '$' + d3.format(',')(v))) + 10;
+    const m = { l: ml, r: 12, t: 8, b: 26 };
+    y.range([H - m.b, m.t]);
+    const x = d3.scaleUtc().domain(d3.extent(prices, p => p.d)).range([m.l, W - m.r]);
+    svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`)
+      .call(d3.axisLeft(y).ticks(6).tickSize(-(W - m.l - m.r)).tickFormat(''));
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`)
+      .call(d3.axisLeft(y).ticks(6).tickFormat(v => '$' + d3.format(',')(v)));
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`)
+      .call(d3.axisBottom(x).ticks(Math.max(2, Math.floor((W - m.l) / 90))));
+    svg.append('path').datum(prices).attr('fill', 'none').style('stroke', 'var(--color-fg-muted)').attr('stroke-width', 1.2)
+      .attr('d', d3.line().x(p => x(p.d)).y(p => y(p.c)));
+    const g = svg.append('g');
+    const pts = [];
+    used.forEach(r => {
+      const c = color(r.firm);
+      g.append('line').attr('x1', x(P(r.call_date))).attr('x2', x(P(r.window_end_date)))
+        .attr('y1', y(+r.target)).attr('y2', y(+r.target)).style('stroke', c).attr('stroke-width', 1.6).attr('opacity', 0.7);
+      g.append('circle').attr('cx', x(P(r.call_date))).attr('cy', y(+r.target)).attr('r', 4.5).style('fill', c);
+      pts.push({ x: x(P(r.call_date)), y: y(+r.target), r });
+      if (r.close_at_closest != null) {
+        g.append('path').attr('d', d3.symbol(d3.symbolX, 46)())
+          .attr('transform', `translate(${x(P(r.closest_date))},${y(+r.close_at_closest)})`).style('stroke', c).attr('stroke-width', 2).attr('fill', 'none');
+        pts.push({ x: x(P(r.closest_date)), y: y(+r.close_at_closest), r });
+      }
+    });
+    const tip = BX.tip(el);
+    const top = leg.offsetHeight + 8;
+    const bis = d3.bisector(p => p.d).center;
+    svg.on('pointermove', ev => {
+      const [mx, my] = d3.pointer(ev);
+      let best = null, bd = 18;
+      pts.forEach(p => { const dd = Math.hypot(p.x - mx, p.y - my); if (dd < bd) { bd = dd; best = p; } });
+      if (best) { tip.show(BX.callLines(best.r), best.x, best.y + top); return; }
+      if (mx < m.l || mx > W - m.r) { tip.hide(); return; }
+      const p = prices[bis(prices, x.invert(mx))];
+      tip.show([[d3.utcFormat('%b %-d, %Y')(p.d), 'h'], ['Close ' + F.usd2(p.c)]], x(p.d), y(p.c) + top);
+    }).on('pointerleave', () => tip.hide());
+  });
+
+  dash.draw('rankbody', tb => {
+    const d = dash.data('ranking');
+    tb.replaceChildren();
+    if (d.status !== 'ok') { if (d.status === 'error') BX.emptyRow(tb, 10, 'The ranking could not load.', 'err'); return; }
+    const s = BX.current();
+    const rows = d.data.filter(r => r.symbol === s && +r.ranked === 1);
+    if (!rows.length) { BX.emptyRow(tb, 10, 'No firm has a scorable call on this stock yet.'); return; }
+    rows.forEach(r => {
+      const tr = tb.insertRow();
+      tr.dataset.key = BX.key(r.symbol, r.firm);
+      const cell = (txt, cls) => { const td = tr.insertCell(); td.textContent = txt; if (cls) td.className = cls; return td; };
+      cell(String(r.rank), 'num');
+      cell(r.firm, 'firm');
+      [1, 2, 3].forEach(k => {
+        const td = tr.insertCell(); td.className = 'call';
+        if (r[`call${k}_date`] == null) return;
+        const l1 = document.createElement('div');
+        l1.textContent = F.mon(r[`call${k}_date`]) + ' · ' + F.usd0(r[`call${k}_target`]) + ' (' + F.spct0(r[`call${k}_boldness_pct`]) + ')';
+        const l2 = document.createElement('div'); l2.className = 'l2';
+        if (+r[`call${k}_hit`] === 1) { const sp = document.createElement('span'); sp.className = 'ok'; sp.textContent = '✓ reached ' + F.mon(r[`call${k}_closest_date`]); l2.appendChild(sp); }
+        else l2.textContent = F.pct1(r[`call${k}_closest_gap_pct`]) + ' off at closest (' + F.mon(r[`call${k}_closest_date`]) + ')';
+        td.append(l1, l2);
+        if (r[`call${k}_hold_vs_target_pct`] != null) {
+          const l3 = document.createElement('div'); l3.className = 'l2';
+          l3.textContent = 'then ' + F.spct0(r[`call${k}_hold_vs_target_pct`]) + ' avg, ' + F.pct0(r[`call${k}_hold_share_pct`]) + ' of days beyond';
+          td.appendChild(l3);
+        }
+      });
+      BX.latestCell(tr.insertCell(), r);
+      cell(F.pct1(r.avg_closest_gap_pct), 'num');
+      cell(r.hits + ' of ' + r.n_calls_used + (+r.hits ? ' · ' + (r.hits_held || 0) + ' held' : ''), 'num');
+      cell(F.spct0(r.avg_boldness_pct), 'num');
+      cell(F.spct0(r.avg_gap_12m_pct), 'num');
+    });
+  });
+
+  dash.draw('unrankbody', tb => {
+    const d = dash.data('ranking');
+    tb.replaceChildren();
+    if (d.status !== 'ok') return;
+    const s = BX.current();
+    const rows = d.data.filter(r => r.symbol === s && +r.ranked === 0);
+    if (!rows.length) { BX.emptyRow(tb, 3, 'Every firm covering this stock is ranked.'); return; }
+    rows.forEach(r => {
+      const tr = tb.insertRow();
+      tr.dataset.key = BX.key(r.symbol, r.firm);
+      const f = tr.insertCell(); f.className = 'firm'; f.textContent = r.firm;
+      const td = tr.insertCell(); td.className = 'num'; td.textContent = String(r.n_matured_calls);
+      BX.latestCell(tr.insertCell(), r);
+    });
+  });
+
+  dash.draw('latestbody', tb => {
+    const d = dash.data('latest');
+    tb.replaceChildren();
+    if (d.status !== 'ok') return;
+    const s = BX.current();
+    d.data.filter(r => r.symbol === s).forEach(r => {
+      const tr = tb.insertRow();
+      tr.dataset.key = BX.key(r.symbol, r.firm);
+      const cell = (txt, cls) => { const td = tr.insertCell(); td.textContent = txt; if (cls) td.className = cls; };
+      cell(r.firm, 'firm');
+      cell(r.firm_rank == null ? '' : String(r.firm_rank), 'num');
+      cell(F.date(r.call_date));
+      cell(r.action || '');
+      cell(r.rating || '');
+      cell(F.usd0(r.target), 'num');
+      cell(F.spct0(r.upside_pct), 'num');
+    });
+  });
+
+  dash.draw('street', el => {
+    const got = BX.state(el, ['latest', 'summary'], 'chart of latest targets');
+    if (!got) return;
+    const s = BX.current();
+    const sm = got[1].find(r => r.symbol === s);
+    const rows = got[0].filter(r => r.symbol === s).sort((a, b) => b.target - a.target);
+    el.replaceChildren();
+    if (!rows.length || !sm) { const p = document.createElement('p'); p.className = 'note'; p.textContent = 'No firm has set a target on this stock in the past 12 months.'; el.appendChild(p); return; }
+    const W = el.clientWidth, rowH = 24, H = rows.length * rowH + 46;
+    const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img')
+      .attr('aria-label', 'Each firm\'s latest ' + s + ' price target, sorted from highest to lowest, with the last close and the median target marked.');
+    const lab = r => r.firm + (r.firm_rank != null ? '  #' + r.firm_rank : '');
+    const ml = BX.measure(svg, rows.map(lab)) + 12;
+    const vr = BX.measure(svg, ['$0,000']) + 10;
+    const m = { l: ml, r: vr, t: 24, b: 22 };
+    const lo = Math.min(d3.min(rows, r => +r.target), +sm.last_close), hi = Math.max(d3.max(rows, r => +r.target), +sm.last_close);
+    const x = d3.scaleLinear().domain([lo * 0.9, hi * 1.04]).nice().range([m.l, W - m.r]);
+    const y = (i) => m.t + i * rowH + rowH / 2;
+    const nt = Math.max(2, Math.floor((W - m.l) / 80));
+    svg.append('g').attr('class', 'grid').attr('transform', `translate(0,${H - m.b})`)
+      .call(d3.axisBottom(x).ticks(nt).tickSize(-(H - m.b - m.t + 6)).tickFormat(''));
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`)
+      .call(d3.axisBottom(x).ticks(nt).tickFormat(v => '$' + d3.format(',')(v)));
+    const refs = [[+sm.last_close, 'last close ' + F.usd2(sm.last_close)], [+sm.street_median_target, 'median ' + F.usd0(sm.street_median_target)]];
+    const leftFirst = refs[0][0] <= refs[1][0];
+    refs.forEach(([v, t], i) => {
+      const anchor = (i === 0) === leftFirst ? 'end' : 'start';
+      svg.append('line').attr('x1', x(v)).attr('x2', x(v)).attr('y1', m.t - 6).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '4 3');
+      svg.append('text').attr('x', x(v) + (anchor === 'start' ? 4 : -4)).attr('y', m.t - 10).attr('text-anchor', anchor).text(t);
+    });
+    const tip = BX.tip(el);
+    rows.forEach((r, i) => {
+      const c = r.firm_rank != null ? dash.colors[0] : 'var(--cds-chart-muted)';
+      svg.append('text').attr('x', m.l - 10).attr('y', y(i)).attr('dy', '0.32em').attr('text-anchor', 'end').text(lab(r));
+      svg.append('line').attr('x1', x(+sm.last_close)).attr('x2', x(+r.target)).attr('y1', y(i)).attr('y2', y(i)).style('stroke', c).attr('stroke-width', 1.5).attr('opacity', 0.5);
+      svg.append('circle').attr('cx', x(+r.target)).attr('cy', y(i)).attr('r', 5).style('fill', c);
+      svg.append('text').attr('x', x(+r.target) + 8).attr('y', y(i)).attr('dy', '0.32em').text(F.usd0(r.target));
+      svg.append('rect').attr('x', 0).attr('y', y(i) - rowH / 2).attr('width', W).attr('height', rowH).attr('fill', 'transparent')
+        .on('pointerenter pointermove', () => tip.show([[lab(r), 'h'], [F.date(r.call_date) + (r.action ? ' · ' + r.action : '') + (r.rating ? ' · ' + r.rating : '')], ['Target ' + F.usd0(r.target) + ' (' + F.spct0(r.upside_pct) + ' vs last close)']], x(+r.target), y(i)))
+        .on('pointerleave', () => tip.hide());
+    });
+  });
+
+  dash.draw('ctxbars', el => {
+    const got = BX.state(el, ['context'], 'chart');
+    if (!got) return;
+    const rows = got[0].filter(r => r.kind === el.dataset.kind);
+    el.replaceChildren();
+    const W = el.clientWidth, rowH = 30, H = rows.length * rowH + 10;
+    const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img')
+      .attr('aria-label', 'Share of scored targets reached within 12 months, by ' + (el.dataset.kind === 'year' ? 'year of the call' : 'how far the target was from the price') + ', across all stocks.');
+    const lab = r => el.dataset.kind === 'year' ? r.group : 'target ' + r.group + ' away';
+    const ml = BX.measure(svg, rows.map(lab)) + 12;
+    const vr = BX.measure(svg, ['100%  (0,000 calls)']) + 8;
+    const x = d3.scaleLinear().domain([0, 100]).range([ml, W - vr]);
+    const tip = BX.tip(el);
+    rows.forEach((r, i) => {
+      const yy = 4 + i * rowH;
+      svg.append('text').attr('x', ml - 8).attr('y', yy + rowH / 2 - 2).attr('dy', '0.32em').attr('text-anchor', 'end').text(lab(r));
+      svg.append('rect').attr('x', ml).attr('y', yy + 4).attr('height', rowH - 12).attr('width', Math.max(0, x(+r.hit_rate_pct) - ml)).attr('rx', 3).style('fill', dash.colors[0]);
+      svg.append('text').attr('x', x(+r.hit_rate_pct) + 6).attr('y', yy + rowH / 2 - 2).attr('dy', '0.32em').text(F.pct0(r.hit_rate_pct) + '  (' + F.int(r.calls) + ' calls)');
+      svg.append('rect').attr('x', 0).attr('y', yy).attr('width', W).attr('height', rowH).attr('fill', 'transparent')
+        .on('pointerenter pointermove', () => tip.show([[lab(r), 'h'], ['Reached within 12 months: ' + F.pct0(r.hit_rate_pct)], ['Average closest gap: ' + F.pct1(r.avg_closest_gap_pct)], [F.int(r.calls) + ' calls on ' + r.stocks + ' stocks', 'm']], x(+r.hit_rate_pct), yy + 4))
+        .on('pointerleave', () => tip.hide());
+    });
+  });
+})();
+</script>
+
+<script>
+(() => {
+  const BX = window.BX, { F } = BX;
+  const KIND = { met: 'met', missed: 'never met', open: 'still open' };
+  BX.firm = null;
+  BX.trackRows = () => {
+    const d = dash.data('track');
+    return d.status === 'ok' ? d.data.filter(r => r.symbol === BX.current()) : null;
+  };
+  BX.curFirm = rows => {
+    if (!rows || !rows.length) return null;
+    if (!rows.some(r => r.firm === BX.firm)) BX.firm = rows[0].firm;
+    return BX.firm;
+  };
+  BX.pickFirm = f => {
+    if (f === BX.firm) return;
+    BX.firm = f;
+    ['trackbody', 'trackfirm', 'trackcalls'].forEach(n => dash.draw(n));
+  };
+  const firmCalls = (calls, firm) => calls.filter(r => r.symbol === BX.current() && r.firm === firm && +r.in_track === 1)
+    .sort((a, b) => d3.ascending(a.call_date, b.call_date) || d3.ascending(a.call_id, b.call_id));
+  const result = r => {
+    if (r.outcome === 'met') {
+      const ht = BX.holdText(r);
+      return '✓ Met on ' + F.date(r.outcome_date) + ' (close ' + F.usd2(r.best_close) + ')' + (ht ? '; ' + ht : '');
+    }
+    if (r.outcome === 'missed') return '✗ Never met: closest ' + F.usd2(r.best_close) + ' on ' + F.date(r.best_date) + ', ' + F.pct1(r.best_gap_pct) + ' away';
+    if (r.outcome === 'open') return 'Open: ' + (r.best_close != null ? 'closest so far ' + F.usd2(r.best_close) + ' (' + F.pct1(r.best_gap_pct) + ' away), ' : '') + r.days_left + ' trading days left';
+    return '—';
+  };
+  BX.result = result;
+
+  dash.draw('trackbody', tb => {
+    const rows = BX.trackRows();
+    const c = dash.data('calls');
+    tb.replaceChildren();
+    if (!rows) { if (dash.data('track').status === 'error') BX.emptyRow(tb, 9, 'The track record could not load.', 'err'); return; }
+    if (!rows.length) { BX.emptyRow(tb, 9, 'No firm has set a target on this stock yet.'); return; }
+    const cur = BX.curFirm(rows);
+    rows.forEach(r => {
+      const tr = tb.insertRow();
+      tr.dataset.key = BX.key(r.symbol, r.firm);
+      if (r.firm === cur) tr.className = 'cur';
+      tr.tabIndex = 0;
+      tr.onclick = () => BX.pickFirm(r.firm);
+      tr.onkeydown = ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); BX.pickFirm(r.firm); } };
+      const cell = (txt, cls) => { const td = tr.insertCell(); td.textContent = txt; if (cls) td.className = cls; return td; };
+      cell(r.firm, 'firm');
+      const an = tr.insertCell(); an.className = 'call';
+      const a1 = document.createElement('div'); a1.textContent = r.analyst_latest || '—'; an.appendChild(a1);
+      const earlier = (r.analysts || '').split('; ').filter(n => n && n !== r.analyst_latest);
+      if (earlier.length) { const a2 = document.createElement('div'); a2.className = 'l2'; a2.textContent = 'earlier: ' + earlier.join(', '); an.appendChild(a2); }
+      cell(String(r.targets) + (+r.updates_not_counted ? ' (+' + r.updates_not_counted + ' not counted)' : ''), 'num');
+      cell(String(r.met), 'num');
+      cell(String(r.missed), 'num');
+      cell(String(r.open), 'num');
+      cell(r.met_rate_pct == null ? '—' : F.pct0(r.met_rate_pct), 'num');
+      cell(+r.held_decided ? r.held + ' of ' + r.held_decided + ' (' + F.spct0(r.hold_avg_vs_target_pct) + ')' : '—', 'num');
+      const dt = tr.insertCell(); dt.className = 'dots';
+      if (c.status === 'ok') {
+        firmCalls(c.data, r.firm).filter(k => +k.counted === 1).forEach(k => {
+          const i = document.createElement('i');
+          i.className = 'dot ' + (k.outcome || 'open');
+          i.title = F.date(k.call_date) + ': ' + F.usd0(k.target) + ' — ' + (KIND[k.outcome] || 'open');
+          dt.appendChild(i);
+        });
+      }
+    });
+  });
+
+  dash.draw('trackfirm', el => {
+    const rows = BX.trackRows();
+    const f = BX.curFirm(rows);
+    el.dataset.where = 'symbol=' + encodeURIComponent(BX.current() || '') + '&firm=' + encodeURIComponent(f || '');
+    el.textContent = f || '—';
+  });
+
+  dash.draw('trackcalls', tb => {
+    const c = dash.data('calls');
+    tb.replaceChildren();
+    if (c.status !== 'ok') { if (c.status === 'error') BX.emptyRow(tb, 7, 'The calls could not load.', 'err'); return; }
+    const f = BX.curFirm(BX.trackRows());
+    if (!f) return;
+    firmCalls(c.data, f).reverse().forEach(r => {
+      const tr = tb.insertRow();
+      tr.dataset.key = encodeURIComponent(r.call_id);
+      const cell = (txt, cls) => { const td = tr.insertCell(); td.textContent = txt; if (cls) td.className = cls; return td; };
+      cell(F.date(r.call_date)).style.whiteSpace = 'nowrap';
+      cell(r.analyst || '—');
+      cell([r.action, r.rating].filter(Boolean).join(' · ') || '—');
+      cell(F.usd0(r.target), 'num');
+      cell(F.usd2(r.price_at_call) + ' (' + F.spct0(r.boldness_pct) + ')', 'num');
+      const res = cell((+r.counted === 1 ? '' : 'Not counted (within 30 days of the previous counted target). ') + result(r), 'call res ' + (+r.counted === 1 ? (r.outcome || '') : 'open'));
+      res.style.whiteSpace = 'normal';
+      const src = tr.insertCell();
+      const u = String(r.news_url || '');
+      if (/^https?:\/\//i.test(u)) {
+        const a = document.createElement('a');
+        a.href = u; a.target = '_blank'; a.rel = 'noopener noreferrer';
+        a.textContent = 'article';
+        src.appendChild(a);
+      } else src.textContent = r.data_source === 'yahoo' ? 'Yahoo Finance' : '—';
+    });
+  });
+
+  dash.draw('revbody', tb => {
+    const d = dash.data('revisions');
+    tb.replaceChildren();
+    if (d.status !== 'ok') { if (d.status === 'error') BX.emptyRow(tb, 8, 'The revisions could not load.', 'err'); return; }
+    const rows = d.data.filter(r => r.symbol === BX.current()).sort((a, b) => a.window_days - b.window_days);
+    if (!rows.length) { BX.emptyRow(tb, 8, 'No revisions for this stock.'); return; }
+    rows.forEach(r => {
+      const tr = tb.insertRow();
+      tr.dataset.key = BX.key(r.symbol, r.window_days);
+      const cell = (txt, cls) => { const td = tr.insertCell(); td.textContent = txt; if (cls) td.className = cls; return td; };
+      const pc = (n, p) => +r.firms ? n + ' (' + F.pct0(p) + ')' : '—';
+      const per = tr.insertCell(); per.className = 'call';
+      const p1 = document.createElement('div'); p1.textContent = 'Last ' + r.window_days + ' days';
+      const p2 = document.createElement('div'); p2.className = 'l2'; p2.textContent = 'from ' + F.date(r.from_date);
+      per.append(p1, p2);
+      cell(String(r.firms), 'num');
+      cell(pc(r.raised, r.raised_pct), 'num');
+      cell(pc(r.lowered, r.lowered_pct), 'num');
+      cell(pc(r.unchanged, r.unchanged_pct), 'num');
+      cell(pc(r.new_coverage, r.new_pct), 'num');
+      cell(r.median_change_pct == null ? '—' : F.spct1(r.median_change_pct), 'num');
+      const bt = tr.insertCell();
+      const bar = document.createElement('div'); bar.className = 'revbar';
+      [['raised', 'up', 'raised'], ['unchanged', 'same', 'unchanged'], ['new_coverage', 'new', 'new coverage'], ['lowered', 'down', 'lowered']].forEach(([k, cls, lab]) => {
+        if (!+r[k]) return;
+        const s = document.createElement('span'); s.className = cls; s.style.flexGrow = r[k];
+        s.title = r[k] + ' of ' + r.firms + ' firms ' + lab;
+        bar.appendChild(s);
+      });
+      bt.appendChild(bar);
+    });
+  });
+})();
+</script>

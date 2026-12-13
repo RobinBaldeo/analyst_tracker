@@ -1,0 +1,398 @@
+[
+ {
+  "symbol": "DELL",
+  "date": "2027-02-25",
+  "epsActual": null,
+  "epsEstimated": 8.48,
+  "revenueActual": null,
+  "revenueEstimated": 56601420000,
+  "lastUpdated": "2026-12-04"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2026-11-24",
+  "epsActual": 9.45,
+  "epsEstimated": 6.6,
+  "revenueActual": 54937000000,
+  "revenueEstimated": 49324350000,
+  "lastUpdated": "2026-11-26"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2026-09-01",
+  "epsActual": 7.04,
+  "epsEstimated": 4.91,
+  "revenueActual": 46971000000,
+  "revenueEstimated": 44890630000,
+  "lastUpdated": "2026-11-20"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2026-05-28",
+  "epsActual": 4.86,
+  "epsEstimated": 2.96,
+  "revenueActual": 43842000000,
+  "revenueEstimated": 35743750000,
+  "lastUpdated": "2026-08-28"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2026-02-26",
+  "epsActual": 3.89,
+  "epsEstimated": 3.53,
+  "revenueActual": 33379000000,
+  "revenueEstimated": 31672320000,
+  "lastUpdated": "2026-05-26"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2025-11-25",
+  "epsActual": 2.59,
+  "epsEstimated": 2.47,
+  "revenueActual": 27005000000,
+  "revenueEstimated": 27154647079,
+  "lastUpdated": "2026-02-25"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2025-08-28",
+  "epsActual": 2.32,
+  "epsEstimated": 2.29,
+  "revenueActual": 29776000000,
+  "revenueEstimated": 29016140815,
+  "lastUpdated": "2025-11-28"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2025-05-29",
+  "epsActual": 1.55,
+  "epsEstimated": 1.7,
+  "revenueActual": 23378000000,
+  "revenueEstimated": 23179823440,
+  "lastUpdated": "2025-08-29"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2025-02-27",
+  "epsActual": 2.68,
+  "epsEstimated": 2.52,
+  "revenueActual": 23931000000,
+  "revenueEstimated": 24567697435,
+  "lastUpdated": "2025-05-27"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2024-11-26",
+  "epsActual": 2.15,
+  "epsEstimated": 2.04,
+  "revenueActual": 24366000000,
+  "revenueEstimated": 24671168815,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2024-08-29",
+  "epsActual": 1.89,
+  "epsEstimated": 1.7,
+  "revenueActual": 25026000000,
+  "revenueEstimated": 24138675289,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2024-05-30",
+  "epsActual": 1.27,
+  "epsEstimated": 1.26,
+  "revenueActual": 22244000000,
+  "revenueEstimated": 21664440387,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2024-02-29",
+  "epsActual": 2.2,
+  "epsEstimated": 1.73,
+  "revenueActual": 22318000000,
+  "revenueEstimated": 22167076435,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2023-11-30",
+  "epsActual": 1.88,
+  "epsEstimated": 1.47,
+  "revenueActual": 22251000000,
+  "revenueEstimated": 23017300000,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2023-08-31",
+  "epsActual": 1.74,
+  "epsEstimated": 1.13,
+  "revenueActual": 22934000000,
+  "revenueEstimated": 20863700000,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2023-06-01",
+  "epsActual": 1.31,
+  "epsEstimated": 0.87,
+  "revenueActual": 20922000000,
+  "revenueEstimated": 20273900000,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2023-03-02",
+  "epsActual": 1.8,
+  "epsEstimated": 1.64,
+  "revenueActual": 25039000000,
+  "revenueEstimated": 23423565669,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2022-11-21",
+  "epsActual": 2.3,
+  "epsEstimated": 1.6,
+  "revenueActual": 24721000000,
+  "revenueEstimated": 24374413074,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2022-08-25",
+  "epsActual": 1.68,
+  "epsEstimated": 1.63,
+  "revenueActual": 26425000000,
+  "revenueEstimated": 26496560709,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2022-05-26",
+  "epsActual": 1.84,
+  "epsEstimated": 1.39,
+  "revenueActual": 26116000000,
+  "revenueEstimated": 25025228805,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2022-02-24",
+  "epsActual": 1.72,
+  "epsEstimated": 1.95,
+  "revenueActual": 22194000000,
+  "revenueEstimated": 27504375665,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2021-11-23",
+  "epsActual": 2.37,
+  "epsEstimated": 2.33,
+  "revenueActual": 26424000000,
+  "revenueEstimated": 27533000000,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2021-08-26",
+  "epsActual": 2.24,
+  "epsEstimated": 2.05,
+  "revenueActual": 24191000000,
+  "revenueEstimated": 27177700000,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2021-05-27",
+  "epsActual": 2.13,
+  "epsEstimated": 1.55,
+  "revenueActual": 22590000000,
+  "revenueEstimated": 16578155279,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2021-02-25",
+  "epsActual": 2.7,
+  "epsEstimated": 2.19,
+  "revenueActual": 26112000000,
+  "revenueEstimated": 19278953271,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2020-11-24",
+  "epsActual": 2.03,
+  "epsEstimated": 1.39,
+  "revenueActual": 23482000000,
+  "revenueEstimated": 21708359574,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2020-08-27",
+  "epsActual": 1.92,
+  "epsEstimated": 1.47,
+  "revenueActual": 22733000000,
+  "revenueEstimated": 16576145833,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2020-05-28",
+  "epsActual": 1.34,
+  "epsEstimated": 1.01,
+  "revenueActual": 21897000000,
+  "revenueEstimated": 15033761194,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2020-02-27",
+  "epsActual": 2,
+  "epsEstimated": 2,
+  "revenueActual": 24032000000,
+  "revenueEstimated": 24272320000,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2019-11-26",
+  "epsActual": 1.75,
+  "epsEstimated": 1.55,
+  "revenueActual": 22844000000,
+  "revenueEstimated": 21147017142,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2019-08-29",
+  "epsActual": 2.15,
+  "epsEstimated": 1.46,
+  "revenueActual": 23370000000,
+  "revenueEstimated": 15978558139,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2019-05-30",
+  "epsActual": 1.45,
+  "epsEstimated": 1.2,
+  "revenueActual": 21908000000,
+  "revenueEstimated": 18281848275,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2019-03-29",
+  "epsActual": 4.58,
+  "epsEstimated": 1.81,
+  "revenueActual": 23841000000,
+  "revenueEstimated": 23200112903,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2018-11-29",
+  "epsActual": 1.56,
+  "epsEstimated": null,
+  "revenueActual": 22482000000,
+  "revenueEstimated": null,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2018-09-06",
+  "epsActual": 1.76,
+  "epsEstimated": null,
+  "revenueActual": 22942000000,
+  "revenueEstimated": null,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2018-06-04",
+  "epsActual": 1.53,
+  "epsEstimated": 1.15,
+  "revenueActual": 21356000000,
+  "revenueEstimated": 16051895424,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2018-03-08",
+  "epsActual": 1.43,
+  "epsEstimated": 1.65,
+  "revenueActual": 21935000000,
+  "revenueEstimated": 25341923076,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2017-12-07",
+  "epsActual": 1.44,
+  "epsEstimated": 1.34,
+  "revenueActual": 19556000000,
+  "revenueEstimated": 18197944444,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2017-09-07",
+  "epsActual": 1.14,
+  "epsEstimated": 1.09,
+  "revenueActual": 19521000000,
+  "revenueEstimated": 18664815789,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2017-06-08",
+  "epsActual": 0.75,
+  "epsEstimated": 0.93,
+  "revenueActual": 18000000000,
+  "revenueEstimated": 22320000000,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2017-03-30",
+  "epsActual": -2.71831,
+  "epsEstimated": null,
+  "revenueActual": 20074000000,
+  "revenueEstimated": null,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2016-12-09",
+  "epsActual": -2.87065,
+  "epsEstimated": null,
+  "revenueActual": 16247000000,
+  "revenueEstimated": null,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2016-09-06",
+  "epsActual": 0.728,
+  "epsEstimated": null,
+  "revenueActual": 13080000000,
+  "revenueEstimated": null,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2016-06-10",
+  "epsActual": null,
+  "epsEstimated": null,
+  "revenueActual": 12241000000,
+  "revenueEstimated": null,
+  "lastUpdated": "2025-04-24"
+ }
+]

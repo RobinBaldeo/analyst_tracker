@@ -1,0 +1,232 @@
+[
+ {
+  "grade_ts": "2026-10-22T19:49:55+00:00",
+  "firm": "UBS",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 628.0,
+  "prior_target": 604.0
+ },
+ {
+  "grade_ts": "2026-08-10T19:58:38+00:00",
+  "firm": "UBS",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 604.0,
+  "prior_target": 585.0
+ },
+ {
+  "grade_ts": "2026-07-28T18:15:56+00:00",
+  "firm": "UBS",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 585.0,
+  "prior_target": 570.0
+ },
+ {
+  "grade_ts": "2026-05-04T20:01:20+00:00",
+  "firm": "UBS",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 570.0,
+  "prior_target": 581.0
+ },
+ {
+  "grade_ts": "2025-11-03T20:58:25+00:00",
+  "firm": "UBS",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 595.0,
+  "prior_target": 593.0
+ },
+ {
+  "grade_ts": "2025-10-15T15:24:37+00:00",
+  "firm": "UBS",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 593.0,
+  "prior_target": 597.0
+ },
+ {
+  "grade_ts": "2025-08-04T13:21:52+00:00",
+  "firm": "UBS",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 597.0,
+  "prior_target": 595.0
+ },
+ {
+  "grade_ts": "2025-07-23T18:39:28+00:00",
+  "firm": "UBS",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 595.0,
+  "prior_target": 591.0
+ },
+ {
+  "grade_ts": "2025-06-03T13:04:01+00:00",
+  "firm": "UBS",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 591.0,
+  "prior_target": 606.0
+ },
+ {
+  "grade_ts": "2025-04-25T15:20:31+00:00",
+  "firm": "UBS",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 606.0,
+  "prior_target": 557.0
+ },
+ {
+  "grade_ts": "2025-02-24T18:01:25+00:00",
+  "firm": "UBS",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 557.0,
+  "prior_target": 536.0
+ },
+ {
+  "grade_ts": "2025-01-24T18:00:33+00:00",
+  "firm": "UBS",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 536.0,
+  "prior_target": 531.0
+ },
+ {
+  "grade_ts": "2024-11-04T15:56:09+00:00",
+  "firm": "UBS",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 531.0,
+  "prior_target": 538.0
+ },
+ {
+  "grade_ts": "2024-07-22T11:49:25+00:00",
+  "firm": "TD Cowen",
+  "to_grade": "Hold",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 465.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2024-02-28T18:24:15+00:00",
+  "firm": "UBS",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 477.0,
+  "prior_target": 435.0
+ },
+ {
+  "grade_ts": "2024-01-24T15:07:14+00:00",
+  "firm": "UBS",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 435.0,
+  "prior_target": 410.0
+ },
+ {
+  "grade_ts": "2023-08-07T13:27:56+00:00",
+  "firm": "UBS",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 414.0,
+  "prior_target": 405.0
+ },
+ {
+  "grade_ts": "2023-07-19T14:38:08+00:00",
+  "firm": "UBS",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 405.0,
+  "prior_target": 377.0
+ },
+ {
+  "grade_ts": "2014-11-10T14:00:00+00:00",
+  "firm": "Barclays",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 165.0,
+  "prior_target": 155.0
+ },
+ {
+  "grade_ts": "2014-10-02T13:00:00+00:00",
+  "firm": "Barclays",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 155.0,
+  "prior_target": 149.0
+ },
+ {
+  "grade_ts": "2014-04-01T03:29:59+00:00",
+  "firm": "Barclays",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 144.0,
+  "prior_target": 137.0
+ },
+ {
+  "grade_ts": "2013-01-03T17:23:37+00:00",
+  "firm": "Barclays",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 105.0,
+  "prior_target": 103.0
+ },
+ {
+  "grade_ts": "2012-08-06T16:35:00+00:00",
+  "firm": "Barclays",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 100.0,
+  "prior_target": 95.0
+ }
+]

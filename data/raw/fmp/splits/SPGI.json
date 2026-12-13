@@ -1,0 +1,37 @@
+[
+ {
+  "symbol": "SPGI",
+  "date": "2026-07-01",
+  "numerator": 1057,
+  "denominator": 1000,
+  "splitType": "spin-off"
+ },
+ {
+  "symbol": "SPGI",
+  "date": "2005-05-18",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "SPGI",
+  "date": "1999-03-09",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "SPGI",
+  "date": "1996-04-29",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "SPGI",
+  "date": "1983-06-02",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ }
+]

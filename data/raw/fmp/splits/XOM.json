@@ -1,0 +1,37 @@
+[
+ {
+  "symbol": "XOM",
+  "date": "2001-07-19",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "XOM",
+  "date": "1997-04-14",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "XOM",
+  "date": "1987-09-15",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "XOM",
+  "date": "1981-06-12",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "XOM",
+  "date": "1976-07-26",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "symbol": "LRCX",
+  "date": "2024-10-03",
+  "numerator": 10,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "LRCX",
+  "date": "2000-03-17",
+  "numerator": 3,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "LRCX",
+  "date": "1993-09-16",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ }
+]

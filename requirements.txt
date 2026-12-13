@@ -1,0 +1,9 @@
+anthropic
+pandas
+pyarrow
+pytest
+pyyaml
+requests
+tzdata
+matplotlib
+yfinance

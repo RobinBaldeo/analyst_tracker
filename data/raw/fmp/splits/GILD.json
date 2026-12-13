@@ -1,0 +1,37 @@
+[
+ {
+  "symbol": "GILD",
+  "date": "2013-01-28",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "GILD",
+  "date": "2007-06-25",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "GILD",
+  "date": "2004-09-07",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "GILD",
+  "date": "2002-03-08",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "GILD",
+  "date": "2001-02-22",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ }
+]

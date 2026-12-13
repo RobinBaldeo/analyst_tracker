@@ -1,0 +1,58 @@
+[
+ {
+  "symbol": "IBM",
+  "date": "2021-11-04",
+  "numerator": 523,
+  "denominator": 500,
+  "splitType": "spin-off"
+ },
+ {
+  "symbol": "IBM",
+  "date": "1999-05-27",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "IBM",
+  "date": "1997-05-28",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "IBM",
+  "date": "1979-06-01",
+  "numerator": 4,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "IBM",
+  "date": "1973-05-29",
+  "numerator": 5,
+  "denominator": 4,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "IBM",
+  "date": "1968-05-24",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "IBM",
+  "date": "1966-05-18",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "IBM",
+  "date": "1964-05-18",
+  "numerator": 5,
+  "denominator": 4,
+  "splitType": "stock-split"
+ }
+]

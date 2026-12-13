@@ -1,0 +1,461 @@
+[
+ {
+  "symbol": "ANET",
+  "date": "2027-02-11",
+  "epsActual": null,
+  "epsEstimated": 1.29,
+  "revenueActual": null,
+  "revenueEstimated": 3973358000,
+  "lastUpdated": "2026-12-04"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2026-11-03",
+  "epsActual": 1.2,
+  "epsEstimated": 1.08,
+  "revenueActual": 3657600000,
+  "revenueEstimated": 3334747000,
+  "lastUpdated": "2026-12-04"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2026-08-04",
+  "epsActual": 1.02,
+  "epsEstimated": 0.886,
+  "revenueActual": 3035700000,
+  "revenueEstimated": 2830280000,
+  "lastUpdated": "2026-11-04"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2026-05-05",
+  "epsActual": 0.87,
+  "epsEstimated": 0.808,
+  "revenueActual": 2709000000,
+  "revenueEstimated": 2619120000,
+  "lastUpdated": "2026-08-05"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2026-02-12",
+  "epsActual": 0.82,
+  "epsEstimated": 0.758,
+  "revenueActual": 2487800000,
+  "revenueEstimated": 2385169000,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2025-11-04",
+  "epsActual": 0.75,
+  "epsEstimated": 0.718,
+  "revenueActual": 2308300000,
+  "revenueEstimated": 2264473000,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2025-08-05",
+  "epsActual": 0.73,
+  "epsEstimated": 0.649,
+  "revenueActual": 2204800000,
+  "revenueEstimated": 2107231000,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2025-05-06",
+  "epsActual": 0.65,
+  "epsEstimated": 0.59,
+  "revenueActual": 2004800000,
+  "revenueEstimated": 1967446000,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2025-02-18",
+  "epsActual": 0.65,
+  "epsEstimated": 0.567,
+  "revenueActual": 1930436000,
+  "revenueEstimated": 1902837000,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2024-11-07",
+  "epsActual": 0.6,
+  "epsEstimated": 0.52,
+  "revenueActual": 1810900000,
+  "revenueEstimated": 1811980000,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2024-07-29",
+  "epsActual": 0.525,
+  "epsEstimated": 0.4875,
+  "revenueActual": 1690400000,
+  "revenueEstimated": 1655518000,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2024-05-07",
+  "epsActual": 0.4975,
+  "epsEstimated": 0.435,
+  "revenueActual": 1571374000,
+  "revenueEstimated": 1551259000,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2024-02-12",
+  "epsActual": 0.52,
+  "epsEstimated": 0.425,
+  "revenueActual": 1540437000,
+  "revenueEstimated": 1533999000,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2023-10-30",
+  "epsActual": 0.4575,
+  "epsEstimated": 0.395,
+  "revenueActual": 1509456000,
+  "revenueEstimated": 1479610000,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2023-07-31",
+  "epsActual": 0.395,
+  "epsEstimated": 0.36,
+  "revenueActual": 1458924000,
+  "revenueEstimated": 1378080000,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2023-05-01",
+  "epsActual": 0.3575,
+  "epsEstimated": 0.335,
+  "revenueActual": 1351351000,
+  "revenueEstimated": 1305950000,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2023-02-13",
+  "epsActual": 0.3525,
+  "epsEstimated": 0.3025,
+  "revenueActual": 1275552000,
+  "revenueEstimated": 1200860000,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2022-10-31",
+  "epsActual": 0.3125,
+  "epsEstimated": 0.26,
+  "revenueActual": 1176801000,
+  "revenueEstimated": 1060792000,
+  "lastUpdated": "2026-08-18"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2022-08-01",
+  "epsActual": 0.27,
+  "epsEstimated": 0.2275,
+  "revenueActual": 1051891000,
+  "revenueEstimated": 978754900,
+  "lastUpdated": "2026-08-18"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2022-05-02",
+  "epsActual": 0.21,
+  "epsEstimated": 0.2025,
+  "revenueActual": 877066000,
+  "revenueEstimated": 856139600,
+  "lastUpdated": "2026-08-18"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2022-02-14",
+  "epsActual": 0.205,
+  "epsEstimated": 0.1825,
+  "revenueActual": 824459000,
+  "revenueEstimated": 790104600,
+  "lastUpdated": "2026-08-18"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2021-11-01",
+  "epsActual": 0.185,
+  "epsEstimated": 0.17,
+  "revenueActual": 748697000,
+  "revenueEstimated": 738320000,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2021-08-02",
+  "epsActual": 0.17,
+  "epsEstimated": 0.16,
+  "revenueActual": 707319000,
+  "revenueEstimated": 681242700,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2021-05-04",
+  "epsActual": 0.1575,
+  "epsEstimated": 0.15,
+  "revenueActual": 667562000,
+  "revenueEstimated": 642030000,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2021-02-18",
+  "epsActual": 0.155,
+  "epsEstimated": 0.15,
+  "revenueActual": 648482000,
+  "revenueEstimated": 628050000,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2020-11-02",
+  "epsActual": 0.1525,
+  "epsEstimated": 0.1375,
+  "revenueActual": 605431000,
+  "revenueEstimated": 552893600,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2020-08-04",
+  "epsActual": 0.1325,
+  "epsEstimated": 0.1225,
+  "revenueActual": 540570000,
+  "revenueEstimated": 499578900,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2020-05-05",
+  "epsActual": 0.1275,
+  "epsEstimated": 0.1125,
+  "revenueActual": 523029000,
+  "revenueEstimated": 468654700,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2020-02-13",
+  "epsActual": 0.1425,
+  "epsEstimated": 0.13,
+  "revenueActual": 552546000,
+  "revenueEstimated": 506701600,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2019-10-31",
+  "epsActual": 0.1675,
+  "epsEstimated": 0.15,
+  "revenueActual": 654415000,
+  "revenueEstimated": 586297500,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2019-08-01",
+  "epsActual": 0.1525,
+  "epsEstimated": 0.1375,
+  "revenueActual": 608321000,
+  "revenueEstimated": 548486100,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2019-05-02",
+  "epsActual": 0.145,
+  "epsEstimated": 0.13,
+  "revenueActual": 595424000,
+  "revenueEstimated": 533561800,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2019-02-14",
+  "epsActual": 0.14,
+  "epsEstimated": 0.13,
+  "revenueActual": 595726000,
+  "revenueEstimated": 548067900,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2018-11-01",
+  "epsActual": 0.1325,
+  "epsEstimated": 0.115,
+  "revenueActual": 563309000,
+  "revenueEstimated": 491226800,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2018-08-02",
+  "epsActual": 0.12,
+  "epsEstimated": 0.105,
+  "revenueActual": 519845000,
+  "revenueEstimated": 457894600,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2018-05-03",
+  "epsActual": 0.105,
+  "epsEstimated": 0.095,
+  "revenueActual": 472489000,
+  "revenueEstimated": 429794200,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2018-02-15",
+  "epsActual": 0.1075,
+  "epsEstimated": 0.0875,
+  "revenueActual": 467867000,
+  "revenueEstimated": 385785100,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2017-11-02",
+  "epsActual": 0.1025,
+  "epsEstimated": 0.075,
+  "revenueActual": 437633000,
+  "revenueEstimated": 321471200,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2017-08-03",
+  "epsActual": 0.085,
+  "epsEstimated": 0.06,
+  "revenueActual": 405211000,
+  "revenueEstimated": 287276500,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2017-05-04",
+  "epsActual": 0.0575,
+  "epsEstimated": 0.0525,
+  "revenueActual": 335475000,
+  "revenueEstimated": 310224200,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2017-02-16",
+  "epsActual": 0.065,
+  "epsEstimated": 0.05,
+  "revenueActual": 327969000,
+  "revenueEstimated": 258590900,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2016-11-03",
+  "epsActual": 0.0525,
+  "epsEstimated": 0.045,
+  "revenueActual": 290261000,
+  "revenueEstimated": 255289800,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2016-08-04",
+  "epsActual": 0.0475,
+  "epsEstimated": 0.0425,
+  "revenueActual": 268741000,
+  "revenueEstimated": 243319600,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2016-05-05",
+  "epsActual": 0.0425,
+  "epsEstimated": 0.0375,
+  "revenueActual": 242196000,
+  "revenueEstimated": 213702400,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2016-02-18",
+  "epsActual": 0.05,
+  "epsEstimated": 0.0375,
+  "revenueActual": 245446000,
+  "revenueEstimated": 187152600,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2015-11-05",
+  "epsActual": 0.0375,
+  "epsEstimated": 0.0325,
+  "revenueActual": 217548000,
+  "revenueEstimated": 195424500,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2015-08-06",
+  "epsActual": 0.035,
+  "epsEstimated": 0.03,
+  "revenueActual": 195552000,
+  "revenueEstimated": 166581300,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2015-05-14",
+  "epsActual": 0.0325,
+  "epsEstimated": 0.0225,
+  "revenueActual": 179045000,
+  "revenueEstimated": 132493300,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2015-02-19",
+  "epsActual": 0.0325,
+  "epsEstimated": 0.025,
+  "revenueActual": 173489000,
+  "revenueEstimated": 124388300,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2014-11-06",
+  "epsActual": 0.025,
+  "epsEstimated": 0.0175,
+  "revenueActual": 155463000,
+  "revenueEstimated": 108824100,
+  "lastUpdated": "2026-07-14"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2014-08-07",
+  "epsActual": 0.005,
+  "epsEstimated": 0.0225,
+  "revenueActual": 137947000,
+  "revenueEstimated": 95501770,
+  "lastUpdated": "2026-07-14"
+ }
+]

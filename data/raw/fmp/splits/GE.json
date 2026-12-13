@@ -1,0 +1,72 @@
+[
+ {
+  "symbol": "GE",
+  "date": "2024-04-02",
+  "numerator": 6269,
+  "denominator": 5000,
+  "splitType": "spin-off"
+ },
+ {
+  "symbol": "GE",
+  "date": "2023-01-04",
+  "numerator": 1281,
+  "denominator": 1000,
+  "splitType": "spin-off"
+ },
+ {
+  "symbol": "GE",
+  "date": "2021-08-02",
+  "numerator": 1,
+  "denominator": 8,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "GE",
+  "date": "2019-02-26",
+  "numerator": 26,
+  "denominator": 25,
+  "splitType": "spin-off"
+ },
+ {
+  "symbol": "GE",
+  "date": "2000-05-08",
+  "numerator": 3,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "GE",
+  "date": "1997-05-12",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "GE",
+  "date": "1994-05-16",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "GE",
+  "date": "1987-05-26",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "GE",
+  "date": "1983-06-02",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "GE",
+  "date": "1971-06-08",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ }
+]

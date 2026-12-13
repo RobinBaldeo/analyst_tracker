@@ -1,0 +1,16 @@
+[
+ {
+  "symbol": "DELL",
+  "date": "2021-11-02",
+  "numerator": 1973,
+  "denominator": 1000,
+  "splitType": "spin-off"
+ },
+ {
+  "symbol": "DELL",
+  "date": "2018-12-28",
+  "numerator": 903,
+  "denominator": 500,
+  "splitType": "stock-split"
+ }
+]

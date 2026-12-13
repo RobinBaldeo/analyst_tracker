@@ -1,0 +1,65 @@
+[
+ {
+  "symbol": "C",
+  "date": "2011-05-09",
+  "numerator": 1,
+  "denominator": 10,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "C",
+  "date": "2000-08-28",
+  "numerator": 4,
+  "denominator": 3,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "C",
+  "date": "1999-06-01",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "C",
+  "date": "1997-11-20",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "C",
+  "date": "1996-11-25",
+  "numerator": 4,
+  "denominator": 3,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "C",
+  "date": "1996-05-28",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "C",
+  "date": "1993-08-30",
+  "numerator": 4,
+  "denominator": 3,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "C",
+  "date": "1993-03-01",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "C",
+  "date": "1987-03-13",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ }
+]

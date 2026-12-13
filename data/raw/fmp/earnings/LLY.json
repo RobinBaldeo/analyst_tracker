@@ -1,0 +1,722 @@
+[
+ {
+  "symbol": "LLY",
+  "date": "2027-02-03",
+  "epsActual": null,
+  "epsEstimated": 11.26,
+  "revenueActual": null,
+  "revenueEstimated": 24730510000,
+  "lastUpdated": "2026-12-07"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2026-10-29",
+  "epsActual": 7.48,
+  "epsEstimated": 5.71,
+  "revenueActual": 24397000000,
+  "revenueEstimated": 22582710000,
+  "lastUpdated": "2026-12-01"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2026-08-05",
+  "epsActual": 8.38,
+  "epsEstimated": 6.4,
+  "revenueActual": 22974000000,
+  "revenueEstimated": 20822840000,
+  "lastUpdated": "2026-11-05"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2026-04-30",
+  "epsActual": 8.55,
+  "epsEstimated": 6.97,
+  "revenueActual": 19799000000,
+  "revenueEstimated": 17818750000,
+  "lastUpdated": "2026-07-31"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2026-02-04",
+  "epsActual": 7.54,
+  "epsEstimated": 6.91,
+  "revenueActual": 19292000000,
+  "revenueEstimated": 17944350000,
+  "lastUpdated": "2026-05-04"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2025-10-30",
+  "epsActual": 7.02,
+  "epsEstimated": 5.69,
+  "revenueActual": 17600800000,
+  "revenueEstimated": 16052645133,
+  "lastUpdated": "2026-01-30"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2025-08-07",
+  "epsActual": 6.31,
+  "epsEstimated": 5.6,
+  "revenueActual": 15557700000,
+  "revenueEstimated": 14704131561,
+  "lastUpdated": "2025-11-07"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2025-05-01",
+  "epsActual": 3.34,
+  "epsEstimated": 3.26,
+  "revenueActual": 12728500000,
+  "revenueEstimated": 12667381362,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2025-02-06",
+  "epsActual": 5.32,
+  "epsEstimated": 5.03,
+  "revenueActual": 13532800000,
+  "revenueEstimated": null,
+  "lastUpdated": "2025-04-30"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2024-10-30",
+  "epsActual": 1.18,
+  "epsEstimated": 1.47,
+  "revenueActual": 11439100000,
+  "revenueEstimated": 12097779593,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2024-08-08",
+  "epsActual": 3.92,
+  "epsEstimated": 2.6,
+  "revenueActual": 11302800000,
+  "revenueEstimated": 9981495293,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2024-04-30",
+  "epsActual": 2.58,
+  "epsEstimated": 2.46,
+  "revenueActual": 8768000000,
+  "revenueEstimated": 8935782453,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2024-02-06",
+  "epsActual": 2.49,
+  "epsEstimated": 2.22,
+  "revenueActual": 9353400000,
+  "revenueEstimated": 8932340000,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2023-11-02",
+  "epsActual": 0.1,
+  "epsEstimated": -0.08,
+  "revenueActual": 9498600000,
+  "revenueEstimated": 8954140000,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2023-08-08",
+  "epsActual": 2.11,
+  "epsEstimated": 1.98,
+  "revenueActual": 8312100000,
+  "revenueEstimated": 7582400000,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2023-04-27",
+  "epsActual": 1.62,
+  "epsEstimated": 1.73,
+  "revenueActual": 6960000000,
+  "revenueEstimated": 7550980000,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2023-02-02",
+  "epsActual": 2.09,
+  "epsEstimated": 1.78,
+  "revenueActual": 7301800000,
+  "revenueEstimated": 7332491349,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2022-11-01",
+  "epsActual": 1.98,
+  "epsEstimated": 1.92,
+  "revenueActual": 6941600000,
+  "revenueEstimated": 6887838354,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2022-08-04",
+  "epsActual": 1.25,
+  "epsEstimated": 1.69,
+  "revenueActual": 6488000000,
+  "revenueEstimated": 6848884427,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2022-04-28",
+  "epsActual": 2.62,
+  "epsEstimated": 2.32,
+  "revenueActual": 7810000000,
+  "revenueEstimated": 7287116783,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2022-02-03",
+  "epsActual": 2.49,
+  "epsEstimated": 2.51,
+  "revenueActual": 7999900000,
+  "revenueEstimated": 7687478579,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2021-10-26",
+  "epsActual": 1.94,
+  "epsEstimated": 1.98,
+  "revenueActual": 6772800000,
+  "revenueEstimated": 6570710000,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2021-08-03",
+  "epsActual": 1.87,
+  "epsEstimated": 1.89,
+  "revenueActual": 6740100000,
+  "revenueEstimated": 6740100000,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2021-04-27",
+  "epsActual": 1.87,
+  "epsEstimated": 2.12,
+  "revenueActual": 6805600000,
+  "revenueEstimated": 7636330516,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2021-01-29",
+  "epsActual": 2.75,
+  "epsEstimated": 2.35,
+  "revenueActual": 7440000000,
+  "revenueEstimated": 6173617021,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2020-10-27",
+  "epsActual": 1.54,
+  "epsEstimated": 1.71,
+  "revenueActual": 5740600000,
+  "revenueEstimated": 6373636363,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2020-07-30",
+  "epsActual": 1.89,
+  "epsEstimated": 1.56,
+  "revenueActual": 5499400000,
+  "revenueEstimated": 4539187301,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2020-04-23",
+  "epsActual": 1.75,
+  "epsEstimated": 1.48,
+  "revenueActual": 5859800000,
+  "revenueEstimated": 4955716571,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2020-01-30",
+  "epsActual": 1.73,
+  "epsEstimated": 1.52,
+  "revenueActual": 6114000000,
+  "revenueEstimated": 5371838150,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2019-10-23",
+  "epsActual": 1.48,
+  "epsEstimated": 1.41,
+  "revenueActual": 5476600000,
+  "revenueEstimated": 5217571621,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2019-07-30",
+  "epsActual": 1.5,
+  "epsEstimated": 1.45,
+  "revenueActual": 5636700000,
+  "revenueEstimated": 5448810000,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2019-04-30",
+  "epsActual": 1.33,
+  "epsEstimated": 1.32,
+  "revenueActual": 5092200000,
+  "revenueEstimated": 5015625563,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2019-02-06",
+  "epsActual": 1.33,
+  "epsEstimated": 1.34,
+  "revenueActual": 6438600000,
+  "revenueEstimated": 5679987969,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2018-11-06",
+  "epsActual": 1.39,
+  "epsEstimated": 1.35,
+  "revenueActual": 5306900000,
+  "revenueEstimated": 5154183453,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2018-07-24",
+  "epsActual": 1.5,
+  "epsEstimated": 1.31,
+  "revenueActual": 5585000000,
+  "revenueEstimated": 4840333333,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2018-04-24",
+  "epsActual": 1.34,
+  "epsEstimated": 1.13,
+  "revenueActual": 4963800000,
+  "revenueEstimated": 4185891044,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2018-01-31",
+  "epsActual": 1.14,
+  "epsEstimated": 1.08,
+  "revenueActual": 6160700000,
+  "revenueEstimated": 5782411403,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2017-10-24",
+  "epsActual": 1.05,
+  "epsEstimated": 1.03,
+  "revenueActual": 5658000000,
+  "revenueEstimated": 5550228571,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2017-07-25",
+  "epsActual": 1.11,
+  "epsEstimated": 1.05,
+  "revenueActual": 5824300000,
+  "revenueEstimated": 5509472972,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2017-04-25",
+  "epsActual": 0.98,
+  "epsEstimated": 0.96,
+  "revenueActual": 5228300000,
+  "revenueEstimated": 5121600000,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2017-01-31",
+  "epsActual": 0.95,
+  "epsEstimated": 0.99,
+  "revenueActual": 5760500000,
+  "revenueEstimated": 5942410526,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2016-10-25",
+  "epsActual": 0.88,
+  "epsEstimated": 0.96,
+  "revenueActual": 5191700000,
+  "revenueEstimated": 5663672727,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2016-07-26",
+  "epsActual": 0.86,
+  "epsEstimated": 0.86,
+  "revenueActual": 5404800000,
+  "revenueEstimated": 5404800000,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2016-04-26",
+  "epsActual": 0.83,
+  "epsEstimated": 0.85,
+  "revenueActual": 4865100000,
+  "revenueEstimated": 4982331325,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2016-01-28",
+  "epsActual": 0.78,
+  "epsEstimated": 0.77,
+  "revenueActual": 5375600000,
+  "revenueEstimated": 5375600000,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2015-10-22",
+  "epsActual": 0.89,
+  "epsEstimated": 0.76,
+  "revenueActual": 4959700000,
+  "revenueEstimated": 4235249438,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2015-07-23",
+  "epsActual": 0.9,
+  "epsEstimated": 0.74,
+  "revenueActual": 4978700000,
+  "revenueEstimated": 4093597777,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2015-04-23",
+  "epsActual": 0.87,
+  "epsEstimated": 0.76,
+  "revenueActual": 4644700000,
+  "revenueEstimated": 4110826436,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2015-01-30",
+  "epsActual": 0.75,
+  "epsEstimated": 0.74,
+  "revenueActual": 5121300000,
+  "revenueEstimated": 5053016000,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2014-10-23",
+  "epsActual": 0.66,
+  "epsEstimated": 0.66,
+  "revenueActual": 4875600000,
+  "revenueEstimated": 4949472727,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2014-07-24",
+  "epsActual": 0.68,
+  "epsEstimated": 0.65,
+  "revenueActual": 4935600000,
+  "revenueEstimated": 4717852941,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2014-04-24",
+  "epsActual": 0.7,
+  "epsEstimated": 0.7,
+  "revenueActual": 4683100000,
+  "revenueEstimated": 4683100000,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2014-01-30",
+  "epsActual": 0.74,
+  "epsEstimated": 0.74,
+  "revenueActual": 5808800000,
+  "revenueEstimated": 5808800000,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2013-10-23",
+  "epsActual": 1.11,
+  "epsEstimated": 1.04,
+  "revenueActual": 5772600000,
+  "revenueEstimated": 5408562162,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2013-07-24",
+  "epsActual": 1.16,
+  "epsEstimated": 1,
+  "revenueActual": 5929700000,
+  "revenueEstimated": 5111810344,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2013-04-24",
+  "epsActual": 1.14,
+  "epsEstimated": 1.05,
+  "revenueActual": 5602000000,
+  "revenueEstimated": 5159736842,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2013-01-29",
+  "epsActual": 0.85,
+  "epsEstimated": 0.78,
+  "revenueActual": 5957400000,
+  "revenueEstimated": 5466790588,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2012-10-24",
+  "epsActual": 0.79,
+  "epsEstimated": 0.83,
+  "revenueActual": 5443300000,
+  "revenueEstimated": 5718910126,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2012-07-25",
+  "epsActual": 0.83,
+  "epsEstimated": 0.77,
+  "revenueActual": 5600700000,
+  "revenueEstimated": 5195830120,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2012-04-25",
+  "epsActual": 0.92,
+  "epsEstimated": 0.78,
+  "revenueActual": 5602000000,
+  "revenueEstimated": 4749521739,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2012-01-31",
+  "epsActual": 0.87,
+  "epsEstimated": 0.81,
+  "revenueActual": 6046600000,
+  "revenueEstimated": 5629593103,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2011-10-20",
+  "epsActual": 1.13,
+  "epsEstimated": 1.13,
+  "revenueActual": 6147900000,
+  "revenueEstimated": 6147900000,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2011-07-21",
+  "epsActual": 1.18,
+  "epsEstimated": 1.18,
+  "revenueActual": 6252800000,
+  "revenueEstimated": 6252800000,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2011-04-18",
+  "epsActual": 1.24,
+  "epsEstimated": 1.17,
+  "revenueActual": 5839200000,
+  "revenueEstimated": 5509567741,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2011-01-27",
+  "epsActual": 1.11,
+  "epsEstimated": 1.1,
+  "revenueActual": 6187000000,
+  "revenueEstimated": 6131261261,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2010-10-21",
+  "epsActual": 1.21,
+  "epsEstimated": 1.15,
+  "revenueActual": 5654800000,
+  "revenueEstimated": 5374396694,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2010-07-22",
+  "epsActual": 1.24,
+  "epsEstimated": 1.1,
+  "revenueActual": 5748700000,
+  "revenueEstimated": 5099653225,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2010-04-19",
+  "epsActual": 1.18,
+  "epsEstimated": 1.1,
+  "revenueActual": 5485500000,
+  "revenueEstimated": 5113601694,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2010-01-28",
+  "epsActual": 0.91,
+  "epsEstimated": 0.92,
+  "revenueActual": 5934200000,
+  "revenueEstimated": 5999410989,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2009-10-21",
+  "epsActual": 1.2,
+  "epsEstimated": 1.02,
+  "revenueActual": 5562000000,
+  "revenueEstimated": 4727700000,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2009-07-22",
+  "epsActual": 1.12,
+  "epsEstimated": 1.02,
+  "revenueActual": 5292800000,
+  "revenueEstimated": 4820228571,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2009-04-20",
+  "epsActual": 1.2,
+  "epsEstimated": 0.99,
+  "revenueActual": 5047000000,
+  "revenueEstimated": 4163775000,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2009-01-29",
+  "epsActual": 1.07,
+  "epsEstimated": 1.05,
+  "revenueActual": 5210500000,
+  "revenueEstimated": 5107121495,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2008-10-23",
+  "epsActual": 1.04,
+  "epsEstimated": 1.02,
+  "revenueActual": 5209500000,
+  "revenueEstimated": 5109317307,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2008-07-24",
+  "epsActual": 0.99,
+  "epsEstimated": 1,
+  "revenueActual": 5150400000,
+  "revenueEstimated": 5202424242,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2008-04-21",
+  "epsActual": 0.92,
+  "epsEstimated": 0.96,
+  "revenueActual": 4807600000,
+  "revenueEstimated": 5016626086,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2008-01-29",
+  "epsActual": 0.9,
+  "epsEstimated": 0.89,
+  "revenueActual": 5189600000,
+  "revenueEstimated": 5131937777,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2007-10-18",
+  "epsActual": 0.91,
+  "epsEstimated": 0.87,
+  "revenueActual": 4586800000,
+  "revenueEstimated": 4385182417,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2007-07-24",
+  "epsActual": 0.9,
+  "epsEstimated": 0.82,
+  "revenueActual": 4631000000,
+  "revenueEstimated": 4219355555,
+  "lastUpdated": "2025-08-25"
+ },
+ {
+  "symbol": "LLY",
+  "date": "2007-04-16",
+  "epsActual": 0.84,
+  "epsEstimated": 0.79,
+  "revenueActual": 4226100000,
+  "revenueEstimated": 3974546428,
+  "lastUpdated": "2025-08-25"
+ }
+]

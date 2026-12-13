@@ -1,0 +1,4522 @@
+[
+ {
+  "grade_ts": "2026-11-12T13:44:29+00:00",
+  "firm": "Argus Research",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 515.0,
+  "prior_target": 460.0
+ },
+ {
+  "grade_ts": "2026-11-06T23:51:19+00:00",
+  "firm": "Freedom Broker",
+  "to_grade": "Hold",
+  "from_grade": "Buy",
+  "action": "down",
+  "pt_action": "Raises",
+  "target": 470.0,
+  "prior_target": 450.0
+ },
+ {
+  "grade_ts": "2026-11-05T21:17:26+00:00",
+  "firm": "Leerink Partners",
+  "to_grade": "Market Perform",
+  "from_grade": "Market Perform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 464.0,
+  "prior_target": 395.0
+ },
+ {
+  "grade_ts": "2026-11-05T16:02:51+00:00",
+  "firm": "Guggenheim",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 435.0,
+  "prior_target": 378.0
+ },
+ {
+  "grade_ts": "2026-11-04T23:31:20+00:00",
+  "firm": "Canaccord Genuity",
+  "to_grade": "Hold",
+  "from_grade": "Hold",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 440.0,
+  "prior_target": 384.0
+ },
+ {
+  "grade_ts": "2026-11-04T22:51:28+00:00",
+  "firm": "UBS",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 530.0,
+  "prior_target": 470.0
+ },
+ {
+  "grade_ts": "2026-11-04T22:07:43+00:00",
+  "firm": "Scotiabank",
+  "to_grade": "Sector Outperform",
+  "from_grade": "Sector Outperform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 530.0,
+  "prior_target": 500.0
+ },
+ {
+  "grade_ts": "2026-11-04T20:57:28+00:00",
+  "firm": "Citigroup",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 465.0,
+  "prior_target": 405.0
+ },
+ {
+  "grade_ts": "2026-11-04T19:24:10+00:00",
+  "firm": "JP Morgan",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 425.0,
+  "prior_target": 350.0
+ },
+ {
+  "grade_ts": "2026-11-04T19:01:30+00:00",
+  "firm": "TD Cowen",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 531.0,
+  "prior_target": 452.0
+ },
+ {
+  "grade_ts": "2026-11-04T17:46:45+00:00",
+  "firm": "Goldman Sachs",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 536.0,
+  "prior_target": 481.0
+ },
+ {
+  "grade_ts": "2026-11-04T17:32:07+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 410.0,
+  "prior_target": 359.0
+ },
+ {
+  "grade_ts": "2026-11-04T16:11:45+00:00",
+  "firm": "RBC Capital",
+  "to_grade": "Outperform",
+  "from_grade": "Outperform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 470.0,
+  "prior_target": 430.0
+ },
+ {
+  "grade_ts": "2026-11-04T15:45:51+00:00",
+  "firm": "Truist Securities",
+  "to_grade": "Hold",
+  "from_grade": "Hold",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 398.0,
+  "prior_target": 380.0
+ },
+ {
+  "grade_ts": "2026-11-04T15:34:49+00:00",
+  "firm": "Wells Fargo",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 460.0,
+  "prior_target": 430.0
+ },
+ {
+  "grade_ts": "2026-11-04T12:00:41+00:00",
+  "firm": "Cantor Fitzgerald",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 465.0,
+  "prior_target": 440.0
+ },
+ {
+  "grade_ts": "2026-11-04T09:14:06+00:00",
+  "firm": "Bernstein",
+  "to_grade": "Market Perform",
+  "from_grade": "Market Perform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 400.0,
+  "prior_target": 345.0
+ },
+ {
+  "grade_ts": "2026-10-23T17:02:24+00:00",
+  "firm": "Oppenheimer",
+  "to_grade": "Outperform",
+  "from_grade": "Outperform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 480.0,
+  "prior_target": 450.0
+ },
+ {
+  "grade_ts": "2026-10-21T12:52:24+00:00",
+  "firm": "Barclays",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 400.0,
+  "prior_target": 380.0
+ },
+ {
+  "grade_ts": "2026-10-13T12:57:01+00:00",
+  "firm": "Guggenheim",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 378.0,
+  "prior_target": 388.0
+ },
+ {
+  "grade_ts": "2026-10-12T17:37:03+00:00",
+  "firm": "BMO Capital",
+  "to_grade": "Market Perform",
+  "from_grade": "Market Perform",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 415.0,
+  "prior_target": 450.0
+ },
+ {
+  "grade_ts": "2026-10-12T15:33:13+00:00",
+  "firm": "Wells Fargo",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 430.0,
+  "prior_target": 435.0
+ },
+ {
+  "grade_ts": "2026-10-09T15:28:36+00:00",
+  "firm": "UBS",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 470.0,
+  "prior_target": 430.0
+ },
+ {
+  "grade_ts": "2026-10-08T14:38:33+00:00",
+  "firm": "RBC Capital",
+  "to_grade": "Outperform",
+  "from_grade": "Outperform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 430.0,
+  "prior_target": 400.0
+ },
+ {
+  "grade_ts": "2026-10-08T10:36:54+00:00",
+  "firm": "Cantor Fitzgerald",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 440.0,
+  "prior_target": 400.0
+ },
+ {
+  "grade_ts": "2026-10-07T15:05:18+00:00",
+  "firm": "Truist Securities",
+  "to_grade": "Hold",
+  "from_grade": "Hold",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 380.0,
+  "prior_target": 362.0
+ },
+ {
+  "grade_ts": "2026-10-07T14:21:53+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 359.0,
+  "prior_target": 362.0
+ },
+ {
+  "grade_ts": "2026-09-29T14:54:08+00:00",
+  "firm": "Scotiabank",
+  "to_grade": "Sector Outperform",
+  "from_grade": "Sector Outperform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 500.0,
+  "prior_target": 450.0
+ },
+ {
+  "grade_ts": "2026-09-10T14:11:52+00:00",
+  "firm": "HSBC",
+  "to_grade": "Hold",
+  "from_grade": "Buy",
+  "action": "down",
+  "pt_action": "Lowers",
+  "target": 425.0,
+  "prior_target": 445.0
+ },
+ {
+  "grade_ts": "2026-09-08T12:14:34+00:00",
+  "firm": "BMO Capital",
+  "to_grade": "Market Perform",
+  "from_grade": "Outperform",
+  "action": "down",
+  "pt_action": "Maintains",
+  "target": 450.0,
+  "prior_target": 450.0
+ },
+ {
+  "grade_ts": "2026-09-08T10:57:30+00:00",
+  "firm": "Cantor Fitzgerald",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "reit",
+  "pt_action": "Maintains",
+  "target": 400.0,
+  "prior_target": 400.0
+ },
+ {
+  "grade_ts": "2026-09-04T18:36:51+00:00",
+  "firm": "Wells Fargo",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 435.0,
+  "prior_target": 400.0
+ },
+ {
+  "grade_ts": "2026-08-20T16:17:32+00:00",
+  "firm": "Piper Sandler",
+  "to_grade": "Overweight",
+  "from_grade": "Overweight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 457.0,
+  "prior_target": 427.0
+ },
+ {
+  "grade_ts": "2026-08-19T21:37:39+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 362.0,
+  "prior_target": 351.0
+ },
+ {
+  "grade_ts": "2026-08-19T13:12:07+00:00",
+  "firm": "Argus Research",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 460.0,
+  "prior_target": 375.0
+ },
+ {
+  "grade_ts": "2026-08-18T11:52:18+00:00",
+  "firm": "Mizuho",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 352.0,
+  "prior_target": 303.0
+ },
+ {
+  "grade_ts": "2026-08-18T10:53:17+00:00",
+  "firm": "Cantor Fitzgerald",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 400.0,
+  "prior_target": 350.0
+ },
+ {
+  "grade_ts": "2026-08-14T14:17:14+00:00",
+  "firm": "Barclays",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 380.0,
+  "prior_target": 360.0
+ },
+ {
+  "grade_ts": "2026-08-10T13:42:30+00:00",
+  "firm": "Guggenheim",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 388.0,
+  "prior_target": 343.0
+ },
+ {
+  "grade_ts": "2026-08-07T20:06:18+00:00",
+  "firm": "Citigroup",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 405.0,
+  "prior_target": 345.0
+ },
+ {
+  "grade_ts": "2026-08-06T16:32:05+00:00",
+  "firm": "Bernstein",
+  "to_grade": "Market Perform",
+  "from_grade": "Market Perform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 345.0,
+  "prior_target": 335.0
+ },
+ {
+  "grade_ts": "2026-08-05T21:32:13+00:00",
+  "firm": "Baird",
+  "to_grade": "Underperform",
+  "from_grade": "Underperform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 230.0,
+  "prior_target": 215.0
+ },
+ {
+  "grade_ts": "2026-08-05T21:28:31+00:00",
+  "firm": "Canaccord Genuity",
+  "to_grade": "Hold",
+  "from_grade": "Hold",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 384.0,
+  "prior_target": 366.0
+ },
+ {
+  "grade_ts": "2026-08-05T21:23:01+00:00",
+  "firm": "B of A Securities",
+  "to_grade": "Underperform",
+  "from_grade": "Underperform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 317.0,
+  "prior_target": 312.0
+ },
+ {
+  "grade_ts": "2026-08-05T21:17:09+00:00",
+  "firm": "Goldman Sachs",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 450.0,
+  "prior_target": 427.0
+ },
+ {
+  "grade_ts": "2026-08-05T20:52:32+00:00",
+  "firm": "UBS",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 440.0,
+  "prior_target": 420.0
+ },
+ {
+  "grade_ts": "2026-08-05T20:24:39+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 351.0,
+  "prior_target": 333.0
+ },
+ {
+  "grade_ts": "2026-08-05T19:46:09+00:00",
+  "firm": "TD Cowen",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 452.0,
+  "prior_target": 420.0
+ },
+ {
+  "grade_ts": "2026-08-05T17:53:41+00:00",
+  "firm": "Truist Securities",
+  "to_grade": "Hold",
+  "from_grade": "Hold",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 362.0,
+  "prior_target": 340.0
+ },
+ {
+  "grade_ts": "2026-08-05T17:15:27+00:00",
+  "firm": "Oppenheimer",
+  "to_grade": "Outperform",
+  "from_grade": "Outperform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 450.0,
+  "prior_target": 400.0
+ },
+ {
+  "grade_ts": "2026-08-05T15:43:35+00:00",
+  "firm": "Scotiabank",
+  "to_grade": "Sector Outperform",
+  "from_grade": "Sector Outperform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 450.0,
+  "prior_target": 385.0
+ },
+ {
+  "grade_ts": "2026-08-05T15:36:21+00:00",
+  "firm": "RBC Capital",
+  "to_grade": "Outperform",
+  "from_grade": "Outperform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 400.0,
+  "prior_target": 370.0
+ },
+ {
+  "grade_ts": "2026-08-05T14:52:25+00:00",
+  "firm": "Wells Fargo",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 400.0,
+  "prior_target": 390.0
+ },
+ {
+  "grade_ts": "2026-08-05T11:55:24+00:00",
+  "firm": "BMO Capital",
+  "to_grade": "Outperform",
+  "from_grade": "Outperform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 450.0,
+  "prior_target": 400.0
+ },
+ {
+  "grade_ts": "2026-07-29T11:53:44+00:00",
+  "firm": "Barclays",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 360.0,
+  "prior_target": 350.0
+ },
+ {
+  "grade_ts": "2026-07-13T20:31:25+00:00",
+  "firm": "B of A Securities",
+  "to_grade": "Underperform",
+  "from_grade": "Underperform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 312.0,
+  "prior_target": 307.0
+ },
+ {
+  "grade_ts": "2026-07-13T18:21:47+00:00",
+  "firm": "UBS",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 420.0,
+  "prior_target": 400.0
+ },
+ {
+  "grade_ts": "2026-07-13T12:40:59+00:00",
+  "firm": "Guggenheim",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 343.0,
+  "prior_target": 340.0
+ },
+ {
+  "grade_ts": "2026-07-08T16:22:31+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 333.0,
+  "prior_target": 340.0
+ },
+ {
+  "grade_ts": "2026-07-07T11:41:36+00:00",
+  "firm": "Truist Securities",
+  "to_grade": "Hold",
+  "from_grade": "Hold",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 340.0,
+  "prior_target": 327.0
+ },
+ {
+  "grade_ts": "2026-07-06T12:53:51+00:00",
+  "firm": "Cantor Fitzgerald",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "reit",
+  "pt_action": "Maintains",
+  "target": 350.0,
+  "prior_target": 350.0
+ },
+ {
+  "grade_ts": "2026-06-16T12:10:57+00:00",
+  "firm": "Mizuho",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 303.0,
+  "prior_target": 295.0
+ },
+ {
+  "grade_ts": "2026-06-10T17:52:53+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 340.0,
+  "prior_target": 332.0
+ },
+ {
+  "grade_ts": "2026-05-20T13:10:46+00:00",
+  "firm": "Argus Research",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 375.0,
+  "prior_target": 400.0
+ },
+ {
+  "grade_ts": "2026-05-14T15:20:14+00:00",
+  "firm": "Piper Sandler",
+  "to_grade": "Overweight",
+  "from_grade": "Overweight",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 427.0,
+  "prior_target": 432.0
+ },
+ {
+  "grade_ts": "2026-05-04T13:12:57+00:00",
+  "firm": "Guggenheim",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 340.0,
+  "prior_target": 351.0
+ },
+ {
+  "grade_ts": "2026-05-01T18:00:54+00:00",
+  "firm": "Truist Securities",
+  "to_grade": "Hold",
+  "from_grade": "Hold",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 327.0,
+  "prior_target": 325.0
+ },
+ {
+  "grade_ts": "2026-04-21T15:34:17+00:00",
+  "firm": "Canaccord Genuity",
+  "to_grade": "Hold",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 366.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2026-04-13T20:37:43+00:00",
+  "firm": "UBS",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 400.0,
+  "prior_target": 390.0
+ },
+ {
+  "grade_ts": "2026-04-10T14:16:41+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 326.0,
+  "prior_target": 309.0
+ },
+ {
+  "grade_ts": "2026-04-09T13:41:15+00:00",
+  "firm": "Guggenheim",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 351.0,
+  "prior_target": 347.0
+ },
+ {
+  "grade_ts": "2026-04-08T12:51:57+00:00",
+  "firm": "Cantor Fitzgerald",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "reit",
+  "pt_action": "Maintains",
+  "target": 350.0,
+  "prior_target": 350.0
+ },
+ {
+  "grade_ts": "2026-03-10T13:45:38+00:00",
+  "firm": "Jefferies",
+  "to_grade": "Hold",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 350.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2026-02-20T14:40:52+00:00",
+  "firm": "Barclays",
+  "to_grade": "Equal-Weight",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 350.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2026-02-19T14:15:33+00:00",
+  "firm": "Wells Fargo",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 375.0,
+  "prior_target": 325.0
+ },
+ {
+  "grade_ts": "2026-02-18T12:25:14+00:00",
+  "firm": "Piper Sandler",
+  "to_grade": "Overweight",
+  "from_grade": "Overweight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 432.0,
+  "prior_target": 381.0
+ },
+ {
+  "grade_ts": "2026-02-12T10:53:35+00:00",
+  "firm": "Freedom Broker",
+  "to_grade": "Hold",
+  "from_grade": "Buy",
+  "action": "down",
+  "pt_action": "Raises",
+  "target": 375.0,
+  "prior_target": 360.0
+ },
+ {
+  "grade_ts": "2026-02-06T17:13:22+00:00",
+  "firm": "Argus Research",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 400.0,
+  "prior_target": 360.0
+ },
+ {
+  "grade_ts": "2026-02-06T14:45:55+00:00",
+  "firm": "Guggenheim",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 347.0,
+  "prior_target": 305.0
+ },
+ {
+  "grade_ts": "2026-02-04T17:50:45+00:00",
+  "firm": "Citigroup",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 345.0,
+  "prior_target": 315.0
+ },
+ {
+  "grade_ts": "2026-02-04T17:31:17+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 309.0,
+  "prior_target": 304.0
+ },
+ {
+  "grade_ts": "2026-02-04T16:10:55+00:00",
+  "firm": "Cantor Fitzgerald",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 350.0,
+  "prior_target": 315.0
+ },
+ {
+  "grade_ts": "2026-02-04T13:18:33+00:00",
+  "firm": "Leerink Partners",
+  "to_grade": "Outperform",
+  "from_grade": "Outperform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 355.0,
+  "prior_target": 305.0
+ },
+ {
+  "grade_ts": "2026-01-26T17:42:58+00:00",
+  "firm": "UBS",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 390.0,
+  "prior_target": 380.0
+ },
+ {
+  "grade_ts": "2026-01-20T16:09:53+00:00",
+  "firm": "Bernstein",
+  "to_grade": "Market Perform",
+  "from_grade": "Outperform",
+  "action": "down",
+  "pt_action": "Maintains",
+  "target": 335.0,
+  "prior_target": 335.0
+ },
+ {
+  "grade_ts": "2026-01-08T16:42:20+00:00",
+  "firm": "Truist Securities",
+  "to_grade": "Hold",
+  "from_grade": "Hold",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 319.0,
+  "prior_target": 318.0
+ },
+ {
+  "grade_ts": "2025-12-12T17:01:49+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 304.0,
+  "prior_target": 329.0
+ },
+ {
+  "grade_ts": "2025-12-10T20:00:07+00:00",
+  "firm": "Wells Fargo",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 325.0,
+  "prior_target": 300.0
+ },
+ {
+  "grade_ts": "2025-12-03T13:49:46+00:00",
+  "firm": "BMO Capital",
+  "to_grade": "Outperform",
+  "from_grade": "Outperform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 372.0,
+  "prior_target": 335.0
+ },
+ {
+  "grade_ts": "2025-11-27T13:19:27+00:00",
+  "firm": "Leerink Partners",
+  "to_grade": "Outperform",
+  "from_grade": "Outperform",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 305.0,
+  "prior_target": 352.0
+ },
+ {
+  "grade_ts": "2025-11-14T13:36:12+00:00",
+  "firm": "Piper Sandler",
+  "to_grade": "Overweight",
+  "from_grade": "Overweight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 381.0,
+  "prior_target": 342.0
+ },
+ {
+  "grade_ts": "2025-11-12T19:36:17+00:00",
+  "firm": "Freedom Broker",
+  "to_grade": "Hold",
+  "from_grade": "Hold",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 360.0,
+  "prior_target": 330.0
+ },
+ {
+  "grade_ts": "2025-11-06T15:05:49+00:00",
+  "firm": "Cantor Fitzgerald",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 315.0,
+  "prior_target": 305.0
+ },
+ {
+  "grade_ts": "2025-11-05T17:59:05+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 329.0,
+  "prior_target": 333.0
+ },
+ {
+  "grade_ts": "2025-11-05T14:59:28+00:00",
+  "firm": "Wells Fargo",
+  "to_grade": "Overweight",
+  "from_grade": "Overweight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 300.0,
+  "prior_target": 280.0
+ },
+ {
+  "grade_ts": "2025-09-26T13:46:33+00:00",
+  "firm": "B of A Securities",
+  "to_grade": "Underperform",
+  "from_grade": "Underperform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 272.0,
+  "prior_target": 261.0
+ },
+ {
+  "grade_ts": "2025-08-25T14:38:43+00:00",
+  "firm": "Piper Sandler",
+  "to_grade": "Overweight",
+  "from_grade": "Overweight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 342.0,
+  "prior_target": 328.0
+ },
+ {
+  "grade_ts": "2025-08-06T22:02:37+00:00",
+  "firm": "Citigroup",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 310.0,
+  "prior_target": 305.0
+ },
+ {
+  "grade_ts": "2025-08-06T16:07:29+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 333.0,
+  "prior_target": 330.0
+ },
+ {
+  "grade_ts": "2025-08-06T15:23:42+00:00",
+  "firm": "UBS",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 317.0,
+  "prior_target": 326.0
+ },
+ {
+  "grade_ts": "2025-07-23T13:24:05+00:00",
+  "firm": "B of A Securities",
+  "to_grade": "Underperform",
+  "from_grade": "Underperform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 261.0,
+  "prior_target": 252.0
+ },
+ {
+  "grade_ts": "2025-07-22T12:49:30+00:00",
+  "firm": "Citigroup",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 305.0,
+  "prior_target": 300.0
+ },
+ {
+  "grade_ts": "2025-07-21T13:29:28+00:00",
+  "firm": "UBS",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 326.0,
+  "prior_target": 315.0
+ },
+ {
+  "grade_ts": "2025-06-27T16:14:25+00:00",
+  "firm": "Piper Sandler",
+  "to_grade": "Overweight",
+  "from_grade": "Overweight",
+  "action": "reit",
+  "pt_action": "Maintains",
+  "target": 328.0,
+  "prior_target": 328.0
+ },
+ {
+  "grade_ts": "2025-06-24T13:11:28+00:00",
+  "firm": "Cantor Fitzgerald",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "reit",
+  "pt_action": "Maintains",
+  "target": 305.0,
+  "prior_target": 305.0
+ },
+ {
+  "grade_ts": "2025-05-16T16:15:13+00:00",
+  "firm": "Piper Sandler",
+  "to_grade": "Overweight",
+  "from_grade": "Overweight",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 328.0,
+  "prior_target": 329.0
+ },
+ {
+  "grade_ts": "2025-05-07T13:11:56+00:00",
+  "firm": "Mizuho",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 280.0,
+  "prior_target": 235.0
+ },
+ {
+  "grade_ts": "2025-05-02T22:44:08+00:00",
+  "firm": "UBS",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 315.0,
+  "prior_target": 319.0
+ },
+ {
+  "grade_ts": "2025-05-02T18:31:16+00:00",
+  "firm": "RBC Capital",
+  "to_grade": "Outperform",
+  "from_grade": "Outperform",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 320.0,
+  "prior_target": 324.0
+ },
+ {
+  "grade_ts": "2025-04-14T21:41:34+00:00",
+  "firm": "UBS",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 319.0,
+  "prior_target": 315.0
+ },
+ {
+  "grade_ts": "2025-04-09T13:53:50+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 330.0,
+  "prior_target": 328.0
+ },
+ {
+  "grade_ts": "2025-03-05T18:03:49+00:00",
+  "firm": "B of A Securities",
+  "to_grade": "Underperform",
+  "from_grade": "Underperform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 294.0,
+  "prior_target": 275.0
+ },
+ {
+  "grade_ts": "2025-02-10T12:24:36+00:00",
+  "firm": "Piper Sandler",
+  "to_grade": "Overweight",
+  "from_grade": "Overweight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 329.0,
+  "prior_target": 310.0
+ },
+ {
+  "grade_ts": "2025-02-06T13:06:15+00:00",
+  "firm": "B of A Securities",
+  "to_grade": "Underperform",
+  "from_grade": "Underperform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 275.0,
+  "prior_target": 256.0
+ },
+ {
+  "grade_ts": "2025-02-05T17:00:04+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 328.0,
+  "prior_target": 322.0
+ },
+ {
+  "grade_ts": "2025-01-29T16:02:24+00:00",
+  "firm": "BMO Capital",
+  "to_grade": "Outperform",
+  "from_grade": "Outperform",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 346.0,
+  "prior_target": 362.0
+ },
+ {
+  "grade_ts": "2025-01-28T12:17:40+00:00",
+  "firm": "Citigroup",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 295.0,
+  "prior_target": 310.0
+ },
+ {
+  "grade_ts": "2025-01-24T17:53:36+00:00",
+  "firm": "RBC Capital",
+  "to_grade": "Outperform",
+  "from_grade": "Outperform",
+  "action": "reit",
+  "pt_action": "Maintains",
+  "target": 324.0,
+  "prior_target": 324.0
+ },
+ {
+  "grade_ts": "2025-01-10T14:09:21+00:00",
+  "firm": "Wells Fargo",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 280.0,
+  "prior_target": 335.0
+ },
+ {
+  "grade_ts": "2025-01-08T11:41:44+00:00",
+  "firm": "Truist Securities",
+  "to_grade": "Hold",
+  "from_grade": "Hold",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 298.0,
+  "prior_target": 333.0
+ },
+ {
+  "grade_ts": "2025-01-02T11:48:47+00:00",
+  "firm": "Piper Sandler",
+  "to_grade": "Overweight",
+  "from_grade": "Overweight",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 310.0,
+  "prior_target": 344.0
+ },
+ {
+  "grade_ts": "2024-11-27T17:01:11+00:00",
+  "firm": "RBC Capital",
+  "to_grade": "Outperform",
+  "from_grade": "Outperform",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 330.0,
+  "prior_target": 360.0
+ },
+ {
+  "grade_ts": "2024-11-15T10:17:04+00:00",
+  "firm": "Wolfe Research",
+  "to_grade": "Peer Perform",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": null,
+  "target": 0.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2024-11-14T12:47:16+00:00",
+  "firm": "Citigroup",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 335.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2024-11-12T21:02:33+00:00",
+  "firm": "Jefferies",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Maintains",
+  "target": 380.0,
+  "prior_target": 380.0
+ },
+ {
+  "grade_ts": "2024-10-31T19:36:09+00:00",
+  "firm": "UBS",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 326.0,
+  "prior_target": 335.0
+ },
+ {
+  "grade_ts": "2024-10-22T15:08:59+00:00",
+  "firm": "Cantor Fitzgerald",
+  "to_grade": "Overweight",
+  "from_grade": "Overweight",
+  "action": "reit",
+  "pt_action": "Maintains",
+  "target": 405.0,
+  "prior_target": 405.0
+ },
+ {
+  "grade_ts": "2024-10-21T17:10:55+00:00",
+  "firm": "TD Cowen",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 383.0,
+  "prior_target": 381.0
+ },
+ {
+  "grade_ts": "2024-10-17T11:30:41+00:00",
+  "firm": "Bernstein",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 380.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2024-10-14T13:55:19+00:00",
+  "firm": "Truist Securities",
+  "to_grade": "Hold",
+  "from_grade": "Buy",
+  "action": "down",
+  "pt_action": "Raises",
+  "target": 333.0,
+  "prior_target": 320.0
+ },
+ {
+  "grade_ts": "2024-10-07T18:19:57+00:00",
+  "firm": "Barclays",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 315.0,
+  "prior_target": 300.0
+ },
+ {
+  "grade_ts": "2024-09-27T14:35:16+00:00",
+  "firm": "Cantor Fitzgerald",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 405.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2024-09-26T14:09:34+00:00",
+  "firm": "RBC Capital",
+  "to_grade": "Outperform",
+  "from_grade": "Outperform",
+  "action": "reit",
+  "pt_action": "Maintains",
+  "target": 362.0,
+  "prior_target": 362.0
+ },
+ {
+  "grade_ts": "2024-09-25T14:59:04+00:00",
+  "firm": "Baird",
+  "to_grade": "Underperform",
+  "from_grade": "Underperform",
+  "action": "reit",
+  "pt_action": "Maintains",
+  "target": 215.0,
+  "prior_target": 215.0
+ },
+ {
+  "grade_ts": "2024-08-07T21:10:24+00:00",
+  "firm": "TD Cowen",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 381.0,
+  "prior_target": 360.0
+ },
+ {
+  "grade_ts": "2024-08-07T17:54:31+00:00",
+  "firm": "Oppenheimer",
+  "to_grade": "Outperform",
+  "from_grade": "Outperform",
+  "action": "main",
+  "pt_action": "Maintains",
+  "target": 380.0,
+  "prior_target": 380.0
+ },
+ {
+  "grade_ts": "2024-08-07T17:29:36+00:00",
+  "firm": "Deutsche Bank",
+  "to_grade": "Hold",
+  "from_grade": "Hold",
+  "action": "reit",
+  "pt_action": "Lowers",
+  "target": 305.0,
+  "prior_target": 310.0
+ },
+ {
+  "grade_ts": "2024-08-07T17:08:04+00:00",
+  "firm": "B of A Securities",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 330.0,
+  "prior_target": 325.0
+ },
+ {
+  "grade_ts": "2024-08-07T15:23:41+00:00",
+  "firm": "RBC Capital",
+  "to_grade": "Outperform",
+  "from_grade": "Outperform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 362.0,
+  "prior_target": 332.0
+ },
+ {
+  "grade_ts": "2024-08-07T12:53:34+00:00",
+  "firm": "Wells Fargo",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Overweight",
+  "action": "down",
+  "pt_action": "Raises",
+  "target": 335.0,
+  "prior_target": 320.0
+ },
+ {
+  "grade_ts": "2024-07-11T17:05:57+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 303.0,
+  "prior_target": 310.0
+ },
+ {
+  "grade_ts": "2024-06-27T17:46:32+00:00",
+  "firm": "Argus Research",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 340.0,
+  "prior_target": 300.0
+ },
+ {
+  "grade_ts": "2024-06-14T13:32:37+00:00",
+  "firm": "RBC Capital",
+  "to_grade": "Outperform",
+  "from_grade": "Outperform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 332.0,
+  "prior_target": 328.0
+ },
+ {
+  "grade_ts": "2024-05-09T11:48:12+00:00",
+  "firm": "Mizuho",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 235.0,
+  "prior_target": 223.0
+ },
+ {
+  "grade_ts": "2024-05-03T17:12:19+00:00",
+  "firm": "RBC Capital",
+  "to_grade": "Outperform",
+  "from_grade": "Outperform",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 328.0,
+  "prior_target": 332.0
+ },
+ {
+  "grade_ts": "2024-05-03T17:04:49+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 310.0,
+  "prior_target": 271.0
+ },
+ {
+  "grade_ts": "2024-05-03T15:56:27+00:00",
+  "firm": "UBS",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 307.0,
+  "prior_target": 284.0
+ },
+ {
+  "grade_ts": "2024-05-03T15:54:18+00:00",
+  "firm": "William Blair",
+  "to_grade": "Outperform",
+  "from_grade": "Market Perform",
+  "action": "up",
+  "pt_action": null,
+  "target": 0.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2024-05-03T15:17:39+00:00",
+  "firm": "BMO Capital",
+  "to_grade": "Outperform",
+  "from_grade": "Outperform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 355.0,
+  "prior_target": 336.0
+ },
+ {
+  "grade_ts": "2024-05-03T14:08:26+00:00",
+  "firm": "Barclays",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Underweight",
+  "action": "up",
+  "pt_action": "Raises",
+  "target": 300.0,
+  "prior_target": 230.0
+ },
+ {
+  "grade_ts": "2024-04-17T11:30:49+00:00",
+  "firm": "UBS",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 284.0,
+  "prior_target": 314.0
+ },
+ {
+  "grade_ts": "2024-04-17T09:57:17+00:00",
+  "firm": "TD Cowen",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 360.0,
+  "prior_target": 370.0
+ },
+ {
+  "grade_ts": "2024-04-12T15:59:31+00:00",
+  "firm": "Truist Securities",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "reit",
+  "pt_action": "Maintains",
+  "target": 320.0,
+  "prior_target": 320.0
+ },
+ {
+  "grade_ts": "2024-04-03T12:45:08+00:00",
+  "firm": "RBC Capital",
+  "to_grade": "Outperform",
+  "from_grade": "Outperform",
+  "action": "reit",
+  "pt_action": "Maintains",
+  "target": 329.0,
+  "prior_target": 329.0
+ },
+ {
+  "grade_ts": "2024-02-08T15:32:35+00:00",
+  "firm": "Goldman Sachs",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 350.0,
+  "prior_target": 313.0
+ },
+ {
+  "grade_ts": "2024-02-07T16:48:39+00:00",
+  "firm": "RBC Capital",
+  "to_grade": "Outperform",
+  "from_grade": "Outperform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 329.0,
+  "prior_target": 303.0
+ },
+ {
+  "grade_ts": "2024-02-07T13:27:16+00:00",
+  "firm": "Goldman Sachs",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 350.0,
+  "prior_target": 313.0
+ },
+ {
+  "grade_ts": "2024-02-07T09:44:06+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 278.0,
+  "prior_target": 281.0
+ },
+ {
+  "grade_ts": "2024-02-01T17:27:43+00:00",
+  "firm": "Oppenheimer",
+  "to_grade": "Outperform",
+  "from_grade": "Outperform",
+  "action": "reit",
+  "pt_action": "Maintains",
+  "target": 350.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2024-01-29T16:42:51+00:00",
+  "firm": "UBS",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 314.0,
+  "prior_target": 315.0
+ },
+ {
+  "grade_ts": "2023-12-21T11:27:07+00:00",
+  "firm": "Daiwa Capital",
+  "to_grade": "Buy",
+  "from_grade": "Neutral",
+  "action": "up",
+  "pt_action": "Announces",
+  "target": 320.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2023-12-19T10:10:32+00:00",
+  "firm": "BMO Capital",
+  "to_grade": "Outperform",
+  "from_grade": "Market Perform",
+  "action": "up",
+  "pt_action": "Raises",
+  "target": 326.0,
+  "prior_target": 286.0
+ },
+ {
+  "grade_ts": "2023-12-12T10:49:58+00:00",
+  "firm": "RBC Capital",
+  "to_grade": "Outperform",
+  "from_grade": "Sector Perform",
+  "action": "up",
+  "pt_action": "Raises",
+  "target": 300.0,
+  "prior_target": 256.0
+ },
+ {
+  "grade_ts": "2023-11-29T17:58:39+00:00",
+  "firm": "Truist Securities",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "reit",
+  "pt_action": "Maintains",
+  "target": 320.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2023-11-09T10:04:12+00:00",
+  "firm": "Deutsche Bank",
+  "to_grade": "Hold",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 240.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2023-11-02T18:47:09+00:00",
+  "firm": "UBS",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 268.0,
+  "prior_target": 272.0
+ },
+ {
+  "grade_ts": "2023-11-02T17:26:23+00:00",
+  "firm": "RBC Capital",
+  "to_grade": "Sector Perform",
+  "from_grade": "Sector Perform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 256.0,
+  "prior_target": 253.0
+ },
+ {
+  "grade_ts": "2023-11-02T11:26:18+00:00",
+  "firm": "Truist Securities",
+  "to_grade": "Buy",
+  "from_grade": "Hold",
+  "action": "up",
+  "pt_action": "Announces",
+  "target": 320.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2023-11-01T16:08:54+00:00",
+  "firm": "RBC Capital",
+  "to_grade": "Sector Perform",
+  "from_grade": "Sector Perform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 256.0,
+  "prior_target": 253.0
+ },
+ {
+  "grade_ts": "2023-11-01T12:00:55+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 291.0,
+  "prior_target": 300.0
+ },
+ {
+  "grade_ts": "2023-10-25T13:10:42+00:00",
+  "firm": "Oppenheimer",
+  "to_grade": "Outperform",
+  "from_grade": "Outperform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 310.0,
+  "prior_target": 300.0
+ },
+ {
+  "grade_ts": "2023-10-20T19:18:38+00:00",
+  "firm": "Oppenheimer",
+  "to_grade": "Outperform",
+  "from_grade": "Outperform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 300.0,
+  "prior_target": 290.0
+ },
+ {
+  "grade_ts": "2023-10-17T18:52:38+00:00",
+  "firm": "Argus Research",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 310.0,
+  "prior_target": 280.0
+ },
+ {
+  "grade_ts": "2023-10-12T19:19:33+00:00",
+  "firm": "Jefferies",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "reit",
+  "pt_action": "Maintains",
+  "target": 310.0,
+  "prior_target": 310.0
+ },
+ {
+  "grade_ts": "2023-10-11T18:29:26+00:00",
+  "firm": "Leerink Partners",
+  "to_grade": "Outperform",
+  "from_grade": "Market Perform",
+  "action": "up",
+  "pt_action": "Raises",
+  "target": 318.0,
+  "prior_target": 267.0
+ },
+ {
+  "grade_ts": "2023-10-09T15:33:29+00:00",
+  "firm": "Oppenheimer",
+  "to_grade": "Outperform",
+  "from_grade": "Outperform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 290.0,
+  "prior_target": 280.0
+ },
+ {
+  "grade_ts": "2023-09-18T17:45:55+00:00",
+  "firm": "Argus Research",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 280.0,
+  "prior_target": 260.0
+ },
+ {
+  "grade_ts": "2023-09-06T09:08:12+00:00",
+  "firm": "HSBC",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 320.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2023-09-05T14:19:36+00:00",
+  "firm": "Truist Securities",
+  "to_grade": "Hold",
+  "from_grade": "Hold",
+  "action": "reit",
+  "pt_action": "Maintains",
+  "target": 260.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2023-08-14T12:36:59+00:00",
+  "firm": "Jefferies",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 310.0,
+  "prior_target": 275.0
+ },
+ {
+  "grade_ts": "2023-08-14T12:04:07+00:00",
+  "firm": "Mizuho",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 223.0,
+  "prior_target": 214.0
+ },
+ {
+  "grade_ts": "2023-08-04T14:17:20+00:00",
+  "firm": "RBC Capital",
+  "to_grade": "Sector Perform",
+  "from_grade": "Sector Perform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 253.0,
+  "prior_target": 250.0
+ },
+ {
+  "grade_ts": "2023-07-25T12:28:44+00:00",
+  "firm": "Oppenheimer",
+  "to_grade": "Outperform",
+  "from_grade": "Outperform",
+  "action": "reit",
+  "pt_action": "Maintains",
+  "target": 280.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2023-07-12T11:15:56+00:00",
+  "firm": "Credit Suisse",
+  "to_grade": "Outperform",
+  "from_grade": "Outperform",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 200.0,
+  "prior_target": 220.0
+ },
+ {
+  "grade_ts": "2023-07-11T10:22:51+00:00",
+  "firm": "Barclays",
+  "to_grade": "Underweight",
+  "from_grade": "Underweight",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 210.0,
+  "prior_target": 225.0
+ },
+ {
+  "grade_ts": "2023-06-26T15:42:17+00:00",
+  "firm": "Argus Research",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 260.0,
+  "prior_target": 270.0
+ },
+ {
+  "grade_ts": "2023-05-18T12:04:58+00:00",
+  "firm": "Oppenheimer",
+  "to_grade": "Outperform",
+  "from_grade": "Outperform",
+  "action": "reit",
+  "pt_action": "Maintains",
+  "target": 280.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2023-05-09T14:07:59+00:00",
+  "firm": "RBC Capital",
+  "to_grade": "Sector Perform",
+  "from_grade": null,
+  "action": "reit",
+  "pt_action": "Maintains",
+  "target": 254.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2023-05-01T09:48:21+00:00",
+  "firm": "Barclays",
+  "to_grade": "Underweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 225.0,
+  "prior_target": 227.0
+ },
+ {
+  "grade_ts": "2023-04-28T16:14:17+00:00",
+  "firm": "Piper Sandler",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 288.0,
+  "prior_target": 293.0
+ },
+ {
+  "grade_ts": "2023-04-24T13:18:33+00:00",
+  "firm": "Oppenheimer",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 290.0,
+  "prior_target": 292.0
+ },
+ {
+  "grade_ts": "2023-04-14T09:51:14+00:00",
+  "firm": "Barclays",
+  "to_grade": "Underweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 227.0,
+  "prior_target": 230.0
+ },
+ {
+  "grade_ts": "2023-03-13T09:53:29+00:00",
+  "firm": "Wells Fargo",
+  "to_grade": "Overweight",
+  "from_grade": "Equal-Weight",
+  "action": "up",
+  "pt_action": "Lowers",
+  "target": 265.0,
+  "prior_target": 275.0
+ },
+ {
+  "grade_ts": "2023-02-13T12:16:52+00:00",
+  "firm": "Truist Securities",
+  "to_grade": "Hold",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 260.0,
+  "prior_target": 280.0
+ },
+ {
+  "grade_ts": "2023-02-02T09:38:47+00:00",
+  "firm": "SVB Leerink",
+  "to_grade": "Market Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 267.0,
+  "prior_target": 282.0
+ },
+ {
+  "grade_ts": "2023-02-01T14:07:08+00:00",
+  "firm": "Wells Fargo",
+  "to_grade": "Equal-Weight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 275.0,
+  "prior_target": 285.0
+ },
+ {
+  "grade_ts": "2023-02-01T14:04:23+00:00",
+  "firm": "RBC Capital",
+  "to_grade": "Sector Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 258.0,
+  "prior_target": 268.0
+ },
+ {
+  "grade_ts": "2023-02-01T13:49:02+00:00",
+  "firm": "Oppenheimer",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 294.0,
+  "prior_target": 312.0
+ },
+ {
+  "grade_ts": "2023-02-01T13:46:24+00:00",
+  "firm": "Cowen & Co.",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 289.0,
+  "prior_target": 307.0
+ },
+ {
+  "grade_ts": "2023-02-01T13:26:45+00:00",
+  "firm": "Credit Suisse",
+  "to_grade": "Underperform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 220.0,
+  "prior_target": 240.0
+ },
+ {
+  "grade_ts": "2023-02-01T12:49:12+00:00",
+  "firm": "BMO Capital",
+  "to_grade": "Market Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 253.0,
+  "prior_target": 276.0
+ },
+ {
+  "grade_ts": "2023-02-01T12:37:09+00:00",
+  "firm": "Barclays",
+  "to_grade": "Underweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 230.0,
+  "prior_target": 240.0
+ },
+ {
+  "grade_ts": "2023-01-19T11:30:19+00:00",
+  "firm": "Piper Sandler",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 293.0,
+  "prior_target": 299.0
+ },
+ {
+  "grade_ts": "2023-01-18T12:46:23+00:00",
+  "firm": "Barclays",
+  "to_grade": "Underweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 240.0,
+  "prior_target": 234.0
+ },
+ {
+  "grade_ts": "2023-01-03T14:09:36+00:00",
+  "firm": "Wells Fargo",
+  "to_grade": "Equal-Weight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 285.0,
+  "prior_target": 250.0
+ },
+ {
+  "grade_ts": "2022-12-22T09:30:21+00:00",
+  "firm": "SVB Leerink",
+  "to_grade": "Market Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 282.0,
+  "prior_target": 256.0
+ },
+ {
+  "grade_ts": "2022-12-13T11:21:17+00:00",
+  "firm": "Piper Sandler",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 299.0,
+  "prior_target": 297.0
+ },
+ {
+  "grade_ts": "2022-12-06T13:57:05+00:00",
+  "firm": "Oppenheimer",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 310.0,
+  "prior_target": 300.0
+ },
+ {
+  "grade_ts": "2022-11-18T09:54:35+00:00",
+  "firm": "Credit Suisse",
+  "to_grade": "Underperform",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 240.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2022-11-04T13:33:04+00:00",
+  "firm": "RBC Capital",
+  "to_grade": "Sector Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 240.0,
+  "prior_target": 235.0
+ },
+ {
+  "grade_ts": "2022-11-04T12:25:06+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 282.0,
+  "prior_target": 279.0
+ },
+ {
+  "grade_ts": "2022-11-04T10:42:58+00:00",
+  "firm": "Piper Sandler",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 278.0,
+  "prior_target": 265.0
+ },
+ {
+  "grade_ts": "2022-10-31T10:38:17+00:00",
+  "firm": "Barclays",
+  "to_grade": "Underweight",
+  "from_grade": "Equal-Weight",
+  "action": "down",
+  "pt_action": "Announces",
+  "target": 234.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2022-10-12T10:43:00+00:00",
+  "firm": "Barclays",
+  "to_grade": "Equal-Weight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 234.0,
+  "prior_target": 236.0
+ },
+ {
+  "grade_ts": "2022-10-11T11:26:58+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": "Equal-Weight",
+  "action": "up",
+  "pt_action": "Raises",
+  "target": 279.0,
+  "prior_target": 257.0
+ },
+ {
+  "grade_ts": "2022-08-09T08:45:19+00:00",
+  "firm": "Atlantic Equities",
+  "to_grade": "Underweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 182.0,
+  "prior_target": 190.0
+ },
+ {
+  "grade_ts": "2022-08-05T12:01:47+00:00",
+  "firm": "RBC Capital",
+  "to_grade": "Sector Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 236.0,
+  "prior_target": 224.0
+ },
+ {
+  "grade_ts": "2022-08-05T10:50:01+00:00",
+  "firm": "Piper Sandler",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 265.0,
+  "prior_target": 260.0
+ },
+ {
+  "grade_ts": "2022-07-15T13:21:53+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Equal-Weight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 253.0,
+  "prior_target": 239.0
+ },
+ {
+  "grade_ts": "2022-06-01T14:50:09+00:00",
+  "firm": "Oppenheimer",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 290.0,
+  "prior_target": 285.0
+ },
+ {
+  "grade_ts": "2022-05-23T08:46:07+00:00",
+  "firm": "SVB Leerink",
+  "to_grade": "Market Perform",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 256.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2022-05-10T12:32:22+00:00",
+  "firm": "Mizuho",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 208.0,
+  "prior_target": 202.0
+ },
+ {
+  "grade_ts": "2022-04-28T12:40:03+00:00",
+  "firm": "RBC Capital",
+  "to_grade": "Sector Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 223.0,
+  "prior_target": 218.0
+ },
+ {
+  "grade_ts": "2022-04-28T11:39:51+00:00",
+  "firm": "BMO Capital",
+  "to_grade": "Market Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 243.0,
+  "prior_target": 263.0
+ },
+ {
+  "grade_ts": "2022-04-28T11:35:19+00:00",
+  "firm": "Piper Sandler",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 260.0,
+  "prior_target": 255.0
+ },
+ {
+  "grade_ts": "2022-04-12T12:54:12+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Equal-Weight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 237.0,
+  "prior_target": 238.0
+ },
+ {
+  "grade_ts": "2022-04-12T11:41:55+00:00",
+  "firm": "Barclays",
+  "to_grade": "Equal-Weight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 236.0,
+  "prior_target": 233.0
+ },
+ {
+  "grade_ts": "2022-02-09T14:42:19+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Equal-Weight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 238.0,
+  "prior_target": 235.0
+ },
+ {
+  "grade_ts": "2022-02-09T12:46:50+00:00",
+  "firm": "Wells Fargo",
+  "to_grade": "Equal-Weight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 250.0,
+  "prior_target": 210.0
+ },
+ {
+  "grade_ts": "2022-02-09T12:07:06+00:00",
+  "firm": "Barclays",
+  "to_grade": "Equal-Weight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 233.0,
+  "prior_target": 228.0
+ },
+ {
+  "grade_ts": "2022-02-09T12:04:07+00:00",
+  "firm": "Oppenheimer",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 285.0,
+  "prior_target": 272.0
+ },
+ {
+  "grade_ts": "2022-01-05T12:18:38+00:00",
+  "firm": "B of A Securities",
+  "to_grade": "Neutral",
+  "from_grade": "Buy",
+  "action": "down",
+  "pt_action": "Lowers",
+  "target": 255.0,
+  "prior_target": 285.0
+ },
+ {
+  "grade_ts": "2021-12-21T12:03:37+00:00",
+  "firm": "RBC Capital",
+  "to_grade": "Sector Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 218.0,
+  "prior_target": 216.0
+ },
+ {
+  "grade_ts": "2021-12-09T13:18:37+00:00",
+  "firm": "Wells Fargo",
+  "to_grade": "Equal-Weight",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 210.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2021-12-06T12:07:09+00:00",
+  "firm": "Goldman Sachs",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 258.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2021-11-22T12:12:31+00:00",
+  "firm": "Mizuho",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 194.0,
+  "prior_target": 222.0
+ },
+ {
+  "grade_ts": "2021-11-19T10:31:14+00:00",
+  "firm": "BMO Capital",
+  "to_grade": "Market Perform",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 228.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2021-11-03T12:32:35+00:00",
+  "firm": "RBC Capital",
+  "to_grade": "Sector Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 216.0,
+  "prior_target": 217.0
+ },
+ {
+  "grade_ts": "2021-11-03T12:01:39+00:00",
+  "firm": "Barclays",
+  "to_grade": "Equal-Weight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 228.0,
+  "prior_target": 230.0
+ },
+ {
+  "grade_ts": "2021-11-03T11:06:59+00:00",
+  "firm": "SVB Leerink",
+  "to_grade": "Market Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 216.0,
+  "prior_target": 234.0
+ },
+ {
+  "grade_ts": "2021-10-12T12:04:08+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Equal-Weight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 235.0,
+  "prior_target": 251.0
+ },
+ {
+  "grade_ts": "2021-09-23T10:21:57+00:00",
+  "firm": "Daiwa Capital",
+  "to_grade": "Neutral",
+  "from_grade": "Outperform",
+  "action": "down",
+  "pt_action": "Announces",
+  "target": 220.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2021-09-07T10:07:14+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Overweight",
+  "action": "down",
+  "pt_action": "Lowers",
+  "target": 251.0,
+  "prior_target": 280.0
+ },
+ {
+  "grade_ts": "2021-08-04T11:35:04+00:00",
+  "firm": "SVB Leerink",
+  "to_grade": "Market Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 234.0,
+  "prior_target": 238.0
+ },
+ {
+  "grade_ts": "2021-07-16T12:26:31+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 280.0,
+  "prior_target": 278.0
+ },
+ {
+  "grade_ts": "2021-06-07T14:23:55+00:00",
+  "firm": "SVB Leerink",
+  "to_grade": "Market Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 238.0,
+  "prior_target": 230.0
+ },
+ {
+  "grade_ts": "2021-06-07T12:04:28+00:00",
+  "firm": "Oppenheimer",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 277.0,
+  "prior_target": 272.0
+ },
+ {
+  "grade_ts": "2021-05-03T13:07:30+00:00",
+  "firm": "Oppenheimer",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 265.0,
+  "prior_target": 275.0
+ },
+ {
+  "grade_ts": "2021-04-28T15:57:38+00:00",
+  "firm": "Atlantic Equities",
+  "to_grade": "Underweight",
+  "from_grade": "Neutral",
+  "action": "down",
+  "pt_action": "Announces",
+  "target": 200.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2021-04-28T13:50:24+00:00",
+  "firm": "SVB Leerink",
+  "to_grade": "Market Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 230.0,
+  "prior_target": 267.0
+ },
+ {
+  "grade_ts": "2021-04-28T13:15:10+00:00",
+  "firm": "Credit Suisse",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 259.0,
+  "prior_target": 265.0
+ },
+ {
+  "grade_ts": "2021-04-28T12:45:49+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 278.0,
+  "prior_target": 281.0
+ },
+ {
+  "grade_ts": "2021-04-28T12:16:28+00:00",
+  "firm": "RBC Capital",
+  "to_grade": "Sector Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 217.0,
+  "prior_target": 220.0
+ },
+ {
+  "grade_ts": "2021-04-19T13:13:22+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 281.0,
+  "prior_target": 279.0
+ },
+ {
+  "grade_ts": "2021-04-05T12:54:10+00:00",
+  "firm": "Oppenheimer",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 275.0,
+  "prior_target": 266.0
+ },
+ {
+  "grade_ts": "2021-03-05T14:33:50+00:00",
+  "firm": "Barclays",
+  "to_grade": "Equal-Weight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 230.0,
+  "prior_target": 242.0
+ },
+ {
+  "grade_ts": "2021-03-05T13:16:31+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 279.0,
+  "prior_target": 277.0
+ },
+ {
+  "grade_ts": "2021-03-05T11:39:04+00:00",
+  "firm": "SVB Leerink",
+  "to_grade": "Market Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 260.0,
+  "prior_target": 252.0
+ },
+ {
+  "grade_ts": "2021-03-01T16:01:07+00:00",
+  "firm": "SVB Leerink",
+  "to_grade": "Market Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 252.0,
+  "prior_target": 245.0
+ },
+ {
+  "grade_ts": "2021-02-03T18:09:06+00:00",
+  "firm": "Cantor Fitzgerald",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 295.0,
+  "prior_target": 280.0
+ },
+ {
+  "grade_ts": "2021-02-03T14:36:42+00:00",
+  "firm": "Credit Suisse",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 265.0,
+  "prior_target": 280.0
+ },
+ {
+  "grade_ts": "2021-02-03T13:55:01+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 277.0,
+  "prior_target": 285.0
+ },
+ {
+  "grade_ts": "2021-02-03T12:11:53+00:00",
+  "firm": "Piper Sandler",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 260.0,
+  "prior_target": 280.0
+ },
+ {
+  "grade_ts": "2021-02-03T11:59:18+00:00",
+  "firm": "SVB Leerink",
+  "to_grade": "Market Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 245.0,
+  "prior_target": 253.0
+ },
+ {
+  "grade_ts": "2021-01-19T14:00:52+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 285.0,
+  "prior_target": 276.0
+ },
+ {
+  "grade_ts": "2020-12-16T17:08:50+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 276.0,
+  "prior_target": 275.0
+ },
+ {
+  "grade_ts": "2020-12-09T11:36:49+00:00",
+  "firm": "SVB Leerink",
+  "to_grade": "Market Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 253.0,
+  "prior_target": 243.0
+ },
+ {
+  "grade_ts": "2020-11-02T13:16:20+00:00",
+  "firm": "Mizuho",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 215.0,
+  "prior_target": 260.0
+ },
+ {
+  "grade_ts": "2020-10-29T14:57:30+00:00",
+  "firm": "BMO Capital",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 304.0,
+  "prior_target": 308.0
+ },
+ {
+  "grade_ts": "2020-10-29T14:26:32+00:00",
+  "firm": "Cantor Fitzgerald",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "reit",
+  "pt_action": "Lowers",
+  "target": 278.0,
+  "prior_target": 279.0
+ },
+ {
+  "grade_ts": "2020-10-29T11:34:25+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 275.0,
+  "prior_target": 273.0
+ },
+ {
+  "grade_ts": "2020-10-29T11:25:26+00:00",
+  "firm": "B of A Securities",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 265.0,
+  "prior_target": 275.0
+ },
+ {
+  "grade_ts": "2020-10-29T10:50:50+00:00",
+  "firm": "SVB Leerink",
+  "to_grade": "Market Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 243.0,
+  "prior_target": 261.0
+ },
+ {
+  "grade_ts": "2020-10-28T12:37:38+00:00",
+  "firm": "UBS",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 232.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2020-10-27T12:16:27+00:00",
+  "firm": "Credit Suisse",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 284.0,
+  "prior_target": 286.0
+ },
+ {
+  "grade_ts": "2020-10-26T09:48:47+00:00",
+  "firm": "Raymond James",
+  "to_grade": "Outperform",
+  "from_grade": "Market Perform",
+  "action": "up",
+  "pt_action": "Announces",
+  "target": 255.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2020-10-13T12:17:28+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 273.0,
+  "prior_target": 281.0
+ },
+ {
+  "grade_ts": "2020-10-12T13:26:25+00:00",
+  "firm": "Truist Securities",
+  "to_grade": "Hold",
+  "from_grade": "Buy",
+  "action": "down",
+  "pt_action": "Lowers",
+  "target": 251.0,
+  "prior_target": 268.0
+ },
+ {
+  "grade_ts": "2020-10-09T10:44:16+00:00",
+  "firm": "Bernstein",
+  "to_grade": "Market Perform",
+  "from_grade": "Outperform",
+  "action": "down",
+  "pt_action": null,
+  "target": 0.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2020-10-09T09:40:26+00:00",
+  "firm": "Truist Securities",
+  "to_grade": "Hold",
+  "from_grade": "Buy",
+  "action": "down",
+  "pt_action": "Lowers",
+  "target": 251.0,
+  "prior_target": 268.0
+ },
+ {
+  "grade_ts": "2020-10-06T12:24:44+00:00",
+  "firm": "Oppenheimer",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 280.0,
+  "prior_target": 270.0
+ },
+ {
+  "grade_ts": "2020-07-30T14:27:21+00:00",
+  "firm": "SunTrust Robinson Humphrey",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 268.0,
+  "prior_target": 254.0
+ },
+ {
+  "grade_ts": "2020-07-29T17:25:47+00:00",
+  "firm": "JP Morgan",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 232.0,
+  "prior_target": 225.0
+ },
+ {
+  "grade_ts": "2020-07-29T16:11:38+00:00",
+  "firm": "Piper Sandler",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 270.0,
+  "prior_target": 255.0
+ },
+ {
+  "grade_ts": "2020-07-29T13:12:33+00:00",
+  "firm": "Jefferies",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 300.0,
+  "prior_target": 285.0
+ },
+ {
+  "grade_ts": "2020-07-29T12:46:01+00:00",
+  "firm": "Cantor Fitzgerald",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 279.0,
+  "prior_target": 263.0
+ },
+ {
+  "grade_ts": "2020-07-29T12:10:55+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 281.0,
+  "prior_target": 285.0
+ },
+ {
+  "grade_ts": "2020-07-29T11:19:16+00:00",
+  "firm": "Barclays",
+  "to_grade": "Equal-Weight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 250.0,
+  "prior_target": 245.0
+ },
+ {
+  "grade_ts": "2020-07-29T10:57:26+00:00",
+  "firm": "SVB Leerink",
+  "to_grade": "Market Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 261.0,
+  "prior_target": 253.0
+ },
+ {
+  "grade_ts": "2020-07-20T11:28:17+00:00",
+  "firm": "Credit Suisse",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 290.0,
+  "prior_target": 252.0
+ },
+ {
+  "grade_ts": "2020-07-15T13:31:07+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 285.0,
+  "prior_target": 280.0
+ },
+ {
+  "grade_ts": "2020-06-18T13:23:26+00:00",
+  "firm": "JP Morgan",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 225.0,
+  "prior_target": 219.0
+ },
+ {
+  "grade_ts": "2020-06-02T10:35:48+00:00",
+  "firm": "SVB Leerink",
+  "to_grade": "Market Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 253.0,
+  "prior_target": 249.0
+ },
+ {
+  "grade_ts": "2020-05-04T10:47:28+00:00",
+  "firm": "Cantor Fitzgerald",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "reit",
+  "pt_action": "Raises",
+  "target": 263.0,
+  "prior_target": 255.0
+ },
+ {
+  "grade_ts": "2020-05-01T16:14:13+00:00",
+  "firm": "CFRA",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 259.0,
+  "prior_target": 223.0
+ },
+ {
+  "grade_ts": "2020-05-01T13:05:32+00:00",
+  "firm": "Wells Fargo",
+  "to_grade": "Equal-Weight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 237.0,
+  "prior_target": 220.0
+ },
+ {
+  "grade_ts": "2020-05-01T12:44:27+00:00",
+  "firm": "Oppenheimer",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 252.0,
+  "prior_target": 250.0
+ },
+ {
+  "grade_ts": "2020-05-01T12:06:52+00:00",
+  "firm": "B of A Securities",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "reit",
+  "pt_action": "Raises",
+  "target": 265.0,
+  "prior_target": 250.0
+ },
+ {
+  "grade_ts": "2020-05-01T11:49:54+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 280.0,
+  "prior_target": 267.0
+ },
+ {
+  "grade_ts": "2020-05-01T10:46:36+00:00",
+  "firm": "SVB Leerink",
+  "to_grade": "Market Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 249.0,
+  "prior_target": 219.0
+ },
+ {
+  "grade_ts": "2020-04-27T12:29:21+00:00",
+  "firm": "Oppenheimer",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 250.0,
+  "prior_target": 240.0
+ },
+ {
+  "grade_ts": "2020-04-15T12:41:41+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 267.0,
+  "prior_target": 277.0
+ },
+ {
+  "grade_ts": "2020-03-30T08:56:08+00:00",
+  "firm": "Raymond James",
+  "to_grade": "Outperform",
+  "from_grade": "Market Perform",
+  "action": "up",
+  "pt_action": "Announces",
+  "target": 255.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2020-03-26T12:36:28+00:00",
+  "firm": "Oppenheimer",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 240.0,
+  "prior_target": 250.0
+ },
+ {
+  "grade_ts": "2020-03-13T16:09:10+00:00",
+  "firm": "CFRA",
+  "to_grade": "Buy",
+  "from_grade": "Hold",
+  "action": "up",
+  "pt_action": null,
+  "target": 0.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2020-03-05T16:14:59+00:00",
+  "firm": "B of A Securities",
+  "to_grade": "Buy",
+  "from_grade": "Neutral",
+  "action": "up",
+  "pt_action": "Raises",
+  "target": 250.0,
+  "prior_target": 245.0
+ },
+ {
+  "grade_ts": "2020-02-03T12:31:05+00:00",
+  "firm": "SunTrust Robinson Humphrey",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 265.0,
+  "prior_target": 254.0
+ },
+ {
+  "grade_ts": "2020-01-31T17:49:09+00:00",
+  "firm": "CFRA",
+  "to_grade": "Hold",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 223.0,
+  "prior_target": 215.0
+ },
+ {
+  "grade_ts": "2020-01-31T11:11:31+00:00",
+  "firm": "Baird",
+  "to_grade": "Underperform",
+  "from_grade": "Neutral",
+  "action": "down",
+  "pt_action": "Raises",
+  "target": 185.0,
+  "prior_target": 173.0
+ },
+ {
+  "grade_ts": "2020-01-23T12:16:00+00:00",
+  "firm": "Citigroup",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 275.0,
+  "prior_target": 245.0
+ },
+ {
+  "grade_ts": "2020-01-22T13:48:56+00:00",
+  "firm": "UBS",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 238.0,
+  "prior_target": 194.0
+ },
+ {
+  "grade_ts": "2020-01-21T15:32:04+00:00",
+  "firm": "Evercore ISI Group",
+  "to_grade": "Outperform",
+  "from_grade": "In-Line",
+  "action": "up",
+  "pt_action": null,
+  "target": 0.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2020-01-17T13:16:47+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 277.0,
+  "prior_target": 280.0
+ },
+ {
+  "grade_ts": "2020-01-09T16:55:32+00:00",
+  "firm": "BMO Capital",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 275.0,
+  "prior_target": 240.0
+ },
+ {
+  "grade_ts": "2019-12-24T12:22:06+00:00",
+  "firm": "Raymond James",
+  "to_grade": "Market Perform",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": null,
+  "target": 0.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2019-12-20T14:25:04+00:00",
+  "firm": "Cowen & Co.",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 277.0,
+  "prior_target": 253.0
+ },
+ {
+  "grade_ts": "2019-12-16T11:43:14+00:00",
+  "firm": "Goldman Sachs",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 270.0,
+  "prior_target": 263.0
+ },
+ {
+  "grade_ts": "2019-12-09T13:48:26+00:00",
+  "firm": "Argus Research",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 265.0,
+  "prior_target": 240.0
+ },
+ {
+  "grade_ts": "2019-11-12T11:04:54+00:00",
+  "firm": "SunTrust Robinson Humphrey",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 256.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2019-11-05T12:16:10+00:00",
+  "firm": "Cantor Fitzgerald",
+  "to_grade": "Overweight",
+  "from_grade": "Neutral",
+  "action": "up",
+  "pt_action": "Raises",
+  "target": 255.0,
+  "prior_target": 230.0
+ },
+ {
+  "grade_ts": "2019-09-05T11:17:10+00:00",
+  "firm": "Cantor Fitzgerald",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "reit",
+  "pt_action": "Raises",
+  "target": 230.0,
+  "prior_target": 221.0
+ },
+ {
+  "grade_ts": "2019-08-29T11:44:34+00:00",
+  "firm": "JP Morgan",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 198.0,
+  "prior_target": 191.0
+ },
+ {
+  "grade_ts": "2019-08-27T11:18:51+00:00",
+  "firm": "BMO Capital",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 240.0,
+  "prior_target": 230.0
+ },
+ {
+  "grade_ts": "2019-08-27T10:46:45+00:00",
+  "firm": "RBC Capital",
+  "to_grade": "Sector Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 206.0,
+  "prior_target": 192.0
+ },
+ {
+  "grade_ts": "2019-08-19T10:43:41+00:00",
+  "firm": "Mizuho",
+  "to_grade": "Neutral",
+  "from_grade": "Buy",
+  "action": "down",
+  "pt_action": "Raises",
+  "target": 212.0,
+  "prior_target": 208.0
+ },
+ {
+  "grade_ts": "2019-08-16T11:58:38+00:00",
+  "firm": "Credit Suisse",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "reit",
+  "pt_action": "Raises",
+  "target": 225.0,
+  "prior_target": 202.0
+ },
+ {
+  "grade_ts": "2019-08-13T13:15:14+00:00",
+  "firm": "Oppenheimer",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 230.0,
+  "prior_target": 210.0
+ },
+ {
+  "grade_ts": "2019-08-12T12:47:45+00:00",
+  "firm": "Wells Fargo",
+  "to_grade": "Market Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 202.0,
+  "prior_target": 197.0
+ },
+ {
+  "grade_ts": "2019-07-15T13:31:59+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 207.0,
+  "prior_target": 211.0
+ },
+ {
+  "grade_ts": "2019-05-23T10:57:31+00:00",
+  "firm": "Citigroup",
+  "to_grade": "Buy",
+  "from_grade": "Neutral",
+  "action": "up",
+  "pt_action": "Lowers",
+  "target": 205.0,
+  "prior_target": 211.0
+ },
+ {
+  "grade_ts": "2019-05-21T11:09:52+00:00",
+  "firm": "Credit Suisse",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 208.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2019-03-15T11:35:00+00:00",
+  "firm": "BMO Capital",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 228.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2019-01-28T14:44:20+00:00",
+  "firm": "Evercore ISI Group",
+  "to_grade": "In-Line",
+  "from_grade": "Outperform",
+  "action": "down",
+  "pt_action": null,
+  "target": 0.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2019-01-04T14:59:20+00:00",
+  "firm": "Citigroup",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 210.0,
+  "prior_target": 204.0
+ },
+ {
+  "grade_ts": "2018-12-19T13:15:07+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": "Overweight",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 212.0,
+  "prior_target": 213.0
+ },
+ {
+  "grade_ts": "2018-11-01T13:49:53+00:00",
+  "firm": "Citigroup",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 204.0,
+  "prior_target": 200.0
+ },
+ {
+  "grade_ts": "2018-10-31T15:41:02+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": "Overweight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 213.0,
+  "prior_target": 212.0
+ },
+ {
+  "grade_ts": "2018-10-11T12:59:09+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": "Overweight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 212.0,
+  "prior_target": 210.0
+ },
+ {
+  "grade_ts": "2018-10-01T12:19:10+00:00",
+  "firm": "Cantor Fitzgerald",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 223.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2018-07-30T13:47:31+00:00",
+  "firm": "Baird",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 179.0,
+  "prior_target": 165.0
+ },
+ {
+  "grade_ts": "2018-07-30T11:26:01+00:00",
+  "firm": "Citigroup",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 200.0,
+  "prior_target": 188.0
+ },
+ {
+  "grade_ts": "2018-07-27T15:25:20+00:00",
+  "firm": "Jefferies",
+  "to_grade": "Buy",
+  "from_grade": "Buy",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 220.0,
+  "prior_target": 200.0
+ },
+ {
+  "grade_ts": "2018-07-27T13:51:30+00:00",
+  "firm": "Piper Sandler",
+  "to_grade": "Overweight",
+  "from_grade": "Overweight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 210.0,
+  "prior_target": 190.0
+ },
+ {
+  "grade_ts": "2018-07-27T11:35:09+00:00",
+  "firm": "JP Morgan",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 192.0,
+  "prior_target": 191.0
+ },
+ {
+  "grade_ts": "2018-07-13T11:33:46+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": "Overweight",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 210.0,
+  "prior_target": 200.0
+ },
+ {
+  "grade_ts": "2018-04-25T13:02:36+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": "Overweight",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 200.0,
+  "prior_target": 205.0
+ },
+ {
+  "grade_ts": "2018-04-05T17:44:50+00:00",
+  "firm": "Barclays",
+  "to_grade": "Equal-Weight",
+  "from_grade": "Equal-Weight",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 180.0,
+  "prior_target": 190.0
+ },
+ {
+  "grade_ts": "2018-02-05T13:02:05+00:00",
+  "firm": "Atlantic Equities",
+  "to_grade": "Neutral",
+  "from_grade": "Overweight",
+  "action": "down",
+  "pt_action": null,
+  "target": 0.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2018-02-02T15:56:25+00:00",
+  "firm": "Credit Suisse",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 194.0,
+  "prior_target": 191.0
+ },
+ {
+  "grade_ts": "2018-02-02T14:35:12+00:00",
+  "firm": "BMO Capital",
+  "to_grade": "Market Perform",
+  "from_grade": "Market Perform",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 202.0,
+  "prior_target": 192.0
+ },
+ {
+  "grade_ts": "2018-02-02T14:07:46+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": "Overweight",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 196.0,
+  "prior_target": 204.0
+ },
+ {
+  "grade_ts": "2018-02-02T13:56:22+00:00",
+  "firm": "Piper Sandler",
+  "to_grade": "Overweight",
+  "from_grade": "Overweight",
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 190.0,
+  "prior_target": 194.0
+ },
+ {
+  "grade_ts": "2018-01-24T14:44:31+00:00",
+  "firm": "JP Morgan",
+  "to_grade": "Neutral",
+  "from_grade": "Neutral",
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 189.0,
+  "prior_target": 184.0
+ },
+ {
+  "grade_ts": "2018-01-23T12:55:52+00:00",
+  "firm": "Argus Research",
+  "to_grade": "Buy",
+  "from_grade": "Hold",
+  "action": "up",
+  "pt_action": "Announces",
+  "target": 220.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2017-11-01T11:28:14+00:00",
+  "firm": "Argus Research",
+  "to_grade": "Hold",
+  "from_grade": "Buy",
+  "action": "down",
+  "pt_action": null,
+  "target": 0.0,
+  "prior_target": 195.0
+ },
+ {
+  "grade_ts": "2017-10-26T14:21:45+00:00",
+  "firm": "BMO Capital",
+  "to_grade": "Market Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 192.0,
+  "prior_target": 198.0
+ },
+ {
+  "grade_ts": "2017-10-26T11:32:02+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 193.0,
+  "prior_target": 196.0
+ },
+ {
+  "grade_ts": "2017-10-13T16:46:09+00:00",
+  "firm": "Barclays",
+  "to_grade": "Equal-Weight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 190.0,
+  "prior_target": 180.0
+ },
+ {
+  "grade_ts": "2017-10-06T13:22:58+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 196.0,
+  "prior_target": 189.0
+ },
+ {
+  "grade_ts": "2017-09-29T14:17:57+00:00",
+  "firm": "Credit Suisse",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 186.0,
+  "prior_target": 177.0
+ },
+ {
+  "grade_ts": "2017-09-15T11:18:07+00:00",
+  "firm": "RBC Capital",
+  "to_grade": "Sector Perform",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 192.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2017-07-27T16:32:30+00:00",
+  "firm": "Argus Research",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 195.0,
+  "prior_target": 180.0
+ },
+ {
+  "grade_ts": "2017-07-26T14:27:32+00:00",
+  "firm": "UBS",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 185.0,
+  "prior_target": 175.0
+ },
+ {
+  "grade_ts": "2017-07-26T11:07:33+00:00",
+  "firm": "BMO Capital",
+  "to_grade": "Market Perform",
+  "from_grade": "Outperform",
+  "action": "down",
+  "pt_action": null,
+  "target": 0.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2017-07-10T07:56:34+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 189.0,
+  "prior_target": 184.0
+ },
+ {
+  "grade_ts": "2017-06-23T11:24:17+00:00",
+  "firm": "Deutsche Bank",
+  "to_grade": "Hold",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 172.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2017-04-05T10:41:18+00:00",
+  "firm": "Jefferies",
+  "to_grade": "Hold",
+  "from_grade": "Buy",
+  "action": "down",
+  "pt_action": null,
+  "target": 0.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2017-03-09T11:18:29+00:00",
+  "firm": "UBS",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 185.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2017-02-01T13:33:28+00:00",
+  "firm": "B of A Securities",
+  "to_grade": "Buy",
+  "from_grade": "Neutral",
+  "action": "up",
+  "pt_action": null,
+  "target": 0.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2016-12-13T14:55:39+00:00",
+  "firm": "Oppenheimer",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 166.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2016-11-08T08:49:33+00:00",
+  "firm": "Mizuho",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 164.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2016-09-28T12:53:24+00:00",
+  "firm": "Citigroup",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 172.0,
+  "prior_target": 175.0
+ },
+ {
+  "grade_ts": "2016-08-26T13:49:20+00:00",
+  "firm": "Gabelli & Co.",
+  "to_grade": "Hold",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": null,
+  "target": 0.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2016-07-29T14:43:09+00:00",
+  "firm": "Citigroup",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 175.0,
+  "prior_target": 165.0
+ },
+ {
+  "grade_ts": "2016-07-28T17:07:49+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 199.0,
+  "prior_target": 198.0
+ },
+ {
+  "grade_ts": "2016-07-28T15:15:13+00:00",
+  "firm": "Jefferies",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 198.0,
+  "prior_target": 187.0
+ },
+ {
+  "grade_ts": "2016-06-29T11:41:31+00:00",
+  "firm": "Bernstein",
+  "to_grade": "Market Perform",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": null,
+  "target": 0.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2016-04-05T20:48:51+00:00",
+  "firm": "BMO Capital",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 183.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2016-02-25T11:47:35+00:00",
+  "firm": "Citigroup",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": null,
+  "target": 0.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2016-02-08T12:29:08+00:00",
+  "firm": "Argus Research",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 0.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2016-02-05T09:08:11+00:00",
+  "firm": "Leerink Swann",
+  "to_grade": "Market Perform",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": null,
+  "target": 0.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2016-01-29T11:30:52+00:00",
+  "firm": "Credit Suisse",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 205.0,
+  "prior_target": 148.35
+ },
+ {
+  "grade_ts": "2016-01-20T21:14:54+00:00",
+  "firm": "Credit Suisse",
+  "to_grade": "Outperform",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 205.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2016-01-07T23:29:06+00:00",
+  "firm": "BTIG",
+  "to_grade": "Sell",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 135.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2015-12-18T13:41:03+00:00",
+  "firm": "Atlantic Equities",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 202.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2015-12-15T13:25:53+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": "Equal-Weight",
+  "action": "up",
+  "pt_action": null,
+  "target": 0.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2015-12-14T22:17:16+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": "Equal-Weight",
+  "action": "up",
+  "pt_action": "Raises",
+  "target": 193.0,
+  "prior_target": 160.0
+ },
+ {
+  "grade_ts": "2015-11-05T11:24:52+00:00",
+  "firm": "Piper Sandler",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "up",
+  "pt_action": null,
+  "target": 0.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2015-09-22T10:15:44+00:00",
+  "firm": "Nomura",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 191.0,
+  "prior_target": 190.0
+ },
+ {
+  "grade_ts": "2015-09-08T02:04:10+00:00",
+  "firm": "UBS",
+  "to_grade": "Buy",
+  "from_grade": "Neutral",
+  "action": "up",
+  "pt_action": "Raises",
+  "target": 168.0,
+  "prior_target": 165.0
+ },
+ {
+  "grade_ts": "2015-07-31T19:56:29+00:00",
+  "firm": "Barclays",
+  "to_grade": "Equal-Weight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 185.0,
+  "prior_target": 180.0
+ },
+ {
+  "grade_ts": "2015-07-09T10:24:39+00:00",
+  "firm": "UBS",
+  "to_grade": "Neutral",
+  "from_grade": "Buy",
+  "action": "down",
+  "pt_action": "Lowers",
+  "target": 165.0,
+  "prior_target": 185.0
+ },
+ {
+  "grade_ts": "2015-04-22T13:00:00+00:00",
+  "firm": "Nomura",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 191.0,
+  "prior_target": 194.0
+ },
+ {
+  "grade_ts": "2015-01-06T05:00:00+00:00",
+  "firm": "Barclays",
+  "to_grade": "Equal-Weight",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 180.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2015-01-05T05:00:00+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Equal-weight",
+  "from_grade": "Overweight",
+  "action": "down",
+  "pt_action": null,
+  "target": 0.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2014-10-29T13:00:00+00:00",
+  "firm": "Citigroup",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 185.0,
+  "prior_target": 162.0
+ },
+ {
+  "grade_ts": "2014-10-29T09:47:59+00:00",
+  "firm": "Credit Suisse",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 160.0,
+  "prior_target": 135.0
+ },
+ {
+  "grade_ts": "2014-10-29T09:36:20+00:00",
+  "firm": "Nomura",
+  "to_grade": "Buy",
+  "from_grade": "Neutral",
+  "action": "up",
+  "pt_action": "Raises",
+  "target": 193.0,
+  "prior_target": 144.0
+ },
+ {
+  "grade_ts": "2014-10-28T13:00:00+00:00",
+  "firm": "Nomura",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 144.0,
+  "prior_target": 142.0
+ },
+ {
+  "grade_ts": "2014-07-31T01:31:24+00:00",
+  "firm": "Citigroup",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 159.0,
+  "prior_target": 155.0
+ },
+ {
+  "grade_ts": "2014-07-30T06:23:40+00:00",
+  "firm": "Nomura",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 142.0,
+  "prior_target": 129.0
+ },
+ {
+  "grade_ts": "2014-07-30T05:39:40+00:00",
+  "firm": "Deutsche Bank",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 160.0,
+  "prior_target": 149.0
+ },
+ {
+  "grade_ts": "2014-07-30T05:39:37+00:00",
+  "firm": "Credit Suisse",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 135.0,
+  "prior_target": 125.0
+ },
+ {
+  "grade_ts": "2014-07-19T00:51:43+00:00",
+  "firm": "Deutsche Bank",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 149.0,
+  "prior_target": 144.0
+ },
+ {
+  "grade_ts": "2014-04-24T03:20:11+00:00",
+  "firm": "Deutsche Bank",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 144.0,
+  "prior_target": 142.0
+ },
+ {
+  "grade_ts": "2014-04-23T11:31:09+00:00",
+  "firm": "Nomura",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 129.0,
+  "prior_target": 130.0
+ },
+ {
+  "grade_ts": "2014-03-28T05:15:43+00:00",
+  "firm": "Jefferies",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 145.0,
+  "prior_target": 138.0
+ },
+ {
+  "grade_ts": "2014-03-27T11:04:32+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 140.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2014-03-19T02:46:54+00:00",
+  "firm": "Citigroup",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 155.0,
+  "prior_target": 139.0
+ },
+ {
+  "grade_ts": "2014-01-14T12:46:28+00:00",
+  "firm": "Nomura",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 130.0,
+  "prior_target": 131.0
+ },
+ {
+  "grade_ts": "2014-01-08T12:48:10+00:00",
+  "firm": "Nomura",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 131.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2013-12-06T13:33:01+00:00",
+  "firm": "Citigroup",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 131.0,
+  "prior_target": 139.0
+ },
+ {
+  "grade_ts": "2013-11-20T11:28:38+00:00",
+  "firm": "Deutsche Bank",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 142.0,
+  "prior_target": 138.0
+ },
+ {
+  "grade_ts": "2013-11-19T12:16:48+00:00",
+  "firm": "Citigroup",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 139.0,
+  "prior_target": 138.0
+ },
+ {
+  "grade_ts": "2013-10-23T12:21:56+00:00",
+  "firm": "Jefferies",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 133.0,
+  "prior_target": 130.0
+ },
+ {
+  "grade_ts": "2013-08-26T11:54:02+00:00",
+  "firm": "BMO Capital",
+  "to_grade": "Market Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 108.0,
+  "prior_target": 87.0
+ },
+ {
+  "grade_ts": "2013-08-26T11:40:20+00:00",
+  "firm": "Jefferies",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 130.0,
+  "prior_target": 123.0
+ },
+ {
+  "grade_ts": "2013-08-26T11:17:02+00:00",
+  "firm": "Piper Sandler",
+  "to_grade": "Overweight",
+  "from_grade": "Neutral",
+  "action": "up",
+  "pt_action": "Raises",
+  "target": 140.0,
+  "prior_target": 120.0
+ },
+ {
+  "grade_ts": "2013-05-01T10:15:26+00:00",
+  "firm": "Goldman Sachs",
+  "to_grade": "Buy",
+  "from_grade": "Neutral",
+  "action": "up",
+  "pt_action": "Raises",
+  "target": 130.0,
+  "prior_target": 100.0
+ },
+ {
+  "grade_ts": "2013-04-24T12:15:37+00:00",
+  "firm": "Jefferies",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 123.0,
+  "prior_target": 100.0
+ },
+ {
+  "grade_ts": "2013-04-24T10:20:59+00:00",
+  "firm": "Piper Sandler",
+  "to_grade": "Neutral",
+  "from_grade": "Overweight",
+  "action": "down",
+  "pt_action": "Maintains",
+  "target": 107.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2013-04-19T10:36:29+00:00",
+  "firm": "Citigroup",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 133.0,
+  "prior_target": 99.0
+ },
+ {
+  "grade_ts": "2013-04-12T13:24:21+00:00",
+  "firm": "UBS",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 121.0,
+  "prior_target": 98.0
+ },
+ {
+  "grade_ts": "2013-04-04T15:47:52+00:00",
+  "firm": "Credit Suisse",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 115.0,
+  "prior_target": 100.0
+ },
+ {
+  "grade_ts": "2013-03-04T11:38:45+00:00",
+  "firm": "Credit Suisse",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 100.0,
+  "prior_target": 90.0
+ },
+ {
+  "grade_ts": "2013-02-25T13:32:35+00:00",
+  "firm": "Piper Sandler",
+  "to_grade": "Overweight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 107.0,
+  "prior_target": 104.0
+ },
+ {
+  "grade_ts": "2013-02-25T13:28:18+00:00",
+  "firm": "B of A Securities",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 99.0,
+  "prior_target": 97.0
+ },
+ {
+  "grade_ts": "2013-02-11T13:18:47+00:00",
+  "firm": "William Blair",
+  "to_grade": "Market Perform",
+  "from_grade": "Outperform",
+  "action": "down",
+  "pt_action": null,
+  "target": 0.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2013-01-25T13:19:34+00:00",
+  "firm": "Argus Research",
+  "to_grade": "Buy",
+  "from_grade": "Hold",
+  "action": "up",
+  "pt_action": null,
+  "target": 0.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2013-01-24T14:34:41+00:00",
+  "firm": "UBS",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 98.0,
+  "prior_target": 96.0
+ },
+ {
+  "grade_ts": "2013-01-22T13:13:42+00:00",
+  "firm": "Credit Suisse",
+  "to_grade": "Neutral",
+  "from_grade": "Outperform",
+  "action": "down",
+  "pt_action": "Lowers",
+  "target": 90.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2012-11-09T14:26:00+00:00",
+  "firm": "Guggenheim",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 93.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2012-10-24T13:56:00+00:00",
+  "firm": "Oppenheimer",
+  "to_grade": "Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 89.0,
+  "prior_target": 85.0
+ },
+ {
+  "grade_ts": "2012-10-24T11:56:00+00:00",
+  "firm": "BMO Capital",
+  "to_grade": "Market Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 83.0,
+  "prior_target": 74.0
+ },
+ {
+  "grade_ts": "2012-10-24T11:24:00+00:00",
+  "firm": "Jefferies",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 100.0,
+  "prior_target": 92.0
+ },
+ {
+  "grade_ts": "2012-10-22T13:50:00+00:00",
+  "firm": "Deutsche Bank",
+  "to_grade": "Buy",
+  "from_grade": "Hold",
+  "action": "up",
+  "pt_action": "Raises",
+  "target": 108.0,
+  "prior_target": 84.0
+ },
+ {
+  "grade_ts": "2012-10-15T16:08:00+00:00",
+  "firm": "Barclays",
+  "to_grade": "Equal-Weight",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 90.0,
+  "prior_target": 71.0
+ },
+ {
+  "grade_ts": "2012-09-27T12:53:00+00:00",
+  "firm": "Brean Capital",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": "Announces",
+  "target": 12.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2012-09-12T14:26:00+00:00",
+  "firm": "Baird",
+  "to_grade": "Neutral",
+  "from_grade": "Outperform",
+  "action": "down",
+  "pt_action": "Raises",
+  "target": 84.0,
+  "prior_target": 83.0
+ },
+ {
+  "grade_ts": "2012-09-10T15:29:00+00:00",
+  "firm": "UBS",
+  "to_grade": "Buy",
+  "from_grade": "Neutral",
+  "action": "up",
+  "pt_action": "Raises",
+  "target": 96.0,
+  "prior_target": 80.0
+ },
+ {
+  "grade_ts": "2012-07-27T13:37:00+00:00",
+  "firm": "BMO Capital",
+  "to_grade": "Market Perform",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 74.0,
+  "prior_target": 64.0
+ },
+ {
+  "grade_ts": "2012-07-27T10:48:00+00:00",
+  "firm": "Deutsche Bank",
+  "to_grade": "Hold",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 84.0,
+  "prior_target": 72.0
+ },
+ {
+  "grade_ts": "2012-07-27T10:09:00+00:00",
+  "firm": "Jefferies",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 92.0,
+  "prior_target": 88.0
+ },
+ {
+  "grade_ts": "2012-07-27T09:53:00+00:00",
+  "firm": "Piper Sandler",
+  "to_grade": "Overweight",
+  "from_grade": "Neutral",
+  "action": "up",
+  "pt_action": "Raises",
+  "target": 95.0,
+  "prior_target": 77.0
+ },
+ {
+  "grade_ts": "2012-07-25T10:40:00+00:00",
+  "firm": "Credit Suisse",
+  "to_grade": "Outperform",
+  "from_grade": "Neutral",
+  "action": "up",
+  "pt_action": "Raises",
+  "target": 85.0,
+  "prior_target": 71.0
+ },
+ {
+  "grade_ts": "2012-07-18T10:19:00+00:00",
+  "firm": "Jefferies",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 88.0,
+  "prior_target": 78.0
+ },
+ {
+  "grade_ts": "2012-04-26T15:47:00+00:00",
+  "firm": "UBS",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 71.0,
+  "prior_target": 69.0
+ },
+ {
+  "grade_ts": "2012-04-25T12:18:00+00:00",
+  "firm": "Citigroup",
+  "to_grade": "Buy",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 80.0,
+  "prior_target": 79.0
+ },
+ {
+  "grade_ts": "2012-04-25T12:13:00+00:00",
+  "firm": "Goldman Sachs",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Raises",
+  "target": 67.0,
+  "prior_target": 63.0
+ },
+ {
+  "grade_ts": "2012-02-10T11:36:00+00:00",
+  "firm": "Morgan Stanley",
+  "to_grade": "Equal-Weight",
+  "from_grade": null,
+  "action": "init",
+  "pt_action": null,
+  "target": 0.0,
+  "prior_target": 0.0
+ },
+ {
+  "grade_ts": "2012-02-09T17:10:00+00:00",
+  "firm": "UBS",
+  "to_grade": "Neutral",
+  "from_grade": null,
+  "action": "main",
+  "pt_action": "Lowers",
+  "target": 69.0,
+  "prior_target": 70.0
+ },
+ {
+  "grade_ts": "2012-02-09T12:23:00+00:00",
+  "firm": "Oppenheimer",
+  "to_grade": "Perform",
+  "from_grade": "Outperform",
+  "action": "down",
+  "pt_action": "Removes",
+  "target": 0.0,
+  "prior_target": 0.0
+ }
+]

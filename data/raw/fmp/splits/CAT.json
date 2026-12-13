@@ -1,0 +1,37 @@
+[
+ {
+  "symbol": "CAT",
+  "date": "2005-07-14",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "CAT",
+  "date": "1997-07-14",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "CAT",
+  "date": "1994-09-06",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "CAT",
+  "date": "1976-07-26",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "CAT",
+  "date": "1964-07-06",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ }
+]

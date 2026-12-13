@@ -1,0 +1,51 @@
+[
+ {
+  "symbol": "JNJ",
+  "date": "2001-06-13",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "JNJ",
+  "date": "1996-06-12",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "JNJ",
+  "date": "1992-06-10",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "JNJ",
+  "date": "1989-05-11",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "JNJ",
+  "date": "1981-05-19",
+  "numerator": 3,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "JNJ",
+  "date": "1970-05-18",
+  "numerator": 3,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "JNJ",
+  "date": "1967-06-19",
+  "numerator": 3,
+  "denominator": 1,
+  "splitType": "stock-split"
+ }
+]

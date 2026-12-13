@@ -1,0 +1,30 @@
+[
+ {
+  "symbol": "JPM",
+  "date": "2000-06-12",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "JPM",
+  "date": "1998-06-15",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "JPM",
+  "date": "1984-04-16",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "JPM",
+  "date": "1982-04-16",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ }
+]

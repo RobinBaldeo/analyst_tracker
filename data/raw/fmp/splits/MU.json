@@ -1,0 +1,23 @@
+[
+ {
+  "symbol": "MU",
+  "date": "2000-05-02",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "MU",
+  "date": "1995-05-23",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "MU",
+  "date": "1994-04-19",
+  "numerator": 5,
+  "denominator": 2,
+  "splitType": "stock-split"
+ }
+]

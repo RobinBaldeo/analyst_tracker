@@ -1,0 +1,830 @@
+[
+ {
+  "symbol": "TSLA",
+  "date": "2026-12-01",
+  "analystRatingsStrongBuy": 6,
+  "analystRatingsBuy": 16,
+  "analystRatingsHold": 22,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2026-11-01",
+  "analystRatingsStrongBuy": 6,
+  "analystRatingsBuy": 16,
+  "analystRatingsHold": 23,
+  "analystRatingsSell": 2,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2026-10-01",
+  "analystRatingsStrongBuy": 5,
+  "analystRatingsBuy": 15,
+  "analystRatingsHold": 23,
+  "analystRatingsSell": 2,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2026-09-01",
+  "analystRatingsStrongBuy": 6,
+  "analystRatingsBuy": 16,
+  "analystRatingsHold": 21,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2026-08-01",
+  "analystRatingsStrongBuy": 6,
+  "analystRatingsBuy": 17,
+  "analystRatingsHold": 20,
+  "analystRatingsSell": 4,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2026-07-01",
+  "analystRatingsStrongBuy": 6,
+  "analystRatingsBuy": 18,
+  "analystRatingsHold": 19,
+  "analystRatingsSell": 4,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2026-06-01",
+  "analystRatingsStrongBuy": 5,
+  "analystRatingsBuy": 18,
+  "analystRatingsHold": 19,
+  "analystRatingsSell": 4,
+  "analystRatingsStrongSell": 3
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2026-05-01",
+  "analystRatingsStrongBuy": 5,
+  "analystRatingsBuy": 18,
+  "analystRatingsHold": 18,
+  "analystRatingsSell": 4,
+  "analystRatingsStrongSell": 3
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2026-04-01",
+  "analystRatingsStrongBuy": 5,
+  "analystRatingsBuy": 18,
+  "analystRatingsHold": 18,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 3
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2026-03-01",
+  "analystRatingsStrongBuy": 5,
+  "analystRatingsBuy": 18,
+  "analystRatingsHold": 17,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2026-02-01",
+  "analystRatingsStrongBuy": 4,
+  "analystRatingsBuy": 17,
+  "analystRatingsHold": 18,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2026-01-01",
+  "analystRatingsStrongBuy": 4,
+  "analystRatingsBuy": 17,
+  "analystRatingsHold": 18,
+  "analystRatingsSell": 7,
+  "analystRatingsStrongSell": 3
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2025-12-01",
+  "analystRatingsStrongBuy": 5,
+  "analystRatingsBuy": 16,
+  "analystRatingsHold": 18,
+  "analystRatingsSell": 7,
+  "analystRatingsStrongSell": 3
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2025-11-01",
+  "analystRatingsStrongBuy": 5,
+  "analystRatingsBuy": 16,
+  "analystRatingsHold": 17,
+  "analystRatingsSell": 7,
+  "analystRatingsStrongSell": 3
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2025-10-01",
+  "analystRatingsStrongBuy": 5,
+  "analystRatingsBuy": 16,
+  "analystRatingsHold": 18,
+  "analystRatingsSell": 7,
+  "analystRatingsStrongSell": 3
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2025-09-01",
+  "analystRatingsStrongBuy": 5,
+  "analystRatingsBuy": 15,
+  "analystRatingsHold": 18,
+  "analystRatingsSell": 7,
+  "analystRatingsStrongSell": 3
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2025-08-01",
+  "analystRatingsStrongBuy": 5,
+  "analystRatingsBuy": 14,
+  "analystRatingsHold": 20,
+  "analystRatingsSell": 7,
+  "analystRatingsStrongSell": 3
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2025-07-01",
+  "analystRatingsStrongBuy": 7,
+  "analystRatingsBuy": 15,
+  "analystRatingsHold": 19,
+  "analystRatingsSell": 7,
+  "analystRatingsStrongSell": 3
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2025-06-01",
+  "analystRatingsStrongBuy": 7,
+  "analystRatingsBuy": 16,
+  "analystRatingsHold": 17,
+  "analystRatingsSell": 8,
+  "analystRatingsStrongSell": 3
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2025-05-01",
+  "analystRatingsStrongBuy": 7,
+  "analystRatingsBuy": 16,
+  "analystRatingsHold": 14,
+  "analystRatingsSell": 9,
+  "analystRatingsStrongSell": 3
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2025-04-01",
+  "analystRatingsStrongBuy": 7,
+  "analystRatingsBuy": 16,
+  "analystRatingsHold": 14,
+  "analystRatingsSell": 9,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2025-03-01",
+  "analystRatingsStrongBuy": 7,
+  "analystRatingsBuy": 16,
+  "analystRatingsHold": 15,
+  "analystRatingsSell": 9,
+  "analystRatingsStrongSell": 3
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2025-02-01",
+  "analystRatingsStrongBuy": 7,
+  "analystRatingsBuy": 14,
+  "analystRatingsHold": 15,
+  "analystRatingsSell": 9,
+  "analystRatingsStrongSell": 4
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2025-01-01",
+  "analystRatingsStrongBuy": 7,
+  "analystRatingsBuy": 15,
+  "analystRatingsHold": 15,
+  "analystRatingsSell": 9,
+  "analystRatingsStrongSell": 5
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2024-12-01",
+  "analystRatingsStrongBuy": 7,
+  "analystRatingsBuy": 14,
+  "analystRatingsHold": 17,
+  "analystRatingsSell": 8,
+  "analystRatingsStrongSell": 5
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2024-11-01",
+  "analystRatingsStrongBuy": 6,
+  "analystRatingsBuy": 13,
+  "analystRatingsHold": 19,
+  "analystRatingsSell": 8,
+  "analystRatingsStrongSell": 5
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2024-10-01",
+  "analystRatingsStrongBuy": 8,
+  "analystRatingsBuy": 14,
+  "analystRatingsHold": 20,
+  "analystRatingsSell": 8,
+  "analystRatingsStrongSell": 4
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2024-09-01",
+  "analystRatingsStrongBuy": 8,
+  "analystRatingsBuy": 14,
+  "analystRatingsHold": 20,
+  "analystRatingsSell": 8,
+  "analystRatingsStrongSell": 4
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2024-08-01",
+  "analystRatingsStrongBuy": 8,
+  "analystRatingsBuy": 14,
+  "analystRatingsHold": 21,
+  "analystRatingsSell": 8,
+  "analystRatingsStrongSell": 4
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2024-07-01",
+  "analystRatingsStrongBuy": 8,
+  "analystRatingsBuy": 14,
+  "analystRatingsHold": 21,
+  "analystRatingsSell": 7,
+  "analystRatingsStrongSell": 4
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2024-06-01",
+  "analystRatingsStrongBuy": 7,
+  "analystRatingsBuy": 12,
+  "analystRatingsHold": 22,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 4
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2024-05-01",
+  "analystRatingsStrongBuy": 7,
+  "analystRatingsBuy": 12,
+  "analystRatingsHold": 22,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 4
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2024-04-01",
+  "analystRatingsStrongBuy": 5,
+  "analystRatingsBuy": 10,
+  "analystRatingsHold": 24,
+  "analystRatingsSell": 7,
+  "analystRatingsStrongSell": 4
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2024-03-01",
+  "analystRatingsStrongBuy": 10,
+  "analystRatingsBuy": 16,
+  "analystRatingsHold": 11,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2024-02-01",
+  "analystRatingsStrongBuy": 10,
+  "analystRatingsBuy": 16,
+  "analystRatingsHold": 11,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2024-01-01",
+  "analystRatingsStrongBuy": 10,
+  "analystRatingsBuy": 16,
+  "analystRatingsHold": 11,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2023-12-01",
+  "analystRatingsStrongBuy": 10,
+  "analystRatingsBuy": 16,
+  "analystRatingsHold": 11,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2023-11-01",
+  "analystRatingsStrongBuy": 10,
+  "analystRatingsBuy": 16,
+  "analystRatingsHold": 11,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2023-10-01",
+  "analystRatingsStrongBuy": 10,
+  "analystRatingsBuy": 16,
+  "analystRatingsHold": 11,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2023-09-01",
+  "analystRatingsStrongBuy": 10,
+  "analystRatingsBuy": 16,
+  "analystRatingsHold": 11,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2023-08-01",
+  "analystRatingsStrongBuy": 10,
+  "analystRatingsBuy": 16,
+  "analystRatingsHold": 11,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2023-07-01",
+  "analystRatingsStrongBuy": 10,
+  "analystRatingsBuy": 16,
+  "analystRatingsHold": 11,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2023-06-01",
+  "analystRatingsStrongBuy": 10,
+  "analystRatingsBuy": 16,
+  "analystRatingsHold": 11,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2023-05-01",
+  "analystRatingsStrongBuy": 10,
+  "analystRatingsBuy": 16,
+  "analystRatingsHold": 11,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2023-04-01",
+  "analystRatingsStrongBuy": 10,
+  "analystRatingsBuy": 16,
+  "analystRatingsHold": 11,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2023-03-01",
+  "analystRatingsStrongBuy": 10,
+  "analystRatingsBuy": 16,
+  "analystRatingsHold": 11,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2023-02-01",
+  "analystRatingsStrongBuy": 10,
+  "analystRatingsBuy": 16,
+  "analystRatingsHold": 11,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2023-01-01",
+  "analystRatingsStrongBuy": 4,
+  "analystRatingsBuy": 4,
+  "analystRatingsHold": 8,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2022-12-01",
+  "analystRatingsStrongBuy": 4,
+  "analystRatingsBuy": 4,
+  "analystRatingsHold": 8,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2022-11-01",
+  "analystRatingsStrongBuy": 4,
+  "analystRatingsBuy": 4,
+  "analystRatingsHold": 8,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2022-10-01",
+  "analystRatingsStrongBuy": 12,
+  "analystRatingsBuy": 14,
+  "analystRatingsHold": 10,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 3
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2022-09-01",
+  "analystRatingsStrongBuy": 12,
+  "analystRatingsBuy": 12,
+  "analystRatingsHold": 12,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 3
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2022-08-01",
+  "analystRatingsStrongBuy": 4,
+  "analystRatingsBuy": 4,
+  "analystRatingsHold": 8,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2022-07-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 15,
+  "analystRatingsHold": 10,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 3
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2022-06-01",
+  "analystRatingsStrongBuy": 4,
+  "analystRatingsBuy": 4,
+  "analystRatingsHold": 8,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2022-05-01",
+  "analystRatingsStrongBuy": 12,
+  "analystRatingsBuy": 10,
+  "analystRatingsHold": 10,
+  "analystRatingsSell": 7,
+  "analystRatingsStrongSell": 4
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2022-04-01",
+  "analystRatingsStrongBuy": 4,
+  "analystRatingsBuy": 4,
+  "analystRatingsHold": 8,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2022-03-01",
+  "analystRatingsStrongBuy": 4,
+  "analystRatingsBuy": 4,
+  "analystRatingsHold": 8,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2022-02-01",
+  "analystRatingsStrongBuy": 4,
+  "analystRatingsBuy": 4,
+  "analystRatingsHold": 8,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2022-01-01",
+  "analystRatingsStrongBuy": 4,
+  "analystRatingsBuy": 4,
+  "analystRatingsHold": 8,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2021-12-01",
+  "analystRatingsStrongBuy": 4,
+  "analystRatingsBuy": 4,
+  "analystRatingsHold": 8,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2021-11-01",
+  "analystRatingsStrongBuy": 4,
+  "analystRatingsBuy": 4,
+  "analystRatingsHold": 8,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2021-10-01",
+  "analystRatingsStrongBuy": 4,
+  "analystRatingsBuy": 4,
+  "analystRatingsHold": 8,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2021-09-01",
+  "analystRatingsStrongBuy": 4,
+  "analystRatingsBuy": 4,
+  "analystRatingsHold": 8,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2021-08-01",
+  "analystRatingsStrongBuy": 4,
+  "analystRatingsBuy": 4,
+  "analystRatingsHold": 8,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2021-07-01",
+  "analystRatingsStrongBuy": 4,
+  "analystRatingsBuy": 4,
+  "analystRatingsHold": 8,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2021-06-01",
+  "analystRatingsStrongBuy": 4,
+  "analystRatingsBuy": 4,
+  "analystRatingsHold": 8,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2021-05-01",
+  "analystRatingsStrongBuy": 4,
+  "analystRatingsBuy": 4,
+  "analystRatingsHold": 8,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2021-04-01",
+  "analystRatingsStrongBuy": 4,
+  "analystRatingsBuy": 4,
+  "analystRatingsHold": 8,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2021-03-01",
+  "analystRatingsStrongBuy": 4,
+  "analystRatingsBuy": 4,
+  "analystRatingsHold": 8,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2021-02-01",
+  "analystRatingsStrongBuy": 8,
+  "analystRatingsBuy": 5,
+  "analystRatingsHold": 12,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 4
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2021-01-01",
+  "analystRatingsStrongBuy": 8,
+  "analystRatingsBuy": 5,
+  "analystRatingsHold": 11,
+  "analystRatingsSell": 7,
+  "analystRatingsStrongSell": 4
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2020-12-01",
+  "analystRatingsStrongBuy": 4,
+  "analystRatingsBuy": 4,
+  "analystRatingsHold": 8,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2020-07-01",
+  "analystRatingsStrongBuy": 6,
+  "analystRatingsBuy": 7,
+  "analystRatingsHold": 9,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2020-06-01",
+  "analystRatingsStrongBuy": 5,
+  "analystRatingsBuy": 4,
+  "analystRatingsHold": 14,
+  "analystRatingsSell": 11,
+  "analystRatingsStrongSell": 5
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2020-05-01",
+  "analystRatingsStrongBuy": 6,
+  "analystRatingsBuy": 2,
+  "analystRatingsHold": 16,
+  "analystRatingsSell": 10,
+  "analystRatingsStrongSell": 5
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2020-04-01",
+  "analystRatingsStrongBuy": 6,
+  "analystRatingsBuy": 7,
+  "analystRatingsHold": 9,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2020-03-01",
+  "analystRatingsStrongBuy": 6,
+  "analystRatingsBuy": 7,
+  "analystRatingsHold": 9,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2020-02-01",
+  "analystRatingsStrongBuy": 6,
+  "analystRatingsBuy": 7,
+  "analystRatingsHold": 9,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2020-01-01",
+  "analystRatingsStrongBuy": 6,
+  "analystRatingsBuy": 7,
+  "analystRatingsHold": 9,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2019-12-01",
+  "analystRatingsStrongBuy": 6,
+  "analystRatingsBuy": 7,
+  "analystRatingsHold": 9,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2019-11-01",
+  "analystRatingsStrongBuy": 6,
+  "analystRatingsBuy": 7,
+  "analystRatingsHold": 9,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2019-10-01",
+  "analystRatingsStrongBuy": 6,
+  "analystRatingsBuy": 7,
+  "analystRatingsHold": 9,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2019-09-01",
+  "analystRatingsStrongBuy": 6,
+  "analystRatingsBuy": 7,
+  "analystRatingsHold": 9,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2019-08-01",
+  "analystRatingsStrongBuy": 6,
+  "analystRatingsBuy": 7,
+  "analystRatingsHold": 9,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2019-07-01",
+  "analystRatingsStrongBuy": 6,
+  "analystRatingsBuy": 7,
+  "analystRatingsHold": 9,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2019-06-01",
+  "analystRatingsStrongBuy": 6,
+  "analystRatingsBuy": 7,
+  "analystRatingsHold": 9,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2019-05-01",
+  "analystRatingsStrongBuy": 6,
+  "analystRatingsBuy": 7,
+  "analystRatingsHold": 9,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2019-04-01",
+  "analystRatingsStrongBuy": 6,
+  "analystRatingsBuy": 7,
+  "analystRatingsHold": 9,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2019-03-01",
+  "analystRatingsStrongBuy": 6,
+  "analystRatingsBuy": 7,
+  "analystRatingsHold": 9,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2019-02-01",
+  "analystRatingsStrongBuy": 6,
+  "analystRatingsBuy": 7,
+  "analystRatingsHold": 9,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2019-01-01",
+  "analystRatingsStrongBuy": 6,
+  "analystRatingsBuy": 7,
+  "analystRatingsHold": 9,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 0
+ }
+]

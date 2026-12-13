@@ -1,0 +1,107 @@
+[
+ {
+  "symbol": "DIS",
+  "date": "2007-06-13",
+  "numerator": 2000,
+  "denominator": 1973,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "DIS",
+  "date": "1998-07-10",
+  "numerator": 3,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "DIS",
+  "date": "1992-05-18",
+  "numerator": 4,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "DIS",
+  "date": "1986-03-06",
+  "numerator": 4,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "DIS",
+  "date": "1977-12-06",
+  "numerator": 203,
+  "denominator": 200,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "DIS",
+  "date": "1976-12-16",
+  "numerator": 103,
+  "denominator": 100,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "DIS",
+  "date": "1975-12-15",
+  "numerator": 103,
+  "denominator": 100,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "DIS",
+  "date": "1974-11-29",
+  "numerator": 51,
+  "denominator": 50,
+  "splitType": "stock-dividend"
+ },
+ {
+  "symbol": "DIS",
+  "date": "1973-11-27",
+  "numerator": 51,
+  "denominator": 50,
+  "splitType": "stock-dividend"
+ },
+ {
+  "symbol": "DIS",
+  "date": "1973-01-16",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "DIS",
+  "date": "1971-11-24",
+  "numerator": 51,
+  "denominator": 50,
+  "splitType": "stock-dividend"
+ },
+ {
+  "symbol": "DIS",
+  "date": "1971-03-01",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "DIS",
+  "date": "1970-11-24",
+  "numerator": 51,
+  "denominator": 50,
+  "splitType": "stock-dividend"
+ },
+ {
+  "symbol": "DIS",
+  "date": "1967-11-16",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "DIS",
+  "date": "1962-12-18",
+  "numerator": 103,
+  "denominator": 100,
+  "splitType": "stock-split"
+ }
+]

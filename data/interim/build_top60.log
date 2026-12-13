@@ -1,0 +1,4 @@
+rows: 9562 raw -> 7612 clean (A 5647, B 1965), 1921 dropped, 29 not_12m
+FMP API calls this run: 331; LLM calls this run: 1094 (cache hits 1748, pending 0)
+DRAFT: firm_map.csv has not been reviewed yet.
+exit=0

@@ -1,0 +1,93 @@
+[
+ {
+  "symbol": "HD",
+  "date": "1999-12-31",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "HD",
+  "date": "1998-07-06",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "HD",
+  "date": "1997-07-07",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "HD",
+  "date": "1993-04-14",
+  "numerator": 4,
+  "denominator": 3,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "HD",
+  "date": "1992-07-02",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "HD",
+  "date": "1991-06-26",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "HD",
+  "date": "1990-07-06",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "HD",
+  "date": "1989-07-03",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "HD",
+  "date": "1987-09-22",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "HD",
+  "date": "1983-06-09",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "HD",
+  "date": "1982-12-08",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "HD",
+  "date": "1982-05-11",
+  "numerator": 5,
+  "denominator": 4,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "HD",
+  "date": "1982-01-20",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ }
+]

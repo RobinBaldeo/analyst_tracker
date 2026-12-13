@@ -1,0 +1,830 @@
+[
+ {
+  "symbol": "NFLX",
+  "date": "2026-12-01",
+  "analystRatingsStrongBuy": 7,
+  "analystRatingsBuy": 26,
+  "analystRatingsHold": 16,
+  "analystRatingsSell": 2,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2026-11-01",
+  "analystRatingsStrongBuy": 7,
+  "analystRatingsBuy": 26,
+  "analystRatingsHold": 16,
+  "analystRatingsSell": 2,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2026-10-01",
+  "analystRatingsStrongBuy": 7,
+  "analystRatingsBuy": 28,
+  "analystRatingsHold": 16,
+  "analystRatingsSell": 2,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2026-09-01",
+  "analystRatingsStrongBuy": 7,
+  "analystRatingsBuy": 28,
+  "analystRatingsHold": 16,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2026-08-01",
+  "analystRatingsStrongBuy": 7,
+  "analystRatingsBuy": 29,
+  "analystRatingsHold": 16,
+  "analystRatingsSell": 0,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2026-07-01",
+  "analystRatingsStrongBuy": 8,
+  "analystRatingsBuy": 29,
+  "analystRatingsHold": 15,
+  "analystRatingsSell": 0,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2026-06-01",
+  "analystRatingsStrongBuy": 8,
+  "analystRatingsBuy": 29,
+  "analystRatingsHold": 13,
+  "analystRatingsSell": 0,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2026-05-01",
+  "analystRatingsStrongBuy": 8,
+  "analystRatingsBuy": 29,
+  "analystRatingsHold": 13,
+  "analystRatingsSell": 0,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2026-04-01",
+  "analystRatingsStrongBuy": 10,
+  "analystRatingsBuy": 29,
+  "analystRatingsHold": 13,
+  "analystRatingsSell": 0,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2026-03-01",
+  "analystRatingsStrongBuy": 10,
+  "analystRatingsBuy": 27,
+  "analystRatingsHold": 13,
+  "analystRatingsSell": 0,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2026-02-01",
+  "analystRatingsStrongBuy": 9,
+  "analystRatingsBuy": 26,
+  "analystRatingsHold": 13,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2026-01-01",
+  "analystRatingsStrongBuy": 9,
+  "analystRatingsBuy": 22,
+  "analystRatingsHold": 14,
+  "analystRatingsSell": 2,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2025-12-01",
+  "analystRatingsStrongBuy": 8,
+  "analystRatingsBuy": 26,
+  "analystRatingsHold": 13,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2025-11-01",
+  "analystRatingsStrongBuy": 8,
+  "analystRatingsBuy": 26,
+  "analystRatingsHold": 14,
+  "analystRatingsSell": 2,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2025-10-01",
+  "analystRatingsStrongBuy": 8,
+  "analystRatingsBuy": 25,
+  "analystRatingsHold": 14,
+  "analystRatingsSell": 2,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2025-09-01",
+  "analystRatingsStrongBuy": 7,
+  "analystRatingsBuy": 24,
+  "analystRatingsHold": 15,
+  "analystRatingsSell": 2,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2025-08-01",
+  "analystRatingsStrongBuy": 7,
+  "analystRatingsBuy": 23,
+  "analystRatingsHold": 16,
+  "analystRatingsSell": 2,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2025-07-01",
+  "analystRatingsStrongBuy": 7,
+  "analystRatingsBuy": 24,
+  "analystRatingsHold": 16,
+  "analystRatingsSell": 2,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2025-06-01",
+  "analystRatingsStrongBuy": 7,
+  "analystRatingsBuy": 26,
+  "analystRatingsHold": 17,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2025-05-01",
+  "analystRatingsStrongBuy": 8,
+  "analystRatingsBuy": 26,
+  "analystRatingsHold": 16,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2025-04-01",
+  "analystRatingsStrongBuy": 8,
+  "analystRatingsBuy": 26,
+  "analystRatingsHold": 15,
+  "analystRatingsSell": 0,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2025-03-01",
+  "analystRatingsStrongBuy": 7,
+  "analystRatingsBuy": 25,
+  "analystRatingsHold": 13,
+  "analystRatingsSell": 0,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2025-02-01",
+  "analystRatingsStrongBuy": 8,
+  "analystRatingsBuy": 24,
+  "analystRatingsHold": 13,
+  "analystRatingsSell": 0,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2025-01-01",
+  "analystRatingsStrongBuy": 9,
+  "analystRatingsBuy": 25,
+  "analystRatingsHold": 15,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2024-12-01",
+  "analystRatingsStrongBuy": 9,
+  "analystRatingsBuy": 21,
+  "analystRatingsHold": 15,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2024-11-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 22,
+  "analystRatingsHold": 15,
+  "analystRatingsSell": 2,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2024-10-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 23,
+  "analystRatingsHold": 15,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2024-09-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 23,
+  "analystRatingsHold": 15,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2024-08-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 23,
+  "analystRatingsHold": 17,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2024-07-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 18,
+  "analystRatingsHold": 17,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2024-06-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 18,
+  "analystRatingsHold": 17,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2024-05-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 13,
+  "analystRatingsHold": 17,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2024-04-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 13,
+  "analystRatingsHold": 17,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2024-03-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 13,
+  "analystRatingsHold": 17,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2024-02-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 13,
+  "analystRatingsHold": 17,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2024-01-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 13,
+  "analystRatingsHold": 17,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2023-12-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 13,
+  "analystRatingsHold": 17,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2023-11-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 13,
+  "analystRatingsHold": 17,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2023-10-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 13,
+  "analystRatingsHold": 17,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2023-09-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 13,
+  "analystRatingsHold": 17,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2023-08-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 13,
+  "analystRatingsHold": 17,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2023-07-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 13,
+  "analystRatingsHold": 17,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2023-06-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 13,
+  "analystRatingsHold": 17,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2023-05-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 13,
+  "analystRatingsHold": 17,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2023-04-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 13,
+  "analystRatingsHold": 17,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2023-03-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 13,
+  "analystRatingsHold": 17,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2023-02-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 13,
+  "analystRatingsHold": 17,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2023-01-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 14,
+  "analystRatingsHold": 14,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2022-12-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 14,
+  "analystRatingsHold": 14,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2022-11-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 14,
+  "analystRatingsHold": 14,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2022-10-01",
+  "analystRatingsStrongBuy": 7,
+  "analystRatingsBuy": 3,
+  "analystRatingsHold": 27,
+  "analystRatingsSell": 5,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2022-09-01",
+  "analystRatingsStrongBuy": 8,
+  "analystRatingsBuy": 3,
+  "analystRatingsHold": 28,
+  "analystRatingsSell": 6,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2022-08-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 14,
+  "analystRatingsHold": 14,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2022-07-01",
+  "analystRatingsStrongBuy": 7,
+  "analystRatingsBuy": 5,
+  "analystRatingsHold": 29,
+  "analystRatingsSell": 5,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2022-06-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 14,
+  "analystRatingsHold": 14,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2022-05-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 13,
+  "analystRatingsHold": 18,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 0
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2022-04-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 14,
+  "analystRatingsHold": 14,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2022-03-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 14,
+  "analystRatingsHold": 14,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2022-02-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 14,
+  "analystRatingsHold": 14,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2022-01-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 14,
+  "analystRatingsHold": 14,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2021-12-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 14,
+  "analystRatingsHold": 14,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2021-11-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 14,
+  "analystRatingsHold": 14,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2021-10-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 14,
+  "analystRatingsHold": 14,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2021-09-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 14,
+  "analystRatingsHold": 14,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2021-08-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 14,
+  "analystRatingsHold": 14,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2021-07-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 14,
+  "analystRatingsHold": 14,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2021-06-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 14,
+  "analystRatingsHold": 14,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2021-05-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 14,
+  "analystRatingsHold": 14,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2021-04-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 14,
+  "analystRatingsHold": 14,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2021-03-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 14,
+  "analystRatingsHold": 14,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2021-02-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 17,
+  "analystRatingsHold": 12,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2021-01-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 17,
+  "analystRatingsHold": 12,
+  "analystRatingsSell": 3,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2020-12-01",
+  "analystRatingsStrongBuy": 9,
+  "analystRatingsBuy": 15,
+  "analystRatingsHold": 14,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2020-07-01",
+  "analystRatingsStrongBuy": 13,
+  "analystRatingsBuy": 17,
+  "analystRatingsHold": 15,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2020-06-01",
+  "analystRatingsStrongBuy": 13,
+  "analystRatingsBuy": 18,
+  "analystRatingsHold": 11,
+  "analystRatingsSell": 4,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2020-05-01",
+  "analystRatingsStrongBuy": 13,
+  "analystRatingsBuy": 18,
+  "analystRatingsHold": 11,
+  "analystRatingsSell": 4,
+  "analystRatingsStrongSell": 2
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2020-04-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 18,
+  "analystRatingsHold": 15,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2020-03-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 18,
+  "analystRatingsHold": 15,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2020-02-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 18,
+  "analystRatingsHold": 15,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2020-01-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 18,
+  "analystRatingsHold": 15,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2019-12-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 18,
+  "analystRatingsHold": 15,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2019-11-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 18,
+  "analystRatingsHold": 15,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2019-10-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 18,
+  "analystRatingsHold": 15,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2019-09-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 18,
+  "analystRatingsHold": 15,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2019-08-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 18,
+  "analystRatingsHold": 15,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2019-07-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 18,
+  "analystRatingsHold": 15,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2019-06-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 18,
+  "analystRatingsHold": 15,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2019-05-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 18,
+  "analystRatingsHold": 15,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2019-04-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 18,
+  "analystRatingsHold": 15,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2019-03-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 18,
+  "analystRatingsHold": 15,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2019-02-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 18,
+  "analystRatingsHold": 15,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2019-01-01",
+  "analystRatingsStrongBuy": 11,
+  "analystRatingsBuy": 18,
+  "analystRatingsHold": 15,
+  "analystRatingsSell": 1,
+  "analystRatingsStrongSell": 1
+ }
+]

@@ -1,0 +1,722 @@
+[
+ {
+  "symbol": "ORCL",
+  "date": "2026-12-14",
+  "epsActual": null,
+  "epsEstimated": 1.89,
+  "revenueActual": null,
+  "revenueEstimated": 21325500000,
+  "lastUpdated": "2026-12-07"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2026-09-10",
+  "epsActual": 1.92,
+  "epsEstimated": 1.74,
+  "revenueActual": 19345000000,
+  "revenueEstimated": 19134970000,
+  "lastUpdated": "2026-12-07"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2026-06-10",
+  "epsActual": 2.11,
+  "epsEstimated": 1.96,
+  "revenueActual": 19184000000,
+  "revenueEstimated": 19100840000,
+  "lastUpdated": "2026-10-13"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2026-03-10",
+  "epsActual": 1.79,
+  "epsEstimated": 1.7,
+  "revenueActual": 17190000000,
+  "revenueEstimated": 16925770000,
+  "lastUpdated": "2026-10-13"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2025-12-10",
+  "epsActual": 2.26,
+  "epsEstimated": 1.64,
+  "revenueActual": 16058000000,
+  "revenueEstimated": 16192740000,
+  "lastUpdated": "2026-10-13"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2025-09-09",
+  "epsActual": 1.47,
+  "epsEstimated": 1.48,
+  "revenueActual": 14926000000,
+  "revenueEstimated": 15039481792,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2025-06-11",
+  "epsActual": 1.7,
+  "epsEstimated": 1.64,
+  "revenueActual": 15903000000,
+  "revenueEstimated": 15581749411,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2025-03-10",
+  "epsActual": 1.47,
+  "epsEstimated": 1.49,
+  "revenueActual": 14130000000,
+  "revenueEstimated": 14375389675,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2024-12-09",
+  "epsActual": 1.47,
+  "epsEstimated": 1.48,
+  "revenueActual": 14059000000,
+  "revenueEstimated": 14117796631,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2024-09-09",
+  "epsActual": 1.39,
+  "epsEstimated": 1.33,
+  "revenueActual": 13307000000,
+  "revenueEstimated": 13233301542,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2024-06-11",
+  "epsActual": 1.63,
+  "epsEstimated": 1.65,
+  "revenueActual": 14287000000,
+  "revenueEstimated": 14562253539,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2024-03-11",
+  "epsActual": 1.41,
+  "epsEstimated": 1.38,
+  "revenueActual": 13280000000,
+  "revenueEstimated": 13286481142,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2023-12-11",
+  "epsActual": 1.34,
+  "epsEstimated": 1.32,
+  "revenueActual": 12941000000,
+  "revenueEstimated": 13048000000,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2023-09-11",
+  "epsActual": 1.19,
+  "epsEstimated": 1.14,
+  "revenueActual": 12453000000,
+  "revenueEstimated": 12460000000,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2023-06-12",
+  "epsActual": 1.67,
+  "epsEstimated": 1.58,
+  "revenueActual": 13836000000,
+  "revenueEstimated": 13730300000,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2023-03-09",
+  "epsActual": 1.22,
+  "epsEstimated": 1.2,
+  "revenueActual": 12398000000,
+  "revenueEstimated": 13756200000,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2022-12-12",
+  "epsActual": 1.21,
+  "epsEstimated": 1.17,
+  "revenueActual": 12275000000,
+  "revenueEstimated": 11959280734,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2022-09-12",
+  "epsActual": 1.03,
+  "epsEstimated": 1.07,
+  "revenueActual": 11445000000,
+  "revenueEstimated": 11330148798,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2022-06-13",
+  "epsActual": 1.54,
+  "epsEstimated": 1.37,
+  "revenueActual": 11840000000,
+  "revenueEstimated": 11609519992,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2022-03-10",
+  "epsActual": 1.13,
+  "epsEstimated": 1.18,
+  "revenueActual": 10513000000,
+  "revenueEstimated": 10505668224,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2021-12-09",
+  "epsActual": 1.21,
+  "epsEstimated": 1.11,
+  "revenueActual": 10360000000,
+  "revenueEstimated": 10509700000,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2021-09-13",
+  "epsActual": 1.03,
+  "epsEstimated": 0.97,
+  "revenueActual": 9728000000,
+  "revenueEstimated": 9499105882,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2021-06-15",
+  "epsActual": 1.54,
+  "epsEstimated": 1.31,
+  "revenueActual": 11227000000,
+  "revenueEstimated": 11049400000,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2021-03-10",
+  "epsActual": 1.16,
+  "epsEstimated": 1.11,
+  "revenueActual": 10085000000,
+  "revenueEstimated": 10067800000,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2020-12-10",
+  "epsActual": 1.06,
+  "epsEstimated": 1,
+  "revenueActual": 9800000000,
+  "revenueEstimated": 9359550561,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2020-09-10",
+  "epsActual": 0.93,
+  "epsEstimated": 0.86,
+  "revenueActual": 9367000000,
+  "revenueEstimated": 8604569767,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2020-06-16",
+  "epsActual": 1.2,
+  "epsEstimated": 1.15,
+  "revenueActual": 10439000000,
+  "revenueEstimated": 10004041666,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2020-03-12",
+  "epsActual": 0.97,
+  "epsEstimated": 0.96,
+  "revenueActual": 9796000000,
+  "revenueEstimated": 9695010309,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2019-12-12",
+  "epsActual": 0.9,
+  "epsEstimated": 0.88,
+  "revenueActual": 9614000000,
+  "revenueEstimated": 9507177777,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2019-09-11",
+  "epsActual": 0.81,
+  "epsEstimated": 0.81,
+  "revenueActual": 9218000000,
+  "revenueEstimated": 9218000000,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2019-06-19",
+  "epsActual": 1.16,
+  "epsEstimated": 1.07,
+  "revenueActual": 11136000000,
+  "revenueEstimated": 10272922413,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2019-03-14",
+  "epsActual": 0.87,
+  "epsEstimated": 0.84,
+  "revenueActual": 9614000000,
+  "revenueEstimated": 9282482758,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2018-12-17",
+  "epsActual": 0.8,
+  "epsEstimated": 0.78,
+  "revenueActual": 9562000000,
+  "revenueEstimated": 9322950000,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2018-09-17",
+  "epsActual": 0.71,
+  "epsEstimated": 0.69,
+  "revenueActual": 9193000000,
+  "revenueEstimated": 8934042253,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2018-06-19",
+  "epsActual": 0.99,
+  "epsEstimated": 0.94,
+  "revenueActual": 11251000000,
+  "revenueEstimated": 10457737373,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2018-03-19",
+  "epsActual": 0.83,
+  "epsEstimated": 0.72,
+  "revenueActual": 9771000000,
+  "revenueEstimated": 8393638554,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2017-12-14",
+  "epsActual": 0.7,
+  "epsEstimated": 0.68,
+  "revenueActual": 9621000000,
+  "revenueEstimated": 9315028571,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2017-09-14",
+  "epsActual": 0.62,
+  "epsEstimated": 0.6,
+  "revenueActual": 9187000000,
+  "revenueEstimated": 8810322580,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2017-06-21",
+  "epsActual": 0.89,
+  "epsEstimated": 0.78,
+  "revenueActual": 10892000000,
+  "revenueEstimated": 9546674157,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2017-03-15",
+  "epsActual": 0.69,
+  "epsEstimated": 0.62,
+  "revenueActual": 9205000000,
+  "revenueEstimated": 8271159420,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2016-12-15",
+  "epsActual": 0.61,
+  "epsEstimated": 0.6,
+  "revenueActual": 9035000000,
+  "revenueEstimated": 8886885245,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2016-09-15",
+  "epsActual": 0.55,
+  "epsEstimated": 0.58,
+  "revenueActual": 8595000000,
+  "revenueEstimated": 9063818181,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2016-06-16",
+  "epsActual": 0.81,
+  "epsEstimated": 0.81,
+  "revenueActual": 10594000000,
+  "revenueEstimated": 10724790123,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2016-03-15",
+  "epsActual": 0.64,
+  "epsEstimated": 0.62,
+  "revenueActual": 9012000000,
+  "revenueEstimated": 8730375000,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2015-12-16",
+  "epsActual": 0.63,
+  "epsEstimated": 0.6,
+  "revenueActual": 8993000000,
+  "revenueEstimated": 8564761904,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2015-09-16",
+  "epsActual": 0.53,
+  "epsEstimated": 0.52,
+  "revenueActual": 8448000000,
+  "revenueEstimated": 8288603773,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2015-06-17",
+  "epsActual": 0.78,
+  "epsEstimated": 0.86,
+  "revenueActual": 10706000000,
+  "revenueEstimated": 11804051282,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2015-03-17",
+  "epsActual": 0.68,
+  "epsEstimated": 0.68,
+  "revenueActual": 9327000000,
+  "revenueEstimated": 9327000000,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2014-12-17",
+  "epsActual": 0.69,
+  "epsEstimated": 0.68,
+  "revenueActual": 9598000000,
+  "revenueEstimated": 9457913043,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2014-09-18",
+  "epsActual": 0.62,
+  "epsEstimated": 0.64,
+  "revenueActual": 8596000000,
+  "revenueEstimated": 8873290322,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2014-06-19",
+  "epsActual": 0.92,
+  "epsEstimated": 0.95,
+  "revenueActual": 11320000000,
+  "revenueEstimated": 11689130434,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2014-03-18",
+  "epsActual": 0.68,
+  "epsEstimated": 0.7,
+  "revenueActual": 9307000000,
+  "revenueEstimated": 9581764705,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2013-12-18",
+  "epsActual": 0.69,
+  "epsEstimated": 0.67,
+  "revenueActual": 9275000000,
+  "revenueEstimated": 9007130434,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2013-09-18",
+  "epsActual": 0.59,
+  "epsEstimated": 0.56,
+  "revenueActual": 8372000000,
+  "revenueEstimated": 7946305084,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2013-06-20",
+  "epsActual": 0.87,
+  "epsEstimated": 0.87,
+  "revenueActual": 10947000000,
+  "revenueEstimated": 10947000000,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2013-03-20",
+  "epsActual": 0.65,
+  "epsEstimated": 0.66,
+  "revenueActual": 8958000000,
+  "revenueEstimated": 9095815384,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2012-12-18",
+  "epsActual": 0.64,
+  "epsEstimated": 0.61,
+  "revenueActual": 9094000000,
+  "revenueEstimated": 8667718750,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2012-09-20",
+  "epsActual": 0.53,
+  "epsEstimated": 0.53,
+  "revenueActual": 8181000000,
+  "revenueEstimated": 8181000000,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2012-06-18",
+  "epsActual": 0.82,
+  "epsEstimated": 0.78,
+  "revenueActual": 10916000000,
+  "revenueEstimated": 10383512195,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2012-03-20",
+  "epsActual": 0.62,
+  "epsEstimated": 0.56,
+  "revenueActual": 9039000000,
+  "revenueEstimated": 8164258064,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2011-12-20",
+  "epsActual": 0.54,
+  "epsEstimated": 0.57,
+  "revenueActual": 8792000000,
+  "revenueEstimated": 9280444444,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2011-09-20",
+  "epsActual": 0.48,
+  "epsEstimated": 0.46,
+  "revenueActual": 8374000000,
+  "revenueEstimated": 8025083333,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2011-06-23",
+  "epsActual": 0.75,
+  "epsEstimated": 0.71,
+  "revenueActual": 10775000000,
+  "revenueEstimated": 10200333333,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2011-03-24",
+  "epsActual": 0.54,
+  "epsEstimated": 0.5,
+  "revenueActual": 8764000000,
+  "revenueEstimated": 8114814814,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2010-12-16",
+  "epsActual": 0.51,
+  "epsEstimated": 0.46,
+  "revenueActual": 8582000000,
+  "revenueEstimated": 7740627450,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2010-09-16",
+  "epsActual": 0.42,
+  "epsEstimated": 0.37,
+  "revenueActual": 7502000000,
+  "revenueEstimated": 6608904761,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2010-06-24",
+  "epsActual": 0.6,
+  "epsEstimated": 0.54,
+  "revenueActual": 9505000000,
+  "revenueEstimated": 8554500000,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2010-03-25",
+  "epsActual": 0.38,
+  "epsEstimated": 0.37,
+  "revenueActual": 6404000000,
+  "revenueEstimated": 6235473684,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2009-12-17",
+  "epsActual": 0.39,
+  "epsEstimated": 0.36,
+  "revenueActual": 5858000000,
+  "revenueEstimated": 5407384615,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2009-09-16",
+  "epsActual": 0.3,
+  "epsEstimated": 0.3,
+  "revenueActual": 5054000000,
+  "revenueEstimated": 5054000000,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2009-06-23",
+  "epsActual": 0.46,
+  "epsEstimated": 0.44,
+  "revenueActual": 6861000000,
+  "revenueEstimated": 6562695652,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2009-03-18",
+  "epsActual": 0.35,
+  "epsEstimated": 0.32,
+  "revenueActual": 5453000000,
+  "revenueEstimated": 4985600000,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2008-12-18",
+  "epsActual": 0.34,
+  "epsEstimated": 0.34,
+  "revenueActual": 5607000000,
+  "revenueEstimated": 5607000000,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2008-09-18",
+  "epsActual": 0.29,
+  "epsEstimated": 0.27,
+  "revenueActual": 5331000000,
+  "revenueEstimated": 4963344827,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2008-06-25",
+  "epsActual": 0.47,
+  "epsEstimated": 0.44,
+  "revenueActual": 7239000000,
+  "revenueEstimated": 6776936170,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2008-03-26",
+  "epsActual": 0.3,
+  "epsEstimated": 0.3,
+  "revenueActual": 5349000000,
+  "revenueEstimated": 5349000000,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2007-12-19",
+  "epsActual": 0.31,
+  "epsEstimated": 0.27,
+  "revenueActual": 5313000000,
+  "revenueEstimated": 4627451612,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2007-09-20",
+  "epsActual": 0.22,
+  "epsEstimated": 0.21,
+  "revenueActual": 4529000000,
+  "revenueEstimated": 4323136363,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2007-06-26",
+  "epsActual": 0.37,
+  "epsEstimated": 0.35,
+  "revenueActual": 5829000000,
+  "revenueEstimated": 5512972972,
+  "lastUpdated": "2026-01-26"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2007-03-20",
+  "epsActual": 0.25,
+  "epsEstimated": 0.23,
+  "revenueActual": 4414000000,
+  "revenueEstimated": 4060880000,
+  "lastUpdated": "2026-01-26"
+ }
+]

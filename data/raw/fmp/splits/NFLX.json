@@ -1,0 +1,23 @@
+[
+ {
+  "symbol": "NFLX",
+  "date": "2025-11-17",
+  "numerator": 10,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2015-07-15",
+  "numerator": 7,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2004-02-12",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ }
+]

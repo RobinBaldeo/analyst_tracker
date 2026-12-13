@@ -1,0 +1,65 @@
+[
+ {
+  "symbol": "AMAT",
+  "date": "2002-04-17",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "AMAT",
+  "date": "2000-03-16",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "AMAT",
+  "date": "1997-10-14",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "AMAT",
+  "date": "1995-10-13",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "AMAT",
+  "date": "1993-10-06",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "AMAT",
+  "date": "1992-04-07",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "AMAT",
+  "date": "1986-05-16",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "AMAT",
+  "date": "1981-02-06",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "AMAT",
+  "date": "1980-04-02",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ }
+]

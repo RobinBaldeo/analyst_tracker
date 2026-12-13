@@ -1,0 +1,722 @@
+[
+ {
+  "symbol": "BRK-B",
+  "date": "2027-03-01",
+  "epsActual": null,
+  "epsEstimated": 5.38,
+  "revenueActual": null,
+  "revenueEstimated": 105177700000,
+  "lastUpdated": "2026-12-02"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2026-11-07",
+  "epsActual": 10.33,
+  "epsEstimated": 5.91,
+  "revenueActual": 105647000000,
+  "revenueEstimated": 100958700000,
+  "lastUpdated": "2026-12-06"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2026-08-08",
+  "epsActual": 6.02,
+  "epsEstimated": 5.13,
+  "revenueActual": 101808000000,
+  "revenueEstimated": 96522970000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2026-05-02",
+  "epsActual": 5.25,
+  "epsEstimated": 5.08,
+  "revenueActual": 93675000000,
+  "revenueEstimated": 92910350000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2026-03-02",
+  "epsActual": 4.73,
+  "epsEstimated": 5.51,
+  "revenueActual": 100667000000,
+  "revenueEstimated": 96975130000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2025-11-03",
+  "epsActual": 14.28,
+  "epsEstimated": 5.72,
+  "revenueActual": 94972000000,
+  "revenueEstimated": 95623290000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2025-08-02",
+  "epsActual": 5.17,
+  "epsEstimated": 5.01,
+  "revenueActual": 92515000000,
+  "revenueEstimated": 91963350000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2025-05-03",
+  "epsActual": 4.47,
+  "epsEstimated": 4.72,
+  "revenueActual": 83290000000,
+  "revenueEstimated": 90828850000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2025-02-22",
+  "epsActual": 6.74,
+  "epsEstimated": 4.22,
+  "revenueActual": 94916000000,
+  "revenueEstimated": 92157380000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2024-11-02",
+  "epsActual": 4.68,
+  "epsEstimated": 4.51,
+  "revenueActual": 92995000000,
+  "revenueEstimated": 92231320000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2024-08-03",
+  "epsActual": 5.38,
+  "epsEstimated": 4.81,
+  "revenueActual": 93653000000,
+  "revenueEstimated": 91092620000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2024-05-06",
+  "epsActual": 5.2,
+  "epsEstimated": 4.58,
+  "revenueActual": 89869000000,
+  "revenueEstimated": 87043970000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2024-02-24",
+  "epsActual": 3.92,
+  "epsEstimated": 3.97,
+  "revenueActual": 93376000000,
+  "revenueEstimated": 88422320000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2023-11-07",
+  "epsActual": 4.96,
+  "epsEstimated": 4.59,
+  "revenueActual": 93210000000,
+  "revenueEstimated": 89182200000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2023-08-04",
+  "epsActual": 4.62,
+  "epsEstimated": 3.87,
+  "revenueActual": 92503000000,
+  "revenueEstimated": 82122450000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2023-05-06",
+  "epsActual": 3.69,
+  "epsEstimated": 3.5,
+  "revenueActual": 85393000000,
+  "revenueEstimated": 83384560000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2023-02-25",
+  "epsActual": 3.06,
+  "epsEstimated": 3.63,
+  "revenueActual": 78165000000,
+  "revenueEstimated": 79837460000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2022-11-05",
+  "epsActual": 3.53,
+  "epsEstimated": 2.67,
+  "revenueActual": 76934000000,
+  "revenueEstimated": 77682880000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2022-08-06",
+  "epsActual": 4.21,
+  "epsEstimated": 3.33,
+  "revenueActual": 76180000000,
+  "revenueEstimated": 73537000000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2022-04-30",
+  "epsActual": 3.18,
+  "epsEstimated": 2.8,
+  "revenueActual": 70843000000,
+  "revenueEstimated": 59490510000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2022-02-28",
+  "epsActual": 3.27,
+  "epsEstimated": 2.88,
+  "revenueActual": 71798000000,
+  "revenueEstimated": 69096800000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2021-11-07",
+  "epsActual": 2.87,
+  "epsEstimated": 2.99,
+  "revenueActual": 70583000000,
+  "revenueEstimated": 69760300000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2021-08-06",
+  "epsActual": 2.93,
+  "epsEstimated": 2.6,
+  "revenueActual": 69114000000,
+  "revenueEstimated": 77130500000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2021-05-01",
+  "epsActual": 3.05,
+  "epsEstimated": 2.53,
+  "revenueActual": 64599000000,
+  "revenueEstimated": 55850190000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2021-02-27",
+  "epsActual": 2.15,
+  "epsEstimated": 2.27,
+  "revenueActual": 64381000000,
+  "revenueEstimated": 109218800000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2020-11-07",
+  "epsActual": 2.3,
+  "epsEstimated": 2.42,
+  "revenueActual": 63024000000,
+  "revenueEstimated": 64296700000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2020-08-08",
+  "epsActual": 2.28,
+  "epsEstimated": 2.24,
+  "revenueActual": 56840000000,
+  "revenueEstimated": 116033000000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2020-05-02",
+  "epsActual": 2.41,
+  "epsEstimated": 2.51,
+  "revenueActual": 61265000000,
+  "revenueEstimated": 63705840000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2020-02-22",
+  "epsActual": 1.81,
+  "epsEstimated": 2.34,
+  "revenueActual": 96678000000,
+  "revenueEstimated": 80173570000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2019-11-03",
+  "epsActual": 3.07,
+  "epsEstimated": 2.84,
+  "revenueActual": 75898000000,
+  "revenueEstimated": 59710180000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2019-08-03",
+  "epsActual": 2.5,
+  "epsEstimated": 2.58,
+  "revenueActual": 73646000000,
+  "revenueEstimated": 65570030000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2019-05-04",
+  "epsActual": 2.26,
+  "epsEstimated": 2.29,
+  "revenueActual": 81000000000,
+  "revenueEstimated": 61472910000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2019-02-23",
+  "epsActual": 2.32,
+  "epsEstimated": 1.85,
+  "revenueActual": 28206000000,
+  "revenueEstimated": 47527200000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2018-11-03",
+  "epsActual": 2.79,
+  "epsEstimated": 2.49,
+  "revenueActual": 78156000000,
+  "revenueEstimated": 55805420000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2018-08-04",
+  "epsActual": 2.79,
+  "epsEstimated": 2.24,
+  "revenueActual": 68562000000,
+  "revenueEstimated": 46927680000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2018-05-05",
+  "epsActual": 2.14,
+  "epsEstimated": 2.07,
+  "revenueActual": 50458000000,
+  "revenueEstimated": 56495650000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2018-02-24",
+  "epsActual": 1.35,
+  "epsEstimated": 1.76,
+  "revenueActual": 61030000000,
+  "revenueEstimated": 72629650000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2017-11-03",
+  "epsActual": 1.4,
+  "epsEstimated": 1.58,
+  "revenueActual": 60469000000,
+  "revenueEstimated": 67420250000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2017-08-04",
+  "epsActual": 1.67,
+  "epsEstimated": 1.88,
+  "revenueActual": 57892000000,
+  "revenueEstimated": 63942880000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2017-05-05",
+  "epsActual": 1.44,
+  "epsEstimated": 1.76,
+  "revenueActual": 64651000000,
+  "revenueEstimated": 77039180000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2017-02-25",
+  "epsActual": 1.78,
+  "epsEstimated": 1.83,
+  "revenueActual": 56590000000,
+  "revenueEstimated": 59248770000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2016-11-04",
+  "epsActual": 1.97,
+  "epsEstimated": 1.99,
+  "revenueActual": 58610000000,
+  "revenueEstimated": 59661650000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2016-08-05",
+  "epsActual": 1.87,
+  "epsEstimated": 1.86,
+  "revenueActual": 54440000000,
+  "revenueEstimated": 54167200000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2016-05-06",
+  "epsActual": 1.52,
+  "epsEstimated": 1.81,
+  "revenueActual": 53213000000,
+  "revenueEstimated": 60799060000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2016-02-27",
+  "epsActual": 1.9,
+  "epsEstimated": 1.75,
+  "revenueActual": 51226000000,
+  "revenueEstimated": 47378290000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2015-11-06",
+  "epsActual": 1.85,
+  "epsEstimated": 1.85,
+  "revenueActual": 59753000000,
+  "revenueEstimated": 58989000000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2015-08-07",
+  "epsActual": 1.58,
+  "epsEstimated": 2.03,
+  "revenueActual": 51542000000,
+  "revenueEstimated": 62755000000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2015-05-01",
+  "epsActual": 1.72,
+  "epsEstimated": 1.62,
+  "revenueActual": 47326000000,
+  "revenueEstimated": 45641280000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2015-02-28",
+  "epsActual": 1.61,
+  "epsEstimated": 1.77,
+  "revenueActual": 48402000000,
+  "revenueEstimated": 52621400000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2014-11-07",
+  "epsActual": 1.92,
+  "epsEstimated": 1.68,
+  "revenueActual": 50941000000,
+  "revenueEstimated": 43884860000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2014-08-01",
+  "epsActual": 2634,
+  "epsEstimated": 2329.96,
+  "revenueActual": 49607000000,
+  "revenueEstimated": 46714100000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2014-05-02",
+  "epsActual": 2149,
+  "epsEstimated": 2172.04,
+  "revenueActual": 45217000000,
+  "revenueEstimated": 45935140000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2014-03-01",
+  "epsActual": 2297,
+  "epsEstimated": 1.42,
+  "revenueActual": 46535000000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2013-11-01",
+  "epsActual": 2228,
+  "epsEstimated": 2402.23,
+  "revenueActual": 46114000000,
+  "revenueEstimated": 49916550000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2013-08-02",
+  "epsActual": 2385,
+  "epsEstimated": 1954.06,
+  "revenueActual": 44232000000,
+  "revenueEstimated": 40254250000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2013-05-03",
+  "epsActual": 2302,
+  "epsEstimated": 1689,
+  "revenueActual": 42661000000,
+  "revenueEstimated": 37129220000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2013-03-01",
+  "epsActual": 1704,
+  "epsEstimated": 1755.12,
+  "revenueActual": 44720000000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2012-11-02",
+  "epsActual": 2057,
+  "epsEstimated": 2062.56,
+  "revenueActual": 41168000000,
+  "revenueEstimated": 41160660000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2012-08-03",
+  "epsActual": 1875,
+  "epsEstimated": 1301.28,
+  "revenueActual": 39614000000,
+  "revenueEstimated": 28232580000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2012-05-04",
+  "epsActual": 1615,
+  "epsEstimated": 1779.89,
+  "revenueActual": 37144000000,
+  "revenueEstimated": 41680960000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2012-02-27",
+  "epsActual": 1615,
+  "epsEstimated": 1850.67,
+  "revenueActual": 37955000000,
+  "revenueEstimated": 42788310000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2011-11-04",
+  "epsActual": 1380,
+  "epsEstimated": 1283,
+  "revenueActual": 33739000000,
+  "revenueEstimated": 24101970000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2011-08-05",
+  "epsActual": 1640,
+  "epsEstimated": 1663.67,
+  "revenueActual": 38274000000,
+  "revenueEstimated": 73018300000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2011-05-06",
+  "epsActual": 915,
+  "epsEstimated": 1163,
+  "revenueActual": 33720000000,
+  "revenueEstimated": 19613000000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2011-02-26",
+  "epsActual": 1826,
+  "epsEstimated": 1557.34,
+  "revenueActual": 36165000000,
+  "revenueEstimated": 15720050000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2010-11-05",
+  "epsActual": 1692,
+  "epsEstimated": 1661.34,
+  "revenueActual": 36274000000,
+  "revenueEstimated": 17248840000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2010-08-06",
+  "epsActual": 1200,
+  "epsEstimated": 854.88,
+  "revenueActual": 31709000000,
+  "revenueEstimated": 16221760000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2010-05-07",
+  "epsActual": 1390,
+  "epsEstimated": 813.66,
+  "revenueActual": 32037000000,
+  "revenueEstimated": 11469060000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2010-02-27",
+  "epsActual": 1308,
+  "epsEstimated": 1208.33,
+  "revenueActual": 30198000000,
+  "revenueEstimated": 15120630000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2009-11-06",
+  "epsActual": 1325,
+  "epsEstimated": 1308.25,
+  "revenueActual": 29904000000,
+  "revenueEstimated": 15970870000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2009-08-07",
+  "epsActual": 1147,
+  "epsEstimated": 1238.38,
+  "revenueActual": 29607000000,
+  "revenueEstimated": 16737160000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2009-05-08",
+  "epsActual": 1100,
+  "epsEstimated": 1443,
+  "revenueActual": 22784000000,
+  "revenueEstimated": 17711480000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2009-02-25",
+  "epsActual": 2175,
+  "epsEstimated": 1486.5,
+  "revenueActual": 29199000000,
+  "revenueEstimated": 14561210000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2008-11-07",
+  "epsActual": 1336,
+  "epsEstimated": 1429.19,
+  "revenueActual": 29435000000,
+  "revenueEstimated": 18452540000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2008-08-08",
+  "epsActual": 1465,
+  "epsEstimated": 1370.33,
+  "revenueActual": 29829000000,
+  "revenueEstimated": 16134610000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2008-05-02",
+  "epsActual": 1247,
+  "epsEstimated": 1476.98,
+  "revenueActual": 26816000000,
+  "revenueEstimated": 17058270000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2008-02-29",
+  "epsActual": 1518,
+  "epsEstimated": 1606,
+  "revenueActual": 28470000000,
+  "revenueEstimated": 16001230000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2007-11-02",
+  "epsActual": 1655,
+  "epsEstimated": 1509.33,
+  "revenueActual": 29873000000,
+  "revenueEstimated": 13635430000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2007-08-03",
+  "epsActual": 1625,
+  "epsEstimated": 1457.78,
+  "revenueActual": 27024000000,
+  "revenueEstimated": 13065130000,
+  "lastUpdated": "2026-11-10"
+ },
+ {
+  "symbol": "BRK-B",
+  "date": "2007-05-04",
+  "epsActual": 1434,
+  "epsEstimated": 1447.22,
+  "revenueActual": 32774000000,
+  "revenueEstimated": 13343790000,
+  "lastUpdated": "2026-11-10"
+ }
+]

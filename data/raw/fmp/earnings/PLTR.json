@@ -1,0 +1,290 @@
+[
+ {
+  "symbol": "PLTR",
+  "date": "2027-02-01",
+  "epsActual": null,
+  "epsEstimated": 0.52,
+  "revenueActual": null,
+  "revenueEstimated": 2674493000,
+  "lastUpdated": "2026-12-01"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2026-11-02",
+  "epsActual": 0.44,
+  "epsEstimated": 0.4061,
+  "revenueActual": 2313411000,
+  "revenueEstimated": 2177298000,
+  "lastUpdated": "2026-12-01"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2026-08-03",
+  "epsActual": 0.41,
+  "epsEstimated": 0.3446,
+  "revenueActual": 1935464000,
+  "revenueEstimated": 1812280000,
+  "lastUpdated": "2026-11-03"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2026-05-04",
+  "epsActual": 0.33,
+  "epsEstimated": 0.29,
+  "revenueActual": 1632583000,
+  "revenueEstimated": 1542340000,
+  "lastUpdated": "2026-08-04"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2026-02-02",
+  "epsActual": 0.25,
+  "epsEstimated": 0.2302,
+  "revenueActual": 1406802000,
+  "revenueEstimated": 1341029000,
+  "lastUpdated": "2026-05-02"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2025-11-03",
+  "epsActual": 0.21,
+  "epsEstimated": 0.1679,
+  "revenueActual": 1181092000,
+  "revenueEstimated": 1091837803,
+  "lastUpdated": "2026-02-03"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2025-08-04",
+  "epsActual": 0.16,
+  "epsEstimated": 0.1382,
+  "revenueActual": 1003697000,
+  "revenueEstimated": 937698232,
+  "lastUpdated": "2025-11-04"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2025-05-05",
+  "epsActual": 0.13,
+  "epsEstimated": 0.1286,
+  "revenueActual": 883855000,
+  "revenueEstimated": 862173813,
+  "lastUpdated": "2025-08-27"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2025-02-03",
+  "epsActual": 0.14,
+  "epsEstimated": 0.11,
+  "revenueActual": 827519000,
+  "revenueEstimated": 869273380,
+  "lastUpdated": "2025-08-27"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2024-11-04",
+  "epsActual": 0.1,
+  "epsEstimated": 0.09064,
+  "revenueActual": 725516000,
+  "revenueEstimated": 705111871,
+  "lastUpdated": "2025-08-27"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2024-08-05",
+  "epsActual": 0.09,
+  "epsEstimated": 0.0805,
+  "revenueActual": 678134000,
+  "revenueEstimated": 653229050,
+  "lastUpdated": "2025-08-27"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2024-05-06",
+  "epsActual": 0.08,
+  "epsEstimated": 0.07728,
+  "revenueActual": 634338000,
+  "revenueEstimated": 615396074,
+  "lastUpdated": "2025-08-27"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2024-02-05",
+  "epsActual": 0.08,
+  "epsEstimated": 0.07563,
+  "revenueActual": 608350000,
+  "revenueEstimated": 602875005,
+  "lastUpdated": "2025-08-27"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2023-11-02",
+  "epsActual": 0.07,
+  "epsEstimated": 0.06,
+  "revenueActual": 558159000,
+  "revenueEstimated": 555360000,
+  "lastUpdated": "2025-08-27"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2023-08-07",
+  "epsActual": 0.05,
+  "epsEstimated": 0.05,
+  "revenueActual": 533317000,
+  "revenueEstimated": 532710000,
+  "lastUpdated": "2025-08-27"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2023-05-08",
+  "epsActual": 0.05,
+  "epsEstimated": 0.03986,
+  "revenueActual": 525186000,
+  "revenueEstimated": 505600000,
+  "lastUpdated": "2025-08-27"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2023-02-13",
+  "epsActual": 0.04,
+  "epsEstimated": 0.02662,
+  "revenueActual": 508624000,
+  "revenueEstimated": 502580874,
+  "lastUpdated": "2025-08-27"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2022-11-07",
+  "epsActual": 0.01,
+  "epsEstimated": 0.01618,
+  "revenueActual": 477880000,
+  "revenueEstimated": 474763702,
+  "lastUpdated": "2025-08-27"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2022-08-08",
+  "epsActual": -0.01,
+  "epsEstimated": -0.00429,
+  "revenueActual": 473010000,
+  "revenueEstimated": 469086386,
+  "lastUpdated": "2025-08-27"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2022-05-09",
+  "epsActual": 0.02,
+  "epsEstimated": 0.037,
+  "revenueActual": 446357000,
+  "revenueEstimated": 443415393,
+  "lastUpdated": "2025-08-27"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2022-02-17",
+  "epsActual": 0.02,
+  "epsEstimated": 0.03575,
+  "revenueActual": 432867000,
+  "revenueEstimated": 417667268,
+  "lastUpdated": "2025-08-27"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2021-11-09",
+  "epsActual": 0.04,
+  "epsEstimated": 0.03657,
+  "revenueActual": 392146000,
+  "revenueEstimated": 385020000,
+  "lastUpdated": "2025-08-27"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2021-08-12",
+  "epsActual": 0.04,
+  "epsEstimated": 0.0354,
+  "revenueActual": 375642000,
+  "revenueEstimated": 352290000,
+  "lastUpdated": "2025-08-27"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2021-05-11",
+  "epsActual": 0.04,
+  "epsEstimated": 0.03667,
+  "revenueActual": 341234000,
+  "revenueEstimated": 341234000,
+  "lastUpdated": "2025-08-27"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2021-02-16",
+  "epsActual": 0.07,
+  "epsEstimated": 0.02411,
+  "revenueActual": 322091000,
+  "revenueEstimated": 322090999,
+  "lastUpdated": "2025-08-27"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2020-11-12",
+  "epsActual": 0.09,
+  "epsEstimated": 0.0196,
+  "revenueActual": 289366000,
+  "revenueEstimated": 651073499,
+  "lastUpdated": "2025-08-27"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2020-09-30",
+  "epsActual": -0.12199,
+  "epsEstimated": null,
+  "revenueActual": 251889000,
+  "revenueEstimated": null,
+  "lastUpdated": "2025-08-27"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2020-03-31",
+  "epsActual": -0.05994,
+  "epsEstimated": null,
+  "revenueActual": 229327000,
+  "revenueEstimated": null,
+  "lastUpdated": "2025-08-27"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2019-12-31",
+  "epsActual": -0.17596,
+  "epsEstimated": null,
+  "revenueActual": 229358000,
+  "revenueEstimated": null,
+  "lastUpdated": "2025-08-27"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2019-09-30",
+  "epsActual": -0.15446,
+  "epsEstimated": null,
+  "revenueActual": 190541000,
+  "revenueEstimated": null,
+  "lastUpdated": "2025-08-27"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2019-06-30",
+  "epsActual": -0.23462,
+  "epsEstimated": null,
+  "revenueActual": 176320000,
+  "revenueEstimated": null,
+  "lastUpdated": "2025-08-27"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2019-03-31",
+  "epsActual": -0.24541,
+  "epsEstimated": null,
+  "revenueActual": 161328000,
+  "revenueEstimated": null,
+  "lastUpdated": "2025-08-27"
+ }
+]

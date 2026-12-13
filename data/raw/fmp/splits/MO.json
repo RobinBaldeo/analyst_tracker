@@ -1,0 +1,51 @@
+[
+ {
+  "symbol": "MO",
+  "date": "1997-04-11",
+  "numerator": 3,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "MO",
+  "date": "1989-10-11",
+  "numerator": 4,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "MO",
+  "date": "1986-04-11",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "MO",
+  "date": "1979-06-01",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "MO",
+  "date": "1974-06-03",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "MO",
+  "date": "1969-05-22",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "MO",
+  "date": "1966-05-19",
+  "numerator": 3,
+  "denominator": 1,
+  "splitType": "stock-split"
+ }
+]

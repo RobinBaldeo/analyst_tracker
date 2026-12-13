@@ -1,0 +1,722 @@
+[
+ {
+  "symbol": "CVX",
+  "date": "2027-01-29",
+  "epsActual": null,
+  "epsEstimated": 5.64,
+  "revenueActual": null,
+  "revenueEstimated": 67188460000,
+  "lastUpdated": "2026-12-07"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2026-10-30",
+  "epsActual": 5.28,
+  "epsEstimated": 4.87,
+  "revenueActual": 67798000000,
+  "revenueEstimated": 61817520000,
+  "lastUpdated": "2026-12-03"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2026-07-31",
+  "epsActual": 6.06,
+  "epsEstimated": 5.55,
+  "revenueActual": 70055000000,
+  "revenueEstimated": 62720790000,
+  "lastUpdated": "2026-10-31"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2026-05-01",
+  "epsActual": 1.41,
+  "epsEstimated": 1,
+  "revenueActual": 48607000000,
+  "revenueEstimated": 51861200000,
+  "lastUpdated": "2026-08-01"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2026-01-30",
+  "epsActual": 1.52,
+  "epsEstimated": 1.41,
+  "revenueActual": 46873000000,
+  "revenueEstimated": 46790710000,
+  "lastUpdated": "2026-04-30"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2025-10-31",
+  "epsActual": 1.85,
+  "epsEstimated": 1.69,
+  "revenueActual": 48169000000,
+  "revenueEstimated": 48944756181,
+  "lastUpdated": "2026-01-31"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2025-08-01",
+  "epsActual": 1.77,
+  "epsEstimated": 1.73,
+  "revenueActual": 44375000000,
+  "revenueEstimated": 43865127937,
+  "lastUpdated": "2025-11-01"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2025-05-02",
+  "epsActual": 2.18,
+  "epsEstimated": 2.16,
+  "revenueActual": 47610000000,
+  "revenueEstimated": 48249315794,
+  "lastUpdated": "2025-08-01"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2025-01-31",
+  "epsActual": 2.06,
+  "epsEstimated": 2.42,
+  "revenueActual": 52226000000,
+  "revenueEstimated": 46599277088,
+  "lastUpdated": "2025-05-01"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2024-11-01",
+  "epsActual": 2.51,
+  "epsEstimated": 2.42,
+  "revenueActual": 48926000000,
+  "revenueEstimated": 48862710294,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2024-08-02",
+  "epsActual": 2.55,
+  "epsEstimated": 2.93,
+  "revenueActual": 49574000000,
+  "revenueEstimated": 50660336301,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2024-04-26",
+  "epsActual": 2.93,
+  "epsEstimated": 2.87,
+  "revenueActual": 46580000000,
+  "revenueEstimated": 48418607624,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2024-02-02",
+  "epsActual": 3.45,
+  "epsEstimated": 3.29,
+  "revenueActual": 48933000000,
+  "revenueEstimated": 47170300000,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2023-10-27",
+  "epsActual": 3.05,
+  "epsEstimated": 3.75,
+  "revenueActual": 51922000000,
+  "revenueEstimated": 47789500000,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2023-07-28",
+  "epsActual": 3.08,
+  "epsEstimated": 2.97,
+  "revenueActual": 47216000000,
+  "revenueEstimated": 43480800000,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2023-04-28",
+  "epsActual": 3.55,
+  "epsEstimated": 3.41,
+  "revenueActual": 48842000000,
+  "revenueEstimated": 47886700000,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2023-01-27",
+  "epsActual": 4.09,
+  "epsEstimated": 4.38,
+  "revenueActual": 54523000000,
+  "revenueEstimated": 52675239250,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2022-10-28",
+  "epsActual": 5.56,
+  "epsEstimated": 4.81,
+  "revenueActual": 63508000000,
+  "revenueEstimated": 60263093143,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2022-07-29",
+  "epsActual": 5.82,
+  "epsEstimated": 5.1,
+  "revenueActual": 65372000000,
+  "revenueEstimated": 58658000000,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2022-04-29",
+  "epsActual": 3.36,
+  "epsEstimated": 3.27,
+  "revenueActual": 52314000000,
+  "revenueEstimated": 47947333333,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2022-01-28",
+  "epsActual": 2.56,
+  "epsEstimated": 3.12,
+  "revenueActual": 45861000000,
+  "revenueEstimated": 45336889125,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2021-10-29",
+  "epsActual": 2.96,
+  "epsEstimated": 2.21,
+  "revenueActual": 42552000000,
+  "revenueEstimated": 40403600000,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2021-07-30",
+  "epsActual": 1.71,
+  "epsEstimated": 1.59,
+  "revenueActual": 36117000000,
+  "revenueEstimated": 37597000000,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2021-04-30",
+  "epsActual": 0.9,
+  "epsEstimated": 0.9,
+  "revenueActual": 31076000000,
+  "revenueEstimated": 30483200000,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2021-01-29",
+  "epsActual": -0.01,
+  "epsEstimated": 0.08,
+  "revenueActual": 24843000000,
+  "revenueEstimated": 47911500000,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2020-10-30",
+  "epsActual": 0.11,
+  "epsEstimated": -0.29,
+  "revenueActual": 23997000000,
+  "revenueEstimated": 60016090909,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2020-07-31",
+  "epsActual": -1.59,
+  "epsEstimated": -0.93,
+  "revenueActual": 15926000000,
+  "revenueEstimated": 10711100542,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2020-05-01",
+  "epsActual": 1.29,
+  "epsEstimated": 0.64,
+  "revenueActual": 29705000000,
+  "revenueEstimated": 25542750683,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2020-01-31",
+  "epsActual": 1.49,
+  "epsEstimated": 1.47,
+  "revenueActual": 34574000000,
+  "revenueEstimated": 33745100671,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2019-11-01",
+  "epsActual": 1.55,
+  "epsEstimated": 1.45,
+  "revenueActual": 34779000000,
+  "revenueEstimated": 32483741935,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2019-08-02",
+  "epsActual": 1.77,
+  "epsEstimated": 1.8,
+  "revenueActual": 36323000000,
+  "revenueEstimated": 36944745762,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2019-04-26",
+  "epsActual": 1.39,
+  "epsEstimated": 1.3,
+  "revenueActual": 34189000000,
+  "revenueEstimated": 30445646258,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2019-02-01",
+  "epsActual": 1.95,
+  "epsEstimated": 1.87,
+  "revenueActual": 40338000000,
+  "revenueEstimated": 38307189743,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2018-11-02",
+  "epsActual": 2.11,
+  "epsEstimated": 2.06,
+  "revenueActual": 42105000000,
+  "revenueEstimated": 41185355450,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2018-07-27",
+  "epsActual": 1.78,
+  "epsEstimated": 2.09,
+  "revenueActual": 40491000000,
+  "revenueEstimated": 47736539325,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2018-04-27",
+  "epsActual": 1.9,
+  "epsEstimated": 1.48,
+  "revenueActual": 35968000000,
+  "revenueEstimated": 28026526315,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2018-02-02",
+  "epsActual": 0.73,
+  "epsEstimated": 1.27,
+  "revenueActual": 36381000000,
+  "revenueEstimated": 61962444444,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2017-10-27",
+  "epsActual": 0.85,
+  "epsEstimated": 0.98,
+  "revenueActual": 33892000000,
+  "revenueEstimated": 39301458823,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2017-07-28",
+  "epsActual": 0.91,
+  "epsEstimated": 0.86,
+  "revenueActual": 32877000000,
+  "revenueEstimated": 30960945054,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2017-04-28",
+  "epsActual": 1.23,
+  "epsEstimated": 0.85,
+  "revenueActual": 31524000000,
+  "revenueEstimated": 21927902439,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2017-01-27",
+  "epsActual": 0.21,
+  "epsEstimated": 0.64,
+  "revenueActual": 30142000000,
+  "revenueEstimated": 92089904761,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2016-10-28",
+  "epsActual": 0.49,
+  "epsEstimated": 0.37,
+  "revenueActual": 29159000000,
+  "revenueEstimated": 22035387755,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2016-07-29",
+  "epsActual": 0.48,
+  "epsEstimated": 0.31,
+  "revenueActual": 27844000000,
+  "revenueEstimated": 25589942857,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2016-04-29",
+  "epsActual": -0.39,
+  "epsEstimated": -0.18,
+  "revenueActual": 23070000000,
+  "revenueEstimated": 39893090909,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2016-01-29",
+  "epsActual": -0.31,
+  "epsEstimated": 0.48,
+  "revenueActual": 28014000000,
+  "revenueEstimated": 50246615384,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2015-10-30",
+  "epsActual": 1.09,
+  "epsEstimated": 0.76,
+  "revenueActual": 32767000000,
+  "revenueEstimated": 20280786885,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2015-07-31",
+  "epsActual": 0.3,
+  "epsEstimated": 1.13,
+  "revenueActual": 36829000000,
+  "revenueEstimated": 51515180722,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2015-05-01",
+  "epsActual": 1.37,
+  "epsEstimated": 0.74,
+  "revenueActual": 32315000000,
+  "revenueEstimated": 23948074766,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2015-01-30",
+  "epsActual": 1.85,
+  "epsEstimated": 1.63,
+  "revenueActual": 42111000000,
+  "revenueEstimated": 36714648648,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2014-10-31",
+  "epsActual": 2.95,
+  "epsEstimated": 2.55,
+  "revenueActual": 51822000000,
+  "revenueEstimated": 44720949152,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2014-08-01",
+  "epsActual": 2.98,
+  "epsEstimated": 2.66,
+  "revenueActual": 55583000000,
+  "revenueEstimated": 49677731543,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2014-05-02",
+  "epsActual": 2.36,
+  "epsEstimated": 2.51,
+  "revenueActual": 50978000000,
+  "revenueEstimated": 54114961864,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2014-01-31",
+  "epsActual": 2.57,
+  "epsEstimated": 2.57,
+  "revenueActual": 53950000000,
+  "revenueEstimated": 54010000000,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2013-11-01",
+  "epsActual": 2.57,
+  "epsEstimated": 2.71,
+  "revenueActual": 56603000000,
+  "revenueEstimated": 59776062256,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2013-08-02",
+  "epsActual": 2.77,
+  "epsEstimated": 2.96,
+  "revenueActual": 55307000000,
+  "revenueEstimated": 58980938628,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2013-04-26",
+  "epsActual": 3.18,
+  "epsEstimated": 3.08,
+  "revenueActual": 54296000000,
+  "revenueEstimated": 52661220125,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2013-02-01",
+  "epsActual": 3.27,
+  "epsEstimated": 3.03,
+  "revenueActual": 54307000000,
+  "revenueEstimated": 52085422018,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2012-11-02",
+  "epsActual": 2.57,
+  "epsEstimated": 2.83,
+  "revenueActual": 55660000000,
+  "revenueEstimated": 61518914396,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2012-07-27",
+  "epsActual": 3.56,
+  "epsEstimated": 3.24,
+  "revenueActual": 59780000000,
+  "revenueEstimated": 54194460674,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2012-04-27",
+  "epsActual": 3.17,
+  "epsEstimated": 3.26,
+  "revenueActual": 58896000000,
+  "revenueEstimated": 60689476340,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2012-01-27",
+  "epsActual": 2.58,
+  "epsEstimated": 2.84,
+  "revenueActual": 58418000000,
+  "revenueEstimated": 63874682170,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2011-10-28",
+  "epsActual": 3.92,
+  "epsEstimated": 3.48,
+  "revenueActual": 62205000000,
+  "revenueEstimated": 54384765306,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2011-07-29",
+  "epsActual": 3.85,
+  "epsEstimated": 3.56,
+  "revenueActual": 67066000000,
+  "revenueEstimated": 61649028571,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2011-04-29",
+  "epsActual": 3.09,
+  "epsEstimated": 3.01,
+  "revenueActual": 58654000000,
+  "revenueEstimated": 56899715210,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2011-01-28",
+  "epsActual": 2.44,
+  "epsEstimated": 2.41,
+  "revenueActual": 52517000000,
+  "revenueEstimated": 51214475409,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2010-10-29",
+  "epsActual": 1.87,
+  "epsEstimated": 2.15,
+  "revenueActual": 48476000000,
+  "revenueEstimated": 55824117647,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2010-07-30",
+  "epsActual": 2.7,
+  "epsEstimated": 2.44,
+  "revenueActual": 51354000000,
+  "revenueEstimated": 46134977777,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2010-04-30",
+  "epsActual": 2.36,
+  "epsEstimated": 1.94,
+  "revenueActual": 46944000000,
+  "revenueEstimated": 38422686440,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2010-01-29",
+  "epsActual": 1.53,
+  "epsEstimated": 1.7,
+  "revenueActual": 47778000000,
+  "revenueEstimated": 52875555555,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2009-10-30",
+  "epsActual": 1.72,
+  "epsEstimated": 1.47,
+  "revenueActual": 168320000000,
+  "revenueEstimated": 38613139534,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2009-07-31",
+  "epsActual": 0.87,
+  "epsEstimated": 0.95,
+  "revenueActual": 39470000000,
+  "revenueEstimated": 43292701149,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2009-05-01",
+  "epsActual": 0.72,
+  "epsEstimated": 0.81,
+  "revenueActual": 35519000000,
+  "revenueEstimated": 39360375000,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2009-01-30",
+  "epsActual": 2.13,
+  "epsEstimated": 1.81,
+  "revenueActual": 45203000000,
+  "revenueEstimated": 36663122065,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2008-10-31",
+  "epsActual": 3.85,
+  "epsEstimated": 3.25,
+  "revenueActual": 77194000000,
+  "revenueEstimated": 64317922077,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2008-08-01",
+  "epsActual": 2.9,
+  "epsEstimated": 3.03,
+  "revenueActual": 81426000000,
+  "revenueEstimated": 84591331034,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2008-05-02",
+  "epsActual": 2.48,
+  "epsEstimated": 2.41,
+  "revenueActual": 64702000000,
+  "revenueEstimated": 62833947580,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2008-02-01",
+  "epsActual": 2.25,
+  "epsEstimated": 2.26,
+  "revenueActual": 61410000000,
+  "revenueEstimated": 60166222222,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2007-11-02",
+  "epsActual": 1.97,
+  "epsEstimated": 2.07,
+  "revenueActual": 55173000000,
+  "revenueEstimated": 56263020304,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2007-07-27",
+  "epsActual": 2.27,
+  "epsEstimated": 2.3,
+  "revenueActual": 56094000000,
+  "revenueEstimated": 55062202643,
+  "lastUpdated": "2025-04-24"
+ },
+ {
+  "symbol": "CVX",
+  "date": "2007-04-27",
+  "epsActual": 1.86,
+  "epsEstimated": 1.67,
+  "revenueActual": 48227000000,
+  "revenueEstimated": 41572225806,
+  "lastUpdated": "2025-04-24"
+ }
+]

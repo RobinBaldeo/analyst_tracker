@@ -1,0 +1,305 @@
+raw_name,canonical_firm,proposed_by,reviewed
+a Top Analyst,a Top Analyst,llm,0
+ACI Research,ACI Research,llm,0
+Aegis Capital,Aegis Capital,llm,0
+Alembic Global,Alembic Global,llm,0
+Amerx,Amerx,llm,0
+Analyst,Analyst,llm,0
+Analyst Double,Analyst Double,llm,0
+Arete Research,Arete Research,llm,0
+Argus,Argus Research,rule,0
+Argus Research,Argus Research,rule,0
+Ascendiant Capital,Ascendiant Capital,llm,0
+Atlantic,Atlantic Equities,llm,0
+Atlantic Equities,Atlantic Equities,rule,0
+Avondale Partners,Avondale Partners,llm,0
+Axiom Capital,Axiom Capital,llm,0
+B. Riley,B. Riley,llm,0
+B. Riley Securities,B. Riley,rule,0
+B.Riley,B. Riley,llm,0
+B.Riley Financial,B. Riley,llm,0
+B of A Securities,Bank of America,seed,0
+Bank of America,Bank of America,seed,0
+Bank of America Securities,Bank of America,seed,0
+BofA,Bank of America,seed,0
+BofA Securities,Bank of America,seed,0
+Barclays,Barclays,rule,0
+Barrington Research,Barrington Research,llm,0
+BB&T Capital,BB&T Capital,llm,0
+Belus Capital,Belus Capital,llm,0
+Benchmark,Benchmark,rule,0
+Benchmark Co.,Benchmark,llm,0
+Berenberg,Berenberg,llm,0
+Berenberg Bank,Berenberg,llm,0
+Bernstein,Bernstein,seed,0
+Bernstein SocGen,Bernstein,rule,0
+Bernstein SocGen Group,Bernstein,seed,0
+BGC FInancial,BGC Financial,llm,0
+BMO,BMO Capital,rule,0
+BMO Capital,BMO Capital,rule,0
+BNP,BNP Paribas,llm,0
+BNP Paribas,BNP Paribas,seed,0
+BNP Paribas Exane,BNP Paribas,seed,0
+Exane BNP Paribas,BNP Paribas,seed,0
+BOCOM International Holdings Company,BOCOM International,llm,0
+Brasil Plural,Brasil Plural,llm,0
+Brean Capital,Brean Capital,llm,0
+BTG Pactual,BTG Pactual,llm,0
+BTIG,BTIG,rule,0
+BTIG Research,BTIG,rule,0
+Buckingham Research,Buckingham Research,llm,0
+Buy by Stifel,Buy by Stifel,llm,0
+Buy from Neutral at UBS,Buy from Neutral at UBS,llm,0
+BWG Global,BWG Global,llm,0
+Canaccord,Canaccord Genuity,seed,0
+Canaccord Genuity,Canaccord Genuity,seed,0
+Cantor,Cantor Fitzgerald,llm,0
+Cantor Fitzgerald,Cantor Fitzgerald,rule,0
+Capital One,Capital One,llm,0
+Capital One Financial,Capital One,llm,0
+CapitalOne Southecoast,Capital One,llm,0
+Capstone,Capstone,llm,0
+Caris & Co.,Caris & Co.,llm,0
+Cascend,Cascend,llm,0
+CFRA,CFRA,rule,0
+Charter Equity,Charter Equity,llm,0
+China Renaissance,China Renaissance,seed,0
+China Renaissance Securities (US) Inc.,China Renaissance,seed,0
+CIBC,CIBC,llm,0
+CICC,CICC,llm,0
+Citi,Citigroup,seed,0
+Citigroup,Citigroup,seed,0
+Citizens,Citizens,seed,0
+Citizens Capital Markets,Citizens,rule,0
+Citizens JMP,Citizens,seed,0
+Clear Street,Clear Street,llm,0
+Cleveland Research,Cleveland Research,llm,0
+CLSA,CLSA,rule,0
+Colliers Securities,Colliers Securities,llm,0
+Collins Stewart,Collins Stewart,llm,0
+Compass Point,Compass Point,llm,0
+Consumer Edge Research,Consumer Edge Research,llm,0
+Craig-Hallum,Craig-Hallum,rule,0
+Credit Agricole,Credit Agricole,llm,0
+Credit Concerns Spark,Credit Concerns Spark,llm,0
+Credit Suisse,Credit Suisse,seed,0
+Cross Research,Cross Research,rule,0
+CRT Capital,CRT Capital,llm,0
+D.A. Davidson,D.A. Davidson,seed,0
+DA Davidson,D.A. Davidson,seed,0
+Dahlman Rose,Dahlman Rose,llm,0
+Daiwa,Daiwa,rule,0
+Daiwa Capital,Daiwa,rule,0
+Daiwa Securities,Daiwa,rule,0
+Davenport,Davenport,llm,0
+DBS Bank,DBS Bank,llm,0
+Deutsche,Deutsche Bank,seed,0
+Deutsche Bank,Deutsche Bank,seed,0
+DNB Markets,DNB Markets,llm,0
+Dougherty & Co.,Dougherty & Co.,llm,0
+Drexel Hamilton,Drexel Hamilton,llm,0
+DZ Bank,DZ Bank,llm,0
+DZ BANK AG,DZ Bank,llm,0
+Early Bird Capital,Early Bird Capital,llm,0
+Edward Jones,Edward Jones,llm,0
+Erste Group,Erste Group,llm,0
+Evercore,Evercore ISI,seed,0
+Evercore ISI,Evercore ISI,seed,0
+Evercore ISI Group,Evercore ISI,seed,0
+FBN Securities,FBN Securities,llm,0
+FBR Capital,FBR Capital,llm,0
+First Analysis,First Analysis,llm,0
+FirstEnergy Capital,FirstEnergy Capital,llm,0
+Fox Advisors,Fox Advisors,llm,0
+Freedom Broker,Freedom Broker,rule,0
+Freedom Capital,Freedom Capital,llm,0
+Freedom Capital Markets,Freedom Capital,rule,0
+Fundamental Research,Fundamental Research,llm,0
+Gabelli & Co.,Gabelli & Co.,llm,0
+GF Securities,GF Securities,llm,0
+Gilford Securities,Gilford Securities,llm,0
+GLJ Research,GLJ Research,llm,0
+Global Equities Research,Global Equities Research,llm,0
+GMP Securities,GMP Securities,llm,0
+Goldman,Goldman Sachs,seed,0
+Goldman Sachs,Goldman Sachs,seed,0
+Gordon Haskett,Gordon Haskett,seed,0
+Gordon Haskett Capital Corporation,Gordon Haskett,seed,0
+Griffin,Griffin,llm,0
+Grocery Wars,Grocery Wars,llm,0
+Guggenheim,Guggenheim,rule,0
+GuggenheimMember Login,Guggenheim,llm,0
+H.C. Wainwright,H.C. Wainwright,rule,0
+Hamburger Sparkasse,Hamburger Sparkasse,llm,0
+Hilliard Lyons,Hilliard Lyons,llm,0
+Hold from Buy at Jefferies,Hold from Buy at Jefferies,llm,0
+HSBC,HSBC,rule,0
+Huber Research,Huber Research,llm,0
+Hudson Square,Hudson Square,llm,0
+Imperial Capital,Imperial Capital,llm,0
+Independent Research,Independent Research,llm,0
+Industrial Alliance Securities,Industrial Alliance Securities,llm,0
+ISI Group,ISI Group,llm,0
+Itau BBA,Itau BBA,llm,0
+J. Safra Sarasin,J. Safra Sarasin,llm,0
+J.P. Morgan,J.P. Morgan,seed,0
+JP Morgan,J.P. Morgan,seed,0
+JPMorgan,J.P. Morgan,seed,0
+Janco Partners,Janco Partners,llm,0
+Janney Montgomery Scott,Janney Montgomery Scott,llm,0
+JBL Advisors,JBL Advisors,llm,0
+Jefferies,Jefferies,rule,0
+JefferiesMember Login,Jefferies,llm,0
+JG Capital,JG Capital,llm,0
+JMP Securities,JMP Securities,seed,0
+Johnson Rice,Johnson Rice,llm,0
+Kalinowski Research,Kalinowski Research,llm,0
+KBW,"Keefe, Bruyette & Woods",llm,0
+Keefe Bruyette,"Keefe, Bruyette & Woods",llm,0
+"Keefe, Bruyette & Woods","Keefe, Bruyette & Woods",llm,0
+Kepler Capital,Kepler Capital,llm,0
+KeyBanc,KeyBanc,seed,0
+KeyBanc Capital Markets,KeyBanc,seed,0
+KeyBancMember Login,KeyBanc,llm,0
+KGI Securities,KGI Securities,rule,0
+Ladenburg Thalmann,Ladenburg Thalmann,llm,0
+Langenberg & Co.,Langenberg & Co.,llm,0
+Lazard,Lazard,llm,0
+LBBW Research,LBBW Research,llm,0
+Leerink Partners,Leerink Partners,llm,0
+Leerink Swann,Leerink Partners,llm,0
+SVB Leerink,Leerink Partners,llm,0
+LightShed Partners,LightShed Partners,llm,0
+Longbow Research,Longbow Research,llm,0
+Loop,Loop Capital,seed,0
+Loop Capital,Loop Capital,seed,0
+Loop Capital Markets,Loop Capital,seed,0
+Lynx Global,Lynx Global,llm,0
+Macquarie,Macquarie,rule,0
+MainFirst Bank AG,MainFirst Bank AG,llm,0
+Market Outperform by Citizens,Market Outperform by Citizens,llm,0
+Maxim Group,Maxim Group,rule,0
+McAdams Wright Ragen,McAdams Wright Ragen,llm,0
+Mediobanca Securities,Mediobanca Securities,llm,0
+Melius,Melius Research,rule,0
+Melius Research,Melius Research,rule,0
+Meredith Whitney Advisory Group,Meredith Whitney Advisory Group,llm,0
+Miller Tabak,Miller Tabak,llm,0
+Mitsubishi UFJ,Mitsubishi UFJ,llm,0
+Mizuho,Mizuho,seed,0
+Mizuho Securities,Mizuho,seed,0
+MKM Partners,MKM Partners,seed,0
+MoffettNathanson,MoffettNathanson,rule,0
+Monness,Monness,rule,0
+"Monness, Crespi, Hardt",Monness,llm,0
+Morgan Keegan,Morgan Keegan,llm,0
+Morgan Stanley,Morgan Stanley,rule,0
+Morgan StanleyHP Inc,Morgan Stanley,llm,0
+Morgan StanleyMember Login,Morgan Stanley,llm,0
+National Bank,National Bank,llm,0
+Needham,Needham,rule,0
+NeedhamMember Login,Needham,llm,0
+Neutral by Cantor Fitzgerald,Neutral by Cantor Fitzgerald,llm,0
+Neutral from Overweight at Cantor Fitzgerald,Neutral from Overweight at Cantor Fitzgerald,llm,0
+New Street,New Street,rule,0
+New Street Research,New Street,rule,0
+Nomura,Nomura,llm,0
+Nomura Instinet,Nomura,llm,0
+Norddeutsche Landesbank,Norddeutsche Landesbank,llm,0
+Northcoast Research,Northcoast Research,llm,0
+Northland Capital Markets,Northland Securities,rule,0
+Northland Securities,Northland Securities,llm,0
+Odeon Capital,Odeon Capital Group,rule,0
+Odeon Capital Group LLC,Odeon Capital Group,llm,0
+Oppenheimer,Oppenheimer,rule,0
+OppenheimerMember Login,Oppenheimer,llm,0
+Oracle Investment Research,Oracle Investment Research,llm,0
+OTR Global,OTR Global,llm,0
+Overweight,Overweight,llm,0
+Overweight from Neutral at Cantor Fitzgerald,Overweight from Neutral at Cantor Fitzgerald,llm,0
+Oxen Group,Oxen Group,llm,0
+Pacific Crest,Pacific Crest,llm,0
+Phillip Securities,Phillip Securities,llm,0
+Phoenix Partners Group,Phoenix Partners Group,llm,0
+Piper,Piper Sandler,llm,0
+Piper Sandler,Piper Sandler,rule,0
+Pivotal Research,Pivotal Research,rule,0
+Portales Partners,Portales Partners,llm,0
+R5 Capital,R5 Capital,llm,0
+Rafferty Capital,Rafferty Capital,llm,0
+Raymond James,Raymond James,rule,0
+Raymond JamesMember Login,Raymond James,llm,0
+RBC Capital,RBC Capital,rule,0
+Redburn Atlantic,Redburn,seed,0
+Redburn Partners,Redburn,seed,0
+Rothschild & Co Redburn,Redburn,seed,0
+Rhino Trading,Rhino Trading,llm,0
+Baird,Robert W. Baird,seed,0
+Robert W. Baird,Robert W. Baird,seed,0
+Rosenblatt,Rosenblatt Securities,rule,0
+Rosenblatt Securities,Rosenblatt Securities,rule,0
+Roth Capital,Roth Capital,seed,0
+Roth Capital Partners,Roth Capital,seed,0
+Roth MKM,Roth Capital,seed,0
+Rothschild & Co,Redburn,rule,0
+S&P Capital IQ,S&P Capital IQ,llm,0
+SBG Securities,SBG Securities,llm,0
+Scotiabank,Scotiabank,rule,0
+ScotiabankMember Login,Scotiabank,llm,0
+Seaport Global,Seaport Research Partners,seed,0
+Seaport Research,Seaport Research Partners,seed,0
+Seaport Research Partners,Seaport Research Partners,seed,0
+Sidoti & Co.,Sidoti & Co.,llm,0
+Simmons & Co.,Simmons & Co.,llm,0
+SMBC Nikko,SMBC Nikko,rule,0
+SocGen,Societe Generale,llm,0
+Societe Generale,Societe Generale,seed,0
+Standpoint Research,Standpoint Research,llm,0
+Stephens,Stephens,rule,0
+Stephens & Co.,Stephens,rule,0
+Sterne Agee,Sterne Agee,llm,0
+Stifel,Stifel,seed,0
+Stifel Nicolaus,Stifel,seed,0
+StoneX,StoneX,rule,0
+Summit Insights,Summit Insights,llm,0
+Summit Insights Group,Summit Insights,rule,0
+Summit Redstone Partners,Summit Redstone Partners,llm,0
+SunTrust Robinson Humphrey,SunTrust Robinson Humphrey,llm,0
+Susquehanna,Susquehanna,rule,0
+SVB Securities,Leerink Partners,rule,0
+Cowen,TD Cowen,seed,0
+Cowen & Co.,TD Cowen,seed,0
+TD Cowen,TD Cowen,seed,0
+TD Securities,TD Cowen,rule,0
+Telsey,Telsey Advisory,seed,0
+Telsey Advisory,Telsey Advisory,seed,0
+Telsey Advisory Group,Telsey Advisory,seed,0
+ThinkEquity,ThinkEquity,llm,0
+Tigress,Tigress Financial,llm,0
+Tigress Financial,Tigress Financial,seed,0
+Tigress Financial Partners,Tigress Financial,seed,0
+Topeka Capital,Topeka Capital,llm,0
+Truist,Truist,seed,0
+Truist Financial,Truist,seed,0
+Truist Securities,Truist,seed,0
+Tudor Pickering,Tudor Pickering,llm,0
+UBS,UBS,seed,0
+Underweight from Equal Weight at Morgan Stanley,Underweight from Equal Weight at Morgan Stanley,llm,0
+US Capital Advisors,US Capital Advisors,llm,0
+Vertical Group,Vertical Research,llm,0
+Vertical Research,Vertical Research,llm,0
+VTB Capital,VTB Capital,llm,0
+WallachBeth Capital,WallachBeth Capital,llm,0
+Wedbush,Wedbush,rule,0
+Wells,Wells Fargo,llm,0
+Wells Fargo,Wells Fargo,rule,0
+Wells FargoMember Login,Wells Fargo,llm,0
+Westpark Capital,Westpark Capital,llm,0
+William Blair,William Blair,llm,0
+Williams Capital,Williams Capital,llm,0
+Williams Trading,Williams Trading,llm,0
+Wolfe,Wolfe Research,seed,0
+Wolfe Research,Wolfe Research,seed,0
+Wunderlich Securities,Wunderlich Securities,llm,0
+Yorkville Ives,Yorkville Ives,rule,0
+Zelman & Assoc,Zelman & Assoc.,llm,0

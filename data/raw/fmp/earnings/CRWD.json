@@ -1,0 +1,290 @@
+[
+ {
+  "symbol": "CRWD",
+  "date": "2027-03-02",
+  "epsActual": null,
+  "epsEstimated": 0.36,
+  "revenueActual": null,
+  "revenueEstimated": 1642843000,
+  "lastUpdated": "2026-12-07"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2026-11-23",
+  "epsActual": 0.34,
+  "epsEstimated": 0.3116,
+  "revenueActual": 1583419000,
+  "revenueEstimated": 1528449000,
+  "lastUpdated": "2026-11-26"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2026-08-26",
+  "epsActual": 0.31,
+  "epsEstimated": 0.2916,
+  "revenueActual": 1470897000,
+  "revenueEstimated": 1440081000,
+  "lastUpdated": "2026-11-21"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2026-06-03",
+  "epsActual": 0.28,
+  "epsEstimated": 0.27,
+  "revenueActual": 1385629000,
+  "revenueEstimated": 1362805000,
+  "lastUpdated": "2026-09-03"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2026-03-03",
+  "epsActual": 0.275,
+  "epsEstimated": 0.2675,
+  "revenueActual": 1305375000,
+  "revenueEstimated": 1297327000,
+  "lastUpdated": "2026-07-02"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2025-12-02",
+  "epsActual": 0.24,
+  "epsEstimated": 0.2348,
+  "revenueActual": 1234244000,
+  "revenueEstimated": 1214238000,
+  "lastUpdated": "2026-07-02"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2025-08-27",
+  "epsActual": 0.2325,
+  "epsEstimated": 0.2081,
+  "revenueActual": 1168952000,
+  "revenueEstimated": 1149949000,
+  "lastUpdated": "2026-07-02"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2025-06-03",
+  "epsActual": 0.1825,
+  "epsEstimated": 0.2022,
+  "revenueActual": 1103434000,
+  "revenueEstimated": 1104641000,
+  "lastUpdated": "2026-07-02"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2025-03-04",
+  "epsActual": 0.2575,
+  "epsEstimated": 0.2142,
+  "revenueActual": 1058538000,
+  "revenueEstimated": 1034842000,
+  "lastUpdated": "2026-07-02"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2024-11-26",
+  "epsActual": 0.23,
+  "epsEstimated": 0.2025,
+  "revenueActual": 1010178000,
+  "revenueEstimated": 982798400,
+  "lastUpdated": "2026-07-13"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2024-08-28",
+  "epsActual": 0.26,
+  "epsEstimated": 0.2425,
+  "revenueActual": 963872000,
+  "revenueEstimated": 960027900,
+  "lastUpdated": "2026-07-02"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2024-06-04",
+  "epsActual": 0.2325,
+  "epsEstimated": 0.225,
+  "revenueActual": 921036000,
+  "revenueEstimated": 904562900,
+  "lastUpdated": "2026-07-02"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2024-03-05",
+  "epsActual": 0.2375,
+  "epsEstimated": 0.2057,
+  "revenueActual": 845335000,
+  "revenueEstimated": 839125200,
+  "lastUpdated": "2026-07-02"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2023-11-28",
+  "epsActual": 0.205,
+  "epsEstimated": 0.185,
+  "revenueActual": 786014000,
+  "revenueEstimated": 777304200,
+  "lastUpdated": "2026-07-02"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2023-08-30",
+  "epsActual": 0.185,
+  "epsEstimated": 0.14,
+  "revenueActual": 731626000,
+  "revenueEstimated": 726075400,
+  "lastUpdated": "2026-07-02"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2023-05-31",
+  "epsActual": 0.1425,
+  "epsEstimated": 0.1275,
+  "revenueActual": 692580000,
+  "revenueEstimated": 677389100,
+  "lastUpdated": "2026-07-02"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2023-03-07",
+  "epsActual": -0.0425,
+  "epsEstimated": 0.1076,
+  "revenueActual": 637367000,
+  "revenueEstimated": 625005900,
+  "lastUpdated": "2026-07-02"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2022-11-29",
+  "epsActual": 0.1,
+  "epsEstimated": 0.07886,
+  "revenueActual": 580882000,
+  "revenueEstimated": 575060300,
+  "lastUpdated": "2026-07-02"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2022-08-30",
+  "epsActual": 0.09,
+  "epsEstimated": 0.06925,
+  "revenueActual": 535153000,
+  "revenueEstimated": 515955800,
+  "lastUpdated": "2026-07-02"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2022-06-02",
+  "epsActual": 0.0775,
+  "epsEstimated": 0.05803,
+  "revenueActual": 487834000,
+  "revenueEstimated": 463962400,
+  "lastUpdated": "2026-07-02"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2022-03-09",
+  "epsActual": 0.075,
+  "epsEstimated": 0.05034,
+  "revenueActual": 431010000,
+  "revenueEstimated": 410968300,
+  "lastUpdated": "2026-07-02"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2021-12-01",
+  "epsActual": 0.17,
+  "epsEstimated": 0.025,
+  "revenueActual": 380051000,
+  "revenueEstimated": 282187900,
+  "lastUpdated": "2026-07-02"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2021-08-31",
+  "epsActual": -0.0525,
+  "epsEstimated": 0.09,
+  "revenueActual": 337690000,
+  "revenueEstimated": 278594300,
+  "lastUpdated": "2026-07-02"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2021-06-03",
+  "epsActual": 0.1,
+  "epsEstimated": 0.06,
+  "revenueActual": 302843000,
+  "revenueEstimated": 249845500,
+  "lastUpdated": "2026-07-02"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2021-03-16",
+  "epsActual": 0.13,
+  "epsEstimated": 0.02122,
+  "revenueActual": 264929000,
+  "revenueEstimated": 245887200,
+  "lastUpdated": "2026-07-02"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2020-12-02",
+  "epsActual": 0.08,
+  "epsEstimated": 0.00055,
+  "revenueActual": 232460000,
+  "revenueEstimated": 213475900,
+  "lastUpdated": "2026-07-02"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2020-09-02",
+  "epsActual": 0.0075,
+  "epsEstimated": -0.01,
+  "revenueActual": 198971000,
+  "revenueEstimated": 66323670,
+  "lastUpdated": "2026-07-02"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2020-06-02",
+  "epsActual": 0.02,
+  "epsEstimated": -0.06,
+  "revenueActual": 178078000,
+  "revenueEstimated": 534234000,
+  "lastUpdated": "2026-07-02"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2020-03-19",
+  "epsActual": -0.02,
+  "epsEstimated": -0.0211,
+  "revenueActual": 152109000,
+  "revenueEstimated": 608436000,
+  "lastUpdated": "2026-07-02"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2019-12-05",
+  "epsActual": -0.07,
+  "epsEstimated": -0.03,
+  "revenueActual": 125119000,
+  "revenueEstimated": 214489700,
+  "lastUpdated": "2026-07-02"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2019-09-05",
+  "epsActual": -0.065,
+  "epsEstimated": -0.0575,
+  "revenueActual": 108108000,
+  "revenueEstimated": 138138000,
+  "lastUpdated": "2026-07-02"
+ },
+ {
+  "symbol": "CRWD",
+  "date": "2019-07-18",
+  "epsActual": -0.1175,
+  "epsEstimated": -0.1175,
+  "revenueActual": 96077000,
+  "revenueEstimated": 95581110,
+  "lastUpdated": "2026-07-02"
+ }
+]

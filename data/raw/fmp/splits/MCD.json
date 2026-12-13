@@ -1,0 +1,65 @@
+[
+ {
+  "symbol": "MCD",
+  "date": "1999-03-08",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "MCD",
+  "date": "1994-06-27",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "MCD",
+  "date": "1989-06-19",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "MCD",
+  "date": "1987-06-23",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "MCD",
+  "date": "1986-06-26",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "MCD",
+  "date": "1984-09-25",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "MCD",
+  "date": "1982-10-07",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "MCD",
+  "date": "1972-06-06",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "MCD",
+  "date": "1971-06-14",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ }
+]

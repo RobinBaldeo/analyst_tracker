@@ -1,0 +1,44 @@
+[
+ {
+  "symbol": "RTX",
+  "date": "2020-04-03",
+  "numerator": 5000,
+  "denominator": 2949,
+  "splitType": "spin-off"
+ },
+ {
+  "symbol": "RTX",
+  "date": "2005-06-13",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "RTX",
+  "date": "1999-05-18",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "RTX",
+  "date": "1996-12-11",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "RTX",
+  "date": "1984-06-11",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "RTX",
+  "date": "1976-05-19",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ }
+]

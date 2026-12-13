@@ -1,0 +1,44 @@
+[
+ {
+  "symbol": "AXP",
+  "date": "2005-10-03",
+  "numerator": 10000,
+  "denominator": 8753,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "AXP",
+  "date": "2000-05-11",
+  "numerator": 3,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "AXP",
+  "date": "1994-05-31",
+  "numerator": 400,
+  "denominator": 353,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "AXP",
+  "date": "1987-05-11",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "AXP",
+  "date": "1983-08-11",
+  "numerator": 3,
+  "denominator": 2,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "AXP",
+  "date": "1983-02-11",
+  "numerator": 4,
+  "denominator": 3,
+  "splitType": "stock-split"
+ }
+]

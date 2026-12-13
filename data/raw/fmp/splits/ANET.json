@@ -1,0 +1,16 @@
+[
+ {
+  "symbol": "ANET",
+  "date": "2024-12-04",
+  "numerator": 4,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2021-11-18",
+  "numerator": 4,
+  "denominator": 1,
+  "splitType": "stock-split"
+ }
+]

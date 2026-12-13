@@ -1,0 +1,127 @@
+ticker,alias
+AAPL,apple
+AAPL,aapl
+MSFT,microsoft
+MSFT,msft
+GOOGL,alphabet
+GOOGL,google
+GOOGL,googl
+GOOGL,goog
+GOOG,alphabet
+GOOG,google
+GOOG,googl
+GOOG,goog
+META,meta
+META,facebook
+META,fb
+HD,home depot
+HD,hd
+MCD,mcdonald's
+MCD,mcdonalds
+MCD,mcdonald
+MCD,mcd
+WM,waste management
+WM,wm
+NVDA,nvidia
+AMZN,amazon
+AMZN,amazon.com
+AMZN,aws
+AVGO,broadcom
+TSLA,tesla
+LLY,eli lilly
+LLY,lilly
+BRK-B,berkshire hathaway
+BRK-B,berkshire
+BRK-B,brk.b
+BRK-B,brk-b
+WMT,walmart
+JPM,jpmorgan chase
+JPM,jpmorgan
+JPM,jp morgan
+JPM,jpm
+V,visa
+MU,micron
+MU,micron technology
+AMD,amd
+AMD,advanced micro devices
+XOM,exxon mobil
+XOM,exxonmobil
+XOM,exxon
+JNJ,johnson & johnson
+JNJ,j&j
+JNJ,jnj
+MA,mastercard
+ABBV,abbvie
+COST,costco
+CSCO,cisco
+KO,coca-cola
+KO,coca cola
+KO,coke
+CVX,chevron
+PG,procter & gamble
+PG,procter and gamble
+PG,p&g
+PLTR,palantir
+PANW,palo alto networks
+PANW,palo alto
+MRK,merck
+GE,ge aerospace
+GE,general electric
+UNH,unitedhealth
+UNH,unitedhealth group
+UNH,unh
+BAC,bank of america
+INTC,intel
+PM,philip morris
+PM,philip morris international
+PM,pmi
+ORCL,oracle
+RTX,rtx
+RTX,raytheon
+MS,morgan stanley
+TMO,thermo fisher
+TMO,thermo fisher scientific
+AMGN,amgen
+CAT,caterpillar
+IBM,ibm
+IBM,international business machines
+CRWD,crowdstrike
+TXN,texas instruments
+AMAT,applied materials
+NFLX,netflix
+ANET,arista
+ANET,arista networks
+LIN,linde
+WFC,wells fargo
+LRCX,lam research
+GS,goldman sachs
+GS,goldman
+DIS,disney
+DIS,walt disney
+GILD,gilead
+GILD,gilead sciences
+DELL,dell
+DELL,dell technologies
+AXP,american express
+AXP,amex
+VZ,verizon
+GEV,ge vernova
+GEV,vernova
+C,citigroup
+C,citi
+PEP,pepsico
+PEP,pepsi
+APH,amphenol
+WELL,welltower
+JPM,j.p. morgan
+JPM,j.p. morgan chase
+BA,boeing
+BA,the boeing company
+BA,boeing co
+WM,waste management inc
+WM,wm inc
+SPGI,sp global
+SPGI,s&p global
+SPGI,spgi
+MO,altria
+MO,altria group

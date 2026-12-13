@@ -1,0 +1,515 @@
+[
+ {
+  "symbol": "AVGO",
+  "date": "2026-12-09",
+  "epsActual": null,
+  "epsEstimated": 3.83,
+  "revenueActual": null,
+  "revenueEstimated": 34882840000,
+  "lastUpdated": "2026-12-07"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2026-09-02",
+  "epsActual": 3.32,
+  "epsEstimated": 3.22,
+  "revenueActual": 29591000000,
+  "revenueEstimated": 29240910000,
+  "lastUpdated": "2026-11-28"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2026-06-03",
+  "epsActual": 2.44,
+  "epsEstimated": 2.4,
+  "revenueActual": 22187000000,
+  "revenueEstimated": 22130300000,
+  "lastUpdated": "2026-09-23"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2026-03-04",
+  "epsActual": 2.05,
+  "epsEstimated": 2.03,
+  "revenueActual": 19311000000,
+  "revenueEstimated": 19256160000,
+  "lastUpdated": "2026-06-04"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2025-12-11",
+  "epsActual": 1.95,
+  "epsEstimated": 1.87,
+  "revenueActual": 18015000000,
+  "revenueEstimated": 17465943054,
+  "lastUpdated": "2026-03-11"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2025-09-04",
+  "epsActual": 1.69,
+  "epsEstimated": 1.66,
+  "revenueActual": 15952000000,
+  "revenueEstimated": 15826050860,
+  "lastUpdated": "2025-12-04"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2025-06-05",
+  "epsActual": 1.58,
+  "epsEstimated": 1.57,
+  "revenueActual": 15004000000,
+  "revenueEstimated": 14958375428,
+  "lastUpdated": "2025-09-05"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2025-03-06",
+  "epsActual": 1.6,
+  "epsEstimated": 1.51,
+  "revenueActual": 14916000000,
+  "revenueEstimated": 14615690282,
+  "lastUpdated": "2025-06-06"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2024-12-12",
+  "epsActual": 1.42,
+  "epsEstimated": 1.38,
+  "revenueActual": 14054000000,
+  "revenueEstimated": 14068143104,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2024-09-05",
+  "epsActual": 1.24,
+  "epsEstimated": 1.22,
+  "revenueActual": 13072000000,
+  "revenueEstimated": 12978623398,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2024-06-12",
+  "epsActual": 1.1,
+  "epsEstimated": 1.09,
+  "revenueActual": 12487000000,
+  "revenueEstimated": 12056815364,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2024-03-07",
+  "epsActual": 1.1,
+  "epsEstimated": 1.037,
+  "revenueActual": 11961000000,
+  "revenueEstimated": 11794525537,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2023-12-07",
+  "epsActual": 1.11,
+  "epsEstimated": 1.1,
+  "revenueActual": 9295000000,
+  "revenueEstimated": 9411040000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2023-08-31",
+  "epsActual": 1.05,
+  "epsEstimated": 1.04,
+  "revenueActual": 8876000000,
+  "revenueEstimated": 9275250000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2023-06-01",
+  "epsActual": 1.03,
+  "epsEstimated": 1.01,
+  "revenueActual": 8733000000,
+  "revenueEstimated": 8707650000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2023-03-02",
+  "epsActual": 1.03,
+  "epsEstimated": 1.02,
+  "revenueActual": 8915000000,
+  "revenueEstimated": 8895846962,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2022-12-08",
+  "epsActual": 1.05,
+  "epsEstimated": 1.03,
+  "revenueActual": 8930000000,
+  "revenueEstimated": 8901091151,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2022-09-01",
+  "epsActual": 0.97,
+  "epsEstimated": 0.96,
+  "revenueActual": 8464000000,
+  "revenueEstimated": 8410775320,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2022-05-26",
+  "epsActual": 0.91,
+  "epsEstimated": 8.71,
+  "revenueActual": 8103000000,
+  "revenueEstimated": 7911628000,
+  "lastUpdated": "2026-08-18"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2022-03-03",
+  "epsActual": 0.84,
+  "epsEstimated": 0.82,
+  "revenueActual": 7706000000,
+  "revenueEstimated": 7606375000,
+  "lastUpdated": "2026-08-18"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2021-12-09",
+  "epsActual": 0.78,
+  "epsEstimated": 0.78,
+  "revenueActual": 7407000000,
+  "revenueEstimated": 7579510000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2021-09-02",
+  "epsActual": 0.7,
+  "epsEstimated": 0.69,
+  "revenueActual": 6778000000,
+  "revenueEstimated": 6428386023,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2021-06-03",
+  "epsActual": 0.66,
+  "epsEstimated": 0.64,
+  "revenueActual": 6610000000,
+  "revenueEstimated": 6504910000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2021-03-04",
+  "epsActual": 0.66,
+  "epsEstimated": 0.66,
+  "revenueActual": 6655000000,
+  "revenueEstimated": 6604275914,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2020-12-10",
+  "epsActual": 0.64,
+  "epsEstimated": 0.63,
+  "revenueActual": 6467000000,
+  "revenueEstimated": 6150943609,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2020-09-03",
+  "epsActual": 0.54,
+  "epsEstimated": 0.52,
+  "revenueActual": 5821000000,
+  "revenueEstimated": 5648525925,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2020-06-04",
+  "epsActual": 0.51,
+  "epsEstimated": 0.51,
+  "revenueActual": 5742000000,
+  "revenueEstimated": 5742000000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2020-03-12",
+  "epsActual": 0.53,
+  "epsEstimated": 0.52,
+  "revenueActual": 5858000000,
+  "revenueEstimated": 5947264761,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2019-12-12",
+  "epsActual": 0.54,
+  "epsEstimated": 0.54,
+  "revenueActual": 5776000000,
+  "revenueEstimated": 5733135435,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2019-09-12",
+  "epsActual": 0.52,
+  "epsEstimated": 0.51,
+  "revenueActual": 5515000000,
+  "revenueEstimated": 5482936046,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2019-06-13",
+  "epsActual": 0.52,
+  "epsEstimated": 0.52,
+  "revenueActual": 5517000000,
+  "revenueEstimated": 5464053742,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2019-03-14",
+  "epsActual": 0.56,
+  "epsEstimated": 0.52,
+  "revenueActual": 5789000000,
+  "revenueEstimated": 5455219819,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2018-12-06",
+  "epsActual": 0.59,
+  "epsEstimated": 0.56,
+  "revenueActual": 5444000000,
+  "revenueEstimated": 5192738461,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2018-09-06",
+  "epsActual": 0.5,
+  "epsEstimated": 0.48,
+  "revenueActual": 5063000000,
+  "revenueEstimated": 4910500000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2018-06-07",
+  "epsActual": 0.49,
+  "epsEstimated": 0.48,
+  "revenueActual": 5014000000,
+  "revenueEstimated": 4887596638,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2018-03-15",
+  "epsActual": 0.51,
+  "epsEstimated": 0.5,
+  "revenueActual": 5327000000,
+  "revenueEstimated": 5253160396,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2017-12-06",
+  "epsActual": 0.46,
+  "epsEstimated": 0.45,
+  "revenueActual": 4844000000,
+  "revenueEstimated": 4768982300,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2017-08-24",
+  "epsActual": 0.41,
+  "epsEstimated": 0.4,
+  "revenueActual": 4463000000,
+  "revenueEstimated": 4385478908,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2017-06-01",
+  "epsActual": 0.37,
+  "epsEstimated": 0.34,
+  "revenueActual": 4190000000,
+  "revenueEstimated": 3962542857,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2017-03-01",
+  "epsActual": 0.36,
+  "epsEstimated": 0.35,
+  "revenueActual": 4139000000,
+  "revenueEstimated": 3960594827,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2016-12-08",
+  "epsActual": 0.35,
+  "epsEstimated": 0.34,
+  "revenueActual": 4136000000,
+  "revenueEstimated": 4025869822,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2016-09-01",
+  "epsActual": 0.29,
+  "epsEstimated": 0.28,
+  "revenueActual": 3792000000,
+  "revenueEstimated": 3613391304,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2016-06-02",
+  "epsActual": 0.25,
+  "epsEstimated": 0.24,
+  "revenueActual": 3541000000,
+  "revenueEstimated": 3317827731,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2016-03-03",
+  "epsActual": 0.24,
+  "epsEstimated": 0.23,
+  "revenueActual": 1771000000,
+  "revenueEstimated": 1686299999,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2015-12-02",
+  "epsActual": 0.25,
+  "epsEstimated": 0.24,
+  "revenueActual": 1840000000,
+  "revenueEstimated": 1739495798,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2015-08-26",
+  "epsActual": 0.22,
+  "epsEstimated": 0.21,
+  "revenueActual": 1735000000,
+  "revenueEstimated": 1653925233,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2015-05-28",
+  "epsActual": 0.21,
+  "epsEstimated": 0.2,
+  "revenueActual": 1614000000,
+  "revenueEstimated": 1517641791,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2015-02-25",
+  "epsActual": 0.21,
+  "epsEstimated": 0.19,
+  "revenueActual": 1635000000,
+  "revenueEstimated": 1508582474,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2014-12-03",
+  "epsActual": 0.2,
+  "epsEstimated": 0.17,
+  "revenueActual": 1590000000,
+  "revenueEstimated": 1307751479,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2014-08-28",
+  "epsActual": 0.13,
+  "epsEstimated": 0.11,
+  "revenueActual": 1269000000,
+  "revenueEstimated": 1029566037,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2014-05-29",
+  "epsActual": 0.09,
+  "epsEstimated": 0.08,
+  "revenueActual": 701000000,
+  "revenueEstimated": 617986842,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2014-02-25",
+  "epsActual": 0.08,
+  "epsEstimated": 0.08,
+  "revenueActual": 709000000,
+  "revenueEstimated": 654461538,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2013-12-04",
+  "epsActual": 0.09,
+  "epsEstimated": 0.08,
+  "revenueActual": 738000000,
+  "revenueEstimated": 675000000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2013-08-27",
+  "epsActual": 0.07,
+  "epsEstimated": 0.06,
+  "revenueActual": 644000000,
+  "revenueEstimated": 603111111,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2013-05-29",
+  "epsActual": 0.06,
+  "epsEstimated": 0.05,
+  "revenueActual": 562000000,
+  "revenueEstimated": 540384615,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2013-02-26",
+  "epsActual": 0.07,
+  "epsEstimated": 0.06,
+  "revenueActual": 576000000,
+  "revenueEstimated": 544581818,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2012-11-29",
+  "epsActual": 0.08,
+  "epsEstimated": 0.07,
+  "revenueActual": 618000000,
+  "revenueEstimated": 581104477,
+  "lastUpdated": "2025-04-25"
+ }
+]

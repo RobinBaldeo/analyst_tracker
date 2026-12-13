@@ -1,0 +1,30 @@
+[
+ {
+  "symbol": "PEP",
+  "date": "1996-05-29",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "PEP",
+  "date": "1990-09-05",
+  "numerator": 3,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "PEP",
+  "date": "1986-05-29",
+  "numerator": 3,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "PEP",
+  "date": "1977-05-31",
+  "numerator": 3,
+  "denominator": 1,
+  "splitType": "stock-split"
+ }
+]

@@ -1,0 +1,722 @@
+[
+ {
+  "symbol": "IBM",
+  "date": "2027-01-27",
+  "epsActual": null,
+  "epsEstimated": 4.63,
+  "revenueActual": null,
+  "revenueEstimated": 20389330000,
+  "lastUpdated": "2026-12-04"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2026-10-21",
+  "epsActual": 2.95,
+  "epsEstimated": 2.86,
+  "revenueActual": 17103000000,
+  "revenueEstimated": 16831470000,
+  "lastUpdated": "2026-12-04"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2026-07-22",
+  "epsActual": 2.93,
+  "epsEstimated": 2.95,
+  "revenueActual": 17162000000,
+  "revenueEstimated": 17463940000,
+  "lastUpdated": "2026-10-22"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2026-04-22",
+  "epsActual": 1.91,
+  "epsEstimated": 1.81,
+  "revenueActual": 15917000000,
+  "revenueEstimated": 15630810000,
+  "lastUpdated": "2026-07-22"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2026-01-28",
+  "epsActual": 4.52,
+  "epsEstimated": 4.31,
+  "revenueActual": 19686000000,
+  "revenueEstimated": 19190240000,
+  "lastUpdated": "2026-04-28"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2025-10-22",
+  "epsActual": 2.65,
+  "epsEstimated": 2.45,
+  "revenueActual": 16331000000,
+  "revenueEstimated": 16092671604,
+  "lastUpdated": "2026-01-22"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2025-07-23",
+  "epsActual": 2.8,
+  "epsEstimated": 2.65,
+  "revenueActual": 16977000000,
+  "revenueEstimated": 16588713381,
+  "lastUpdated": "2025-10-23"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2025-04-23",
+  "epsActual": 1.6,
+  "epsEstimated": 1.42,
+  "revenueActual": 14541000000,
+  "revenueEstimated": 14389983103,
+  "lastUpdated": "2025-07-22"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2025-01-29",
+  "epsActual": 3.92,
+  "epsEstimated": 3.77,
+  "revenueActual": 17553000000,
+  "revenueEstimated": 17558118097,
+  "lastUpdated": "2025-04-29"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2024-10-23",
+  "epsActual": 2.3,
+  "epsEstimated": 2.22,
+  "revenueActual": 14967000000,
+  "revenueEstimated": 15077782623,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2024-07-24",
+  "epsActual": 2.43,
+  "epsEstimated": 2.2,
+  "revenueActual": 15769000000,
+  "revenueEstimated": 15623212962,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2024-04-24",
+  "epsActual": 1.68,
+  "epsEstimated": 1.6,
+  "revenueActual": 14461000000,
+  "revenueEstimated": 14550696967,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2024-01-24",
+  "epsActual": 3.87,
+  "epsEstimated": 3.78,
+  "revenueActual": 17380000000,
+  "revenueEstimated": 17298500000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2023-10-25",
+  "epsActual": 2.2,
+  "epsEstimated": 2.13,
+  "revenueActual": 14752000000,
+  "revenueEstimated": 13905300000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2023-07-19",
+  "epsActual": 2.18,
+  "epsEstimated": 2.01,
+  "revenueActual": 15475000000,
+  "revenueEstimated": 14801100000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2023-04-19",
+  "epsActual": 1.36,
+  "epsEstimated": 1.27,
+  "revenueActual": 14252000000,
+  "revenueEstimated": 14345300000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2023-01-25",
+  "epsActual": 3.6,
+  "epsEstimated": 3.6,
+  "revenueActual": 16691000000,
+  "revenueEstimated": 16150553131,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2022-10-19",
+  "epsActual": 1.81,
+  "epsEstimated": 1.78,
+  "revenueActual": 14106000000,
+  "revenueEstimated": 13516538653,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2022-07-18",
+  "epsActual": 2.31,
+  "epsEstimated": 2.29,
+  "revenueActual": 15535000000,
+  "revenueEstimated": 15083565248,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2022-04-19",
+  "epsActual": 1.4,
+  "epsEstimated": 1.34,
+  "revenueActual": 14197000000,
+  "revenueEstimated": 13777103015,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2022-01-24",
+  "epsActual": 3.35,
+  "epsEstimated": 3.3,
+  "revenueActual": 16695000000,
+  "revenueEstimated": 13886500000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2021-10-20",
+  "epsActual": 2.52,
+  "epsEstimated": 2.49,
+  "revenueActual": 13251000000,
+  "revenueEstimated": 17765600000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2021-07-19",
+  "epsActual": 2.33,
+  "epsEstimated": 2.25,
+  "revenueActual": 14218000000,
+  "revenueEstimated": 18294000000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2021-04-19",
+  "epsActual": 1.77,
+  "epsEstimated": 1.67,
+  "revenueActual": 13187000000,
+  "revenueEstimated": 16206263803,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2021-01-21",
+  "epsActual": 2.07,
+  "epsEstimated": 1.78,
+  "revenueActual": 20368000000,
+  "revenueEstimated": 17181944134,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2020-10-19",
+  "epsActual": 2.58,
+  "epsEstimated": 2.55,
+  "revenueActual": 17561000000,
+  "revenueEstimated": 17559000000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2020-07-20",
+  "epsActual": 2.18,
+  "epsEstimated": 2.14,
+  "revenueActual": 18123000000,
+  "revenueEstimated": 17291669724,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2020-04-20",
+  "epsActual": 1.84,
+  "epsEstimated": 1.78,
+  "revenueActual": 17570000000,
+  "revenueEstimated": 17189021739,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2020-01-21",
+  "epsActual": 4.71,
+  "epsEstimated": 4.68,
+  "revenueActual": 21777000000,
+  "revenueEstimated": 21638292993,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2019-10-16",
+  "epsActual": 2.68,
+  "epsEstimated": 2.64,
+  "revenueActual": 18027000000,
+  "revenueEstimated": 17960731343,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2019-07-17",
+  "epsActual": 3.17,
+  "epsEstimated": 3.07,
+  "revenueActual": 19161000000,
+  "revenueEstimated": 18556552050,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2019-04-16",
+  "epsActual": 2.25,
+  "epsEstimated": 2.22,
+  "revenueActual": 18181000000,
+  "revenueEstimated": 17939573333,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2019-01-22",
+  "epsActual": 4.87,
+  "epsEstimated": 4.81,
+  "revenueActual": 21760000000,
+  "revenueEstimated": 21537581108,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2018-10-16",
+  "epsActual": 3.42,
+  "epsEstimated": 3.4,
+  "revenueActual": 18756000000,
+  "revenueEstimated": 18646315789,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2018-07-18",
+  "epsActual": 3.08,
+  "epsEstimated": 3.04,
+  "revenueActual": 20003000000,
+  "revenueEstimated": 19743220779,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2018-04-17",
+  "epsActual": 2.45,
+  "epsEstimated": 2.4,
+  "revenueActual": 19071000000,
+  "revenueEstimated": 18838465306,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2018-01-18",
+  "epsActual": 5.18,
+  "epsEstimated": 5.17,
+  "revenueActual": 22543000000,
+  "revenueEstimated": 22498482625,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2017-10-17",
+  "epsActual": 3.3,
+  "epsEstimated": 3.28,
+  "revenueActual": 19153000000,
+  "revenueEstimated": 19036921212,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2017-07-18",
+  "epsActual": 2.79,
+  "epsEstimated": 2.74,
+  "revenueActual": 19289000000,
+  "revenueEstimated": 17795239057,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2017-04-18",
+  "epsActual": 2.38,
+  "epsEstimated": 2.35,
+  "revenueActual": 18155000000,
+  "revenueEstimated": 17926155462,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2017-01-19",
+  "epsActual": 5.01,
+  "epsEstimated": 4.88,
+  "revenueActual": 21771000000,
+  "revenueEstimated": 21205109780,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2016-10-17",
+  "epsActual": 3.29,
+  "epsEstimated": 3.23,
+  "revenueActual": 19227000000,
+  "revenueEstimated": 18875373860,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2016-07-18",
+  "epsActual": 2.95,
+  "epsEstimated": 2.89,
+  "revenueActual": 20239000000,
+  "revenueEstimated": 19826379661,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2016-04-18",
+  "epsActual": 2.35,
+  "epsEstimated": 2.09,
+  "revenueActual": 18684000000,
+  "revenueEstimated": 16616834042,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2016-01-19",
+  "epsActual": 4.84,
+  "epsEstimated": 4.81,
+  "revenueActual": 22060000000,
+  "revenueEstimated": 21922270661,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2015-10-19",
+  "epsActual": 3.34,
+  "epsEstimated": 3.3,
+  "revenueActual": 19280000000,
+  "revenueEstimated": 19049101796,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2015-07-20",
+  "epsActual": 3.84,
+  "epsEstimated": 3.78,
+  "revenueActual": 20814000000,
+  "revenueEstimated": 20487796875,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2015-04-20",
+  "epsActual": 2.91,
+  "epsEstimated": 2.8,
+  "revenueActual": 19590000000,
+  "revenueEstimated": 18849484536,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2015-01-20",
+  "epsActual": 5.81,
+  "epsEstimated": 5.41,
+  "revenueActual": 24113000000,
+  "revenueEstimated": 22452896729,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2014-10-20",
+  "epsActual": 3.68,
+  "epsEstimated": 4.3,
+  "revenueActual": 22397000000,
+  "revenueEstimated": 26292130434,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2014-07-17",
+  "epsActual": 4.32,
+  "epsEstimated": 4.29,
+  "revenueActual": 24047000000,
+  "revenueEstimated": 23880006944,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2014-04-16",
+  "epsActual": 2.46,
+  "epsEstimated": 2.54,
+  "revenueActual": 22236000000,
+  "revenueEstimated": 23215186991,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2014-01-21",
+  "epsActual": 6.13,
+  "epsEstimated": 5.99,
+  "revenueActual": 27699000000,
+  "revenueEstimated": 26759567699,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2013-10-16",
+  "epsActual": 3.99,
+  "epsEstimated": 3.96,
+  "revenueActual": 23338000000,
+  "revenueEstimated": 23162526315,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2013-07-17",
+  "epsActual": 3.91,
+  "epsEstimated": 3.7,
+  "revenueActual": 24924000000,
+  "revenueEstimated": 23368214833,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2013-04-18",
+  "epsActual": 3,
+  "epsEstimated": 3.05,
+  "revenueActual": 23408000000,
+  "revenueEstimated": 23798133333,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2013-01-22",
+  "epsActual": 5.39,
+  "epsEstimated": 5.25,
+  "revenueActual": 29304000000,
+  "revenueEstimated": 28542857142,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2012-10-16",
+  "epsActual": 3.62,
+  "epsEstimated": 3.61,
+  "revenueActual": 24747000000,
+  "revenueEstimated": 24678638121,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2012-07-08",
+  "epsActual": 3.51,
+  "epsEstimated": 3.42,
+  "revenueActual": 25782000000,
+  "revenueEstimated": 25121897435,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2012-04-17",
+  "epsActual": 2.78,
+  "epsEstimated": 2.65,
+  "revenueActual": 24673000000,
+  "revenueEstimated": 23519226618,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2012-01-19",
+  "epsActual": 4.71,
+  "epsEstimated": 4.62,
+  "revenueActual": 29486000000,
+  "revenueEstimated": 28922573248,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2011-10-17",
+  "epsActual": 3.28,
+  "epsEstimated": 3.22,
+  "revenueActual": 26157000000,
+  "revenueEstimated": 25678518292,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2011-07-18",
+  "epsActual": 3.09,
+  "epsEstimated": 3.03,
+  "revenueActual": 26667000000,
+  "revenueEstimated": 26148213592,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2011-04-19",
+  "epsActual": 2.41,
+  "epsEstimated": 2.3,
+  "revenueActual": 24607000000,
+  "revenueEstimated": 23483858921,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2011-01-18",
+  "epsActual": 4.18,
+  "epsEstimated": 4.08,
+  "revenueActual": 29018000000,
+  "revenueEstimated": 28323789473,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2010-10-18",
+  "epsActual": 2.82,
+  "epsEstimated": 2.75,
+  "revenueActual": 24271000000,
+  "revenueEstimated": 23668528368,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2010-07-19",
+  "epsActual": 2.61,
+  "epsEstimated": 2.58,
+  "revenueActual": 23723000000,
+  "revenueEstimated": 23451310344,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2010-04-19",
+  "epsActual": 1.97,
+  "epsEstimated": 1.93,
+  "revenueActual": 22858000000,
+  "revenueEstimated": 22392898477,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2010-01-19",
+  "epsActual": 3.59,
+  "epsEstimated": 3.47,
+  "revenueActual": 27230000000,
+  "revenueEstimated": 26321738161,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2009-10-15",
+  "epsActual": 2.4,
+  "epsEstimated": 2.38,
+  "revenueActual": 23566000000,
+  "revenueEstimated": 23369616666,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2009-07-16",
+  "epsActual": 2.32,
+  "epsEstimated": 2.02,
+  "revenueActual": 23250000000,
+  "revenueEstimated": 20243534482,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2009-04-20",
+  "epsActual": 1.7,
+  "epsEstimated": 1.66,
+  "revenueActual": 21711000000,
+  "revenueEstimated": 21200152941,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2009-01-20",
+  "epsActual": 3.28,
+  "epsEstimated": 3.03,
+  "revenueActual": 27007000000,
+  "revenueEstimated": 24946692073,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2008-10-16",
+  "epsActual": 2.05,
+  "epsEstimated": 2.03,
+  "revenueActual": 25302000000,
+  "revenueEstimated": 25055151219,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2008-07-17",
+  "epsActual": 1.98,
+  "epsEstimated": 1.82,
+  "revenueActual": 26820000000,
+  "revenueEstimated": 24653646464,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2008-04-16",
+  "epsActual": 1.65,
+  "epsEstimated": 1.45,
+  "revenueActual": 24502000000,
+  "revenueEstimated": 21532060606,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2008-01-17",
+  "epsActual": 2.8,
+  "epsEstimated": 2.68,
+  "revenueActual": 30718000000,
+  "revenueEstimated": 27629842857,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2007-10-16",
+  "epsActual": 1.68,
+  "epsEstimated": 1.67,
+  "revenueActual": 24119000000,
+  "revenueEstimated": 23975434523,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2007-07-18",
+  "epsActual": 1.5,
+  "epsEstimated": 1.47,
+  "revenueActual": 23170000000,
+  "revenueEstimated": 23295580000,
+  "lastUpdated": "2025-04-25"
+ },
+ {
+  "symbol": "IBM",
+  "date": "2007-04-17",
+  "epsActual": 1.21,
+  "epsEstimated": 1.21,
+  "revenueActual": 21408000000,
+  "revenueEstimated": 22029000000,
+  "lastUpdated": "2025-04-25"
+ }
+]

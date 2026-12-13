@@ -1,0 +1,16 @@
+[
+ {
+  "symbol": "MS",
+  "date": "2000-01-27",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "MS",
+  "date": "1997-01-15",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ }
+]

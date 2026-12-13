@@ -1,0 +1,30 @@
+[
+ {
+  "symbol": "LLY",
+  "date": "1997-10-16",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "LLY",
+  "date": "1995-12-21",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "LLY",
+  "date": "1989-05-01",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "LLY",
+  "date": "1986-01-30",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ }
+]

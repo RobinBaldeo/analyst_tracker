@@ -1,0 +1,14 @@
+# Virtual environment
+.venv/
+
+# Secrets (FMP API key)
+.env
+
+# Python build / test files
+__pycache__/
+*.egg-info/
+.pytest_cache/
+
+# Generated reports and specs
+artifacts/
+spec/

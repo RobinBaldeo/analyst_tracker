@@ -1,0 +1,44 @@
+[
+ {
+  "symbol": "VZ",
+  "date": "2010-07-02",
+  "numerator": 1000000,
+  "denominator": 937889,
+  "splitType": "spin-off"
+ },
+ {
+  "symbol": "VZ",
+  "date": "2008-04-01",
+  "numerator": 100000,
+  "denominator": 99537,
+  "splitType": "spin-off"
+ },
+ {
+  "symbol": "VZ",
+  "date": "2006-11-20",
+  "numerator": 50000,
+  "denominator": 48167,
+  "splitType": "spin-off"
+ },
+ {
+  "symbol": "VZ",
+  "date": "1998-06-30",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "VZ",
+  "date": "1990-05-02",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "VZ",
+  "date": "1986-04-18",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ }
+]

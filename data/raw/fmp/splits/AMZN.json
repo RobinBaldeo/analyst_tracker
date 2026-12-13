@@ -1,0 +1,30 @@
+[
+ {
+  "symbol": "AMZN",
+  "date": "2022-06-06",
+  "numerator": 20,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "1999-09-02",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "1999-01-05",
+  "numerator": 3,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "1998-06-02",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ }
+]

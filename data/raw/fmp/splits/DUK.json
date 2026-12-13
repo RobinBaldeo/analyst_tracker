@@ -1,0 +1,30 @@
+[
+ {
+  "symbol": "DUK",
+  "date": "2012-07-03",
+  "numerator": 1,
+  "denominator": 3,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "DUK",
+  "date": "2007-01-03",
+  "numerator": 10000,
+  "denominator": 5811,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "DUK",
+  "date": "2001-01-29",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "DUK",
+  "date": "1990-10-01",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ }
+]

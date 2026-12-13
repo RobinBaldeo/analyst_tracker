@@ -1,0 +1,146 @@
+[
+ {
+  "symbol": "GEV",
+  "date": "2027-01-27",
+  "epsActual": null,
+  "epsEstimated": 6.89,
+  "revenueActual": null,
+  "revenueEstimated": 13928320000,
+  "lastUpdated": "2026-12-03"
+ },
+ {
+  "symbol": "GEV",
+  "date": "2026-10-28",
+  "epsActual": 4.81,
+  "epsEstimated": 4.03,
+  "revenueActual": 12642000000,
+  "revenueEstimated": 11992660000,
+  "lastUpdated": "2026-11-20"
+ },
+ {
+  "symbol": "GEV",
+  "date": "2026-07-22",
+  "epsActual": 2.47,
+  "epsEstimated": 3.17,
+  "revenueActual": 11104000000,
+  "revenueEstimated": 10789500000,
+  "lastUpdated": "2026-10-22"
+ },
+ {
+  "symbol": "GEV",
+  "date": "2026-04-22",
+  "epsActual": 17.44,
+  "epsEstimated": 1.95,
+  "revenueActual": 9339000000,
+  "revenueEstimated": 9251625000,
+  "lastUpdated": "2026-07-22"
+ },
+ {
+  "symbol": "GEV",
+  "date": "2026-01-28",
+  "epsActual": 13.39,
+  "epsEstimated": 2.93,
+  "revenueActual": 10956000000,
+  "revenueEstimated": 10205760000,
+  "lastUpdated": "2026-04-28"
+ },
+ {
+  "symbol": "GEV",
+  "date": "2025-10-22",
+  "epsActual": 1.64,
+  "epsEstimated": 1.72,
+  "revenueActual": 9969000000,
+  "revenueEstimated": 9143236507,
+  "lastUpdated": "2026-02-24"
+ },
+ {
+  "symbol": "GEV",
+  "date": "2025-07-23",
+  "epsActual": 1.86,
+  "epsEstimated": 1.48,
+  "revenueActual": 9111000000,
+  "revenueEstimated": 8807816550,
+  "lastUpdated": "2026-02-24"
+ },
+ {
+  "symbol": "GEV",
+  "date": "2025-04-23",
+  "epsActual": 0.91,
+  "epsEstimated": 0.4686,
+  "revenueActual": 8041000000,
+  "revenueEstimated": 7552568339,
+  "lastUpdated": "2026-02-24"
+ },
+ {
+  "symbol": "GEV",
+  "date": "2025-01-22",
+  "epsActual": 1.73,
+  "epsEstimated": 2.28,
+  "revenueActual": 10559000000,
+  "revenueEstimated": 10701880000,
+  "lastUpdated": "2026-08-17"
+ },
+ {
+  "symbol": "GEV",
+  "date": "2024-10-23",
+  "epsActual": 0.35,
+  "epsEstimated": 0.1916,
+  "revenueActual": 8913000000,
+  "revenueEstimated": 8751641413,
+  "lastUpdated": "2026-02-24"
+ },
+ {
+  "symbol": "GEV",
+  "date": "2024-07-24",
+  "epsActual": 0.71,
+  "epsEstimated": 0.742,
+  "revenueActual": 8204000000,
+  "revenueEstimated": 8259031000,
+  "lastUpdated": "2026-08-17"
+ },
+ {
+  "symbol": "GEV",
+  "date": "2024-04-25",
+  "epsActual": -0.41,
+  "epsEstimated": -0.36,
+  "revenueActual": 7259000000,
+  "revenueEstimated": 7283545421,
+  "lastUpdated": "2026-02-24"
+ },
+ {
+  "symbol": "GEV",
+  "date": "2024-02-15",
+  "epsActual": 1.7,
+  "epsEstimated": null,
+  "revenueActual": 10043380000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-08-18"
+ },
+ {
+  "symbol": "GEV",
+  "date": "2023-09-30",
+  "epsActual": -0.62481,
+  "epsEstimated": null,
+  "revenueActual": 8252000000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-02-24"
+ },
+ {
+  "symbol": "GEV",
+  "date": "2023-06-30",
+  "epsActual": -0.5513,
+  "epsEstimated": null,
+  "revenueActual": 8120000000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-02-24"
+ },
+ {
+  "symbol": "GEV",
+  "date": "2023-03-31",
+  "epsActual": -1.14964,
+  "epsEstimated": null,
+  "revenueActual": 6822000000,
+  "revenueEstimated": null,
+  "lastUpdated": "2026-02-24"
+ }
+]

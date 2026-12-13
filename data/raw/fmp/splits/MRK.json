@@ -1,0 +1,51 @@
+[
+ {
+  "symbol": "MRK",
+  "date": "2021-06-03",
+  "numerator": 131,
+  "denominator": 125,
+  "splitType": "spin-off"
+ },
+ {
+  "symbol": "MRK",
+  "date": "1999-02-17",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "MRK",
+  "date": "1992-05-26",
+  "numerator": 3,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "MRK",
+  "date": "1988-05-26",
+  "numerator": 3,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "MRK",
+  "date": "1986-05-27",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "MRK",
+  "date": "1972-06-01",
+  "numerator": 2,
+  "denominator": 1,
+  "splitType": "stock-split"
+ },
+ {
+  "symbol": "MRK",
+  "date": "1964-05-27",
+  "numerator": 3,
+  "denominator": 1,
+  "splitType": "stock-split"
+ }
+]
